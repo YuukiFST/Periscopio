@@ -1028,7 +1028,7 @@
       "status": "purchased",
       "saleStatus": "FOR_SALE",
       "aliUrl": null,
-      "image": "/images/a6712030-0a0f-42fa-a44a-65ddcdf6a802.avif",
+      "image": "/images/52380651-a0a0-426a-9334-75dbfee8e866.avif",
       "values": {
         "base": "고무",
         "material": "천",
@@ -1050,7 +1050,7 @@
       "status": "testing",
       "saleStatus": "FOR_SALE",
       "aliUrl": null,
-      "image": null,
+      "image": "/images/62204b1a-362b-409e-9f35-30416e625686.avif",
       "values": {
         "base": "포론",
         "material": "천",
@@ -1106,6 +1106,28 @@
       "testedAt": null
     },
     {
+      "id": "0456d76d-32cb-4e9a-b918-94f5f3969348",
+      "name": "EM-B",
+      "manufacturer": {
+        "ko": "엔드게임기어",
+        "en": "EndGame Gear"
+      },
+      "priceKrw": 64900,
+      "status": "proposed",
+      "saleStatus": "FOR_SALE",
+      "aliUrl": null,
+      "image": null,
+      "values": {
+        "base": "포론",
+        "material": "천",
+        "mousepadLength": 410,
+        "thickness": 3,
+        "width": 490
+      },
+      "firstSeenAt": "2026-12-11T16:26:09.676Z",
+      "testedAt": null
+    },
+    {
       "id": "05c1e683-93bd-4914-b528-18885600a863",
       "name": "고려 상형청자 마우스패드",
       "manufacturer": {
@@ -1122,6 +1144,22 @@
       "testedAt": null
     },
     {
+      "id": "06178564-6012-40cf-9f0f-cf5f282f384c",
+      "name": "GB5050 COCO",
+      "manufacturer": {
+        "ko": "겜용이",
+        "en": "Gameyonge"
+      },
+      "priceKrw": 45000,
+      "status": "proposed",
+      "saleStatus": "FOR_SALE",
+      "aliUrl": null,
+      "image": null,
+      "values": {},
+      "firstSeenAt": "2026-12-11T16:26:09.676Z",
+      "testedAt": null
+    },
+    {
       "id": "067b468c-10fb-47d7-9e21-b53d29d7539e",
       "name": "G740",
       "manufacturer": {
@@ -1132,7 +1170,7 @@
       "status": "reviewed",
       "saleStatus": "FOR_SALE",
       "aliUrl": null,
-      "image": null,
+      "image": "/images/40110acb-08bf-47ba-95be-f524677b3ea0.avif",
       "values": {
         "base": "고무",
         "durability": "F",
@@ -1177,7 +1215,7 @@
       "status": "testing",
       "saleStatus": "FOR_SALE",
       "aliUrl": null,
-      "image": null,
+      "image": "/images/28cf8cf2-a671-4c8c-9246-c8f99b77f745.avif",
       "values": {
         "base": "포론",
         "material": "천",
@@ -1199,8 +1237,13 @@
       "status": "testing",
       "saleStatus": "FOR_SALE",
       "aliUrl": null,
-      "image": null,
-      "values": {},
+      "image": "/images/b0c90122-6d60-4d2c-8ef2-f2b8cbc4d26a.avif",
+      "values": {
+        "base": "포론",
+        "coating": "X",
+        "material": "천",
+        "thickness": 3.5
+      },
       "firstSeenAt": null,
       "testedAt": null
     },
@@ -1216,7 +1259,12 @@
       "saleStatus": "FOR_SALE",
       "aliUrl": null,
       "image": "/images/052c009b-3ae5-4a41-8ec4-98e04daca766.avif",
-      "values": {},
+      "values": {
+        "material": "천",
+        "mousepadLength": 400,
+        "thickness": 5.5,
+        "width": 480
+      },
       "firstSeenAt": "2026-11-23T20:50:02.736Z",
       "testedAt": null
     },
@@ -1231,7 +1279,7 @@
       "status": "reviewed",
       "saleStatus": "FOR_SALE",
       "aliUrl": null,
-      "image": null,
+      "image": "/images/7d566ca2-c8ba-40b8-8bd2-903c59bcd055.avif",
       "values": {
         "base": "고무",
         "dynamicFriction": 0.084,
@@ -1260,6 +1308,28 @@
       "testedAt": null
     },
     {
+      "id": "0a9b810d-c0ad-41ff-b700-9295d753eb4e",
+      "name": "Genesis Pro",
+      "manufacturer": {
+        "ko": "Padsmith",
+        "en": "Padsmith"
+      },
+      "priceKrw": 39600,
+      "status": "proposed",
+      "saleStatus": "FOR_SALE",
+      "aliUrl": null,
+      "image": null,
+      "values": {
+        "base": "포론",
+        "material": "천",
+        "mousepadLength": 420,
+        "thickness": 3,
+        "width": 490
+      },
+      "firstSeenAt": "2026-12-11T16:26:09.676Z",
+      "testedAt": null
+    },
+    {
       "id": "0b151373-4d4b-45bb-8119-3985a2ec5788",
       "name": "CR-005",
       "manufacturer": {
@@ -1270,7 +1340,7 @@
       "status": "purchased",
       "saleStatus": "FOR_SALE",
       "aliUrl": null,
-      "image": null,
+      "image": "/images/71758048-c5e4-4508-83c4-2ebfce2ffee0.avif",
       "values": {
         "base": "유리",
         "material": "유리",
@@ -1289,7 +1359,7 @@
         "en": "ATK"
       },
       "priceKrw": 22900,
-      "status": "purchased",
+      "status": "arrived",
       "saleStatus": "FOR_SALE",
       "aliUrl": null,
       "image": "/images/382c3524-5b53-492a-91e7-4fe87e5fbff5.avif",
@@ -1397,6 +1467,50 @@
       "testedAt": null
     },
     {
+      "id": "0ec959ee-4e77-437c-a762-03235ead9bfd",
+      "name": "Empress V2 Rosa",
+      "manufacturer": {
+        "ko": "Padsmith",
+        "en": "Padsmith"
+      },
+      "priceKrw": 157000,
+      "status": "proposed",
+      "saleStatus": "FOR_SALE",
+      "aliUrl": null,
+      "image": null,
+      "values": {
+        "base": "유리",
+        "material": "유리",
+        "mousepadLength": 420,
+        "thickness": 2.5,
+        "width": 490
+      },
+      "firstSeenAt": "2026-12-11T16:26:09.676Z",
+      "testedAt": null
+    },
+    {
+      "id": "0ff413c5-acff-4d5d-8484-45d0d7dca27b",
+      "name": "Higanbana Hades",
+      "manufacturer": {
+        "ko": "하치와레",
+        "en": "Hachiware"
+      },
+      "priceKrw": 131900,
+      "status": "proposed",
+      "saleStatus": "FOR_SALE",
+      "aliUrl": null,
+      "image": null,
+      "values": {
+        "base": "유리",
+        "material": "유리",
+        "mousepadLength": 420,
+        "thickness": 2.5,
+        "width": 490
+      },
+      "firstSeenAt": "2026-12-11T16:26:09.676Z",
+      "testedAt": null
+    },
+    {
       "id": "1084c325-373d-47c0-8f94-a4ab04c89d45",
       "name": "주작(Qinsui) 2 Pro",
       "manufacturer": {
@@ -1407,7 +1521,7 @@
       "status": "reviewed",
       "saleStatus": "FOR_SALE",
       "aliUrl": "https://s.click.aliexpress.com/e/_oCnCqCI",
-      "image": null,
+      "image": "/images/56adfa95-13c9-44a4-b5a8-fda665d35a0b.avif",
       "values": {
         "base": "고무",
         "durability": "D",
@@ -1448,7 +1562,7 @@
       "status": "reviewed",
       "saleStatus": "FOR_SALE",
       "aliUrl": null,
-      "image": null,
+      "image": "/images/f331932b-6e9f-4613-9031-cc1b302f58da.avif",
       "values": {
         "base": "포론",
         "coating": "O",
@@ -1524,6 +1638,72 @@
         "width": 500
       },
       "firstSeenAt": null,
+      "testedAt": null
+    },
+    {
+      "id": "140e6a2f-dbce-43e7-b6d6-cbb37b05819e",
+      "name": "THE ADVENT",
+      "manufacturer": {
+        "ko": "디스포리아",
+        "en": "DYSPHORIA"
+      },
+      "priceKrw": 118700,
+      "status": "proposed",
+      "saleStatus": "FOR_SALE",
+      "aliUrl": null,
+      "image": null,
+      "values": {
+        "base": "유리",
+        "material": "유리",
+        "mousepadLength": 420,
+        "thickness": 2.5,
+        "width": 490
+      },
+      "firstSeenAt": "2026-12-11T16:26:09.676Z",
+      "testedAt": null
+    },
+    {
+      "id": "15263353-12fd-4794-8257-3da351e11dbe",
+      "name": "MECHA Glass",
+      "manufacturer": {
+        "ko": "유키에임",
+        "en": "Yuki Aim"
+      },
+      "priceKrw": 179000,
+      "status": "proposed",
+      "saleStatus": "FOR_SALE",
+      "aliUrl": null,
+      "image": null,
+      "values": {
+        "base": "유리",
+        "material": "유리",
+        "mousepadLength": 400,
+        "thickness": 3,
+        "width": 500
+      },
+      "firstSeenAt": "2026-12-11T16:26:09.676Z",
+      "testedAt": null
+    },
+    {
+      "id": "1607c4eb-e747-4055-bf9b-3e18e328b660",
+      "name": "Aqua Control+ V2",
+      "manufacturer": {
+        "ko": "엑스레이패드",
+        "en": "X-raypad"
+      },
+      "priceKrw": 25900,
+      "status": "proposed",
+      "saleStatus": "FOR_SALE",
+      "aliUrl": null,
+      "image": null,
+      "values": {
+        "base": "고무",
+        "material": "하이브리드",
+        "mousepadLength": 400,
+        "thickness": 4,
+        "width": 450
+      },
+      "firstSeenAt": "2026-12-11T16:26:09.676Z",
       "testedAt": null
     },
     {
@@ -1688,7 +1868,7 @@
       "status": "reviewed",
       "saleStatus": "FOR_SALE",
       "aliUrl": "https://s.click.aliexpress.com/e/_okpt3SM",
-      "image": null,
+      "image": "/images/7448ed8b-20d2-4589-88b2-1b57df91832f.avif",
       "values": {
         "base": "포론",
         "durability": "D",
@@ -1762,6 +1942,28 @@
       "testedAt": null
     },
     {
+      "id": "1a8be45a-f07e-4819-b74c-198753978e59",
+      "name": "R&R",
+      "manufacturer": {
+        "ko": "디스포리아",
+        "en": "DYSPHORIA"
+      },
+      "priceKrw": 131900,
+      "status": "proposed",
+      "saleStatus": "FOR_SALE",
+      "aliUrl": null,
+      "image": null,
+      "values": {
+        "base": "유리",
+        "material": "유리",
+        "mousepadLength": 450,
+        "thickness": 2.4,
+        "width": 500
+      },
+      "firstSeenAt": "2026-12-11T16:26:09.676Z",
+      "testedAt": null
+    },
+    {
       "id": "1aa511da-736f-4657-8f77-848cff69b2be",
       "name": "Katana",
       "manufacturer": {
@@ -1795,6 +1997,50 @@
       "testedAt": null
     },
     {
+      "id": "1b5fb6cc-8b6a-4b39-bf38-dc26a5d43c08",
+      "name": "Apex",
+      "manufacturer": {
+        "ko": "테쿠사이",
+        "en": "Tekkusai"
+      },
+      "priceKrw": 157000,
+      "status": "proposed",
+      "saleStatus": "FOR_SALE",
+      "aliUrl": null,
+      "image": null,
+      "values": {
+        "base": "유리",
+        "material": "유리",
+        "mousepadLength": 450,
+        "thickness": 1.5,
+        "width": 500
+      },
+      "firstSeenAt": "2026-12-11T16:26:09.676Z",
+      "testedAt": null
+    },
+    {
+      "id": "1d6c8c52-370f-4cb5-be0b-42fde00308a0",
+      "name": "SERAFUKU YURI",
+      "manufacturer": {
+        "ko": "디스포리아",
+        "en": "DYSPHORIA"
+      },
+      "priceKrw": 118700,
+      "status": "proposed",
+      "saleStatus": "FOR_SALE",
+      "aliUrl": null,
+      "image": null,
+      "values": {
+        "base": "유리",
+        "material": "유리",
+        "mousepadLength": 420,
+        "thickness": 2.5,
+        "width": 490
+      },
+      "firstSeenAt": "2026-12-11T16:26:09.676Z",
+      "testedAt": null
+    },
+    {
       "id": "1e59c992-d71f-4f36-a1ee-f3157b4cd00f",
       "name": "NEBULA",
       "manufacturer": {
@@ -1805,7 +2051,7 @@
       "status": "testing",
       "saleStatus": "FOR_SALE",
       "aliUrl": null,
-      "image": null,
+      "image": "/images/96377478-64a2-4771-ae50-ba7ce864e56d.avif",
       "values": {
         "base": "포론",
         "material": "하이브리드",
@@ -1827,7 +2073,7 @@
       "status": "purchased",
       "saleStatus": "FOR_SALE",
       "aliUrl": null,
-      "image": null,
+      "image": "/images/6ce0d432-2b84-43f4-bc86-2ba210eb9687.avif",
       "values": {
         "base": "포론",
         "material": "천",
@@ -1892,7 +2138,7 @@
       "status": "testing",
       "saleStatus": "FOR_SALE",
       "aliUrl": null,
-      "image": null,
+      "image": "/images/4a57a4aa-1ebc-4d04-92a7-4fddf42d20ff.avif",
       "values": {
         "base": "포론",
         "material": "천",
@@ -1914,7 +2160,7 @@
       "status": "reviewed",
       "saleStatus": "FOR_SALE",
       "aliUrl": null,
-      "image": null,
+      "image": "/images/b3d31501-d049-449b-a98c-6ed54766105e.avif",
       "values": {
         "base": "포론",
         "dynamicFriction": 0.112,
@@ -1945,7 +2191,7 @@
       "status": "reviewed",
       "saleStatus": "DISCONTINUED",
       "aliUrl": null,
-      "image": null,
+      "image": "/images/3a782142-db02-410d-b574-516d5499360b.avif",
       "values": {
         "base": "고무",
         "durability": "C",
@@ -1986,7 +2232,7 @@
       "status": "reviewed",
       "saleStatus": "FOR_SALE",
       "aliUrl": null,
-      "image": null,
+      "image": "/images/5bad9c3d-21eb-42e3-9559-6e8acacc0c40.avif",
       "values": {
         "base": "고무",
         "durability": "D",
@@ -2032,9 +2278,56 @@
       "status": "proposed",
       "saleStatus": "FOR_SALE",
       "aliUrl": null,
-      "image": null,
-      "values": {},
+      "image": "/images/f9f4a187-fd68-490f-8521-2971d925418a.avif",
+      "values": {
+        "material": "천",
+        "thickness": 3
+      },
       "firstSeenAt": null,
+      "testedAt": null
+    },
+    {
+      "id": "2455e415-250f-4974-af13-4f1bd79ebe78",
+      "name": "The Beast",
+      "manufacturer": {
+        "ko": "테쿠사이",
+        "en": "Tekkusai"
+      },
+      "priceKrw": 157000,
+      "status": "proposed",
+      "saleStatus": "DISCONTINUED",
+      "aliUrl": null,
+      "image": null,
+      "values": {
+        "base": "유리",
+        "material": "유리",
+        "mousepadLength": 450,
+        "thickness": 2.5,
+        "width": 500
+      },
+      "firstSeenAt": "2026-12-11T16:26:09.676Z",
+      "testedAt": null
+    },
+    {
+      "id": "260ca11e-9870-4236-997d-8f66bb6d5a74",
+      "name": "RESENT",
+      "manufacturer": {
+        "ko": "엉클판다",
+        "en": "Uncle Panda"
+      },
+      "priceKrw": 92300,
+      "status": "proposed",
+      "saleStatus": "FOR_SALE",
+      "aliUrl": null,
+      "image": null,
+      "values": {
+        "base": "유리",
+        "material": "유리",
+        "mousepadLength": 420,
+        "thickness": 3,
+        "width": 490
+      },
+      "firstSeenAt": "2026-12-11T16:26:09.676Z",
       "testedAt": null
     },
     {
@@ -2048,7 +2341,7 @@
       "status": "proposed",
       "saleStatus": "FOR_SALE",
       "aliUrl": null,
-      "image": null,
+      "image": "/images/313a3f91-0bed-4910-96d3-efed23dc17de.avif",
       "values": {
         "base": "포론",
         "material": "천",
@@ -2070,7 +2363,7 @@
       "status": "proposed",
       "saleStatus": "FOR_SALE",
       "aliUrl": null,
-      "image": null,
+      "image": "/images/691efd7a-6a0a-4bb7-bf01-8c0c1d774278.avif",
       "values": {
         "base": "고무",
         "material": "하이브리드",
@@ -2079,6 +2372,28 @@
         "width": 490
       },
       "firstSeenAt": null,
+      "testedAt": null
+    },
+    {
+      "id": "26ecbb30-ffb0-423c-9067-2655dbf4e6f0",
+      "name": "MECHA Cloth",
+      "manufacturer": {
+        "ko": "유키에임",
+        "en": "Yuki Aim"
+      },
+      "priceKrw": 69000,
+      "status": "proposed",
+      "saleStatus": "FOR_SALE",
+      "aliUrl": null,
+      "image": null,
+      "values": {
+        "base": "고무",
+        "material": "천",
+        "mousepadLength": 500,
+        "thickness": 4,
+        "width": 500
+      },
+      "firstSeenAt": "2026-12-11T16:26:09.676Z",
       "testedAt": null
     },
     {
@@ -2118,6 +2433,28 @@
         "width": 490
       },
       "firstSeenAt": null,
+      "testedAt": null
+    },
+    {
+      "id": "287c9028-f77f-4741-aa42-75f7a77c9b09",
+      "name": "Crucible Pro",
+      "manufacturer": {
+        "ko": "Padsmith",
+        "en": "Padsmith"
+      },
+      "priceKrw": 39600,
+      "status": "proposed",
+      "saleStatus": "FOR_SALE",
+      "aliUrl": null,
+      "image": null,
+      "values": {
+        "base": "포론",
+        "material": "하이브리드",
+        "mousepadLength": 420,
+        "thickness": 4,
+        "width": 490
+      },
+      "firstSeenAt": "2026-12-11T16:26:09.676Z",
       "testedAt": null
     },
     {
@@ -2193,7 +2530,7 @@
       "status": "testing",
       "saleStatus": "FOR_SALE",
       "aliUrl": null,
-      "image": null,
+      "image": "/images/1af509f3-4b51-4f96-9751-a881268ae6c6.avif",
       "values": {
         "base": "포론",
         "eyejokerRating": "ANTICIPATING",
@@ -2216,7 +2553,7 @@
       "status": "purchased",
       "saleStatus": "FOR_SALE",
       "aliUrl": null,
-      "image": null,
+      "image": "/images/dbbeee49-121d-4e19-979b-09ef4c059044.avif",
       "values": {
         "base": "유리",
         "material": "유리",
@@ -2250,6 +2587,28 @@
       "testedAt": null
     },
     {
+      "id": "30e2a869-a33c-4bec-ad85-6a78d8a7e54b",
+      "name": "Empress V2 Balanced",
+      "manufacturer": {
+        "ko": "Padsmith",
+        "en": "Padsmith"
+      },
+      "priceKrw": 138500,
+      "status": "proposed",
+      "saleStatus": "FOR_SALE",
+      "aliUrl": null,
+      "image": null,
+      "values": {
+        "base": "유리",
+        "material": "유리",
+        "mousepadLength": 420,
+        "thickness": 2.5,
+        "width": 490
+      },
+      "firstSeenAt": "2026-12-11T16:26:09.676Z",
+      "testedAt": null
+    },
+    {
       "id": "320d2ad3-e161-42cd-8468-3b95ad2f6d6e",
       "name": "Hyperion SOFT",
       "manufacturer": {
@@ -2260,7 +2619,7 @@
       "status": "testing",
       "saleStatus": "FOR_SALE",
       "aliUrl": null,
-      "image": null,
+      "image": "/images/0c8bccb5-57ce-4fbe-b348-34a70b8074f0.avif",
       "values": {
         "base": "포론",
         "material": "천",
@@ -2327,7 +2686,7 @@
       "status": "reviewed",
       "saleStatus": "FOR_SALE",
       "aliUrl": null,
-      "image": null,
+      "image": "/images/aa295b8f-2af1-4b2f-acf1-c700e1b8fb56.avif",
       "values": {
         "base": "고무",
         "durability": "B",
@@ -2363,6 +2722,28 @@
       "testedAt": null
     },
     {
+      "id": "346289b4-984b-4d3c-a272-a183ef3684d9",
+      "name": "Kazemi",
+      "manufacturer": {
+        "ko": "글라스웍스",
+        "en": "GLSSWRKS"
+      },
+      "priceKrw": 149000,
+      "status": "proposed",
+      "saleStatus": "FOR_SALE",
+      "aliUrl": null,
+      "image": null,
+      "values": {
+        "base": "유리",
+        "material": "유리",
+        "mousepadLength": 420,
+        "thickness": 3,
+        "width": 490
+      },
+      "firstSeenAt": "2026-12-11T16:26:09.676Z",
+      "testedAt": null
+    },
+    {
       "id": "35af82cb-c1b7-4e42-9c86-843c943cd698",
       "name": "GHOST V2",
       "manufacturer": {
@@ -2389,7 +2770,7 @@
       "status": "proposed",
       "saleStatus": "FOR_SALE",
       "aliUrl": null,
-      "image": null,
+      "image": "/images/781ba975-6580-4c6f-b67f-3fc2e501b954.avif",
       "values": {
         "base": "포론",
         "material": "천"
@@ -2408,7 +2789,7 @@
       "status": "proposed",
       "saleStatus": "FOR_SALE",
       "aliUrl": null,
-      "image": null,
+      "image": "/images/00799db8-25a5-42ee-a5bd-4d732b5cf17b.avif",
       "values": {
         "base": "포론",
         "material": "천",
@@ -2417,6 +2798,72 @@
         "width": 490
       },
       "firstSeenAt": null,
+      "testedAt": null
+    },
+    {
+      "id": "3af0b1e5-894d-4636-925d-9ce19070eec8",
+      "name": "Monokuro",
+      "manufacturer": {
+        "ko": "유키에임",
+        "en": "Yuki Aim"
+      },
+      "priceKrw": 69000,
+      "status": "proposed",
+      "saleStatus": "FOR_SALE",
+      "aliUrl": null,
+      "image": null,
+      "values": {
+        "base": "포론",
+        "material": "천",
+        "mousepadLength": 500,
+        "thickness": 4,
+        "width": 500
+      },
+      "firstSeenAt": "2026-12-11T16:26:09.676Z",
+      "testedAt": null
+    },
+    {
+      "id": "3ba319eb-4f85-477b-b6ed-767d9959fc1e",
+      "name": "ZEN (VAULT-X)",
+      "manufacturer": {
+        "ko": "텐타엑스",
+        "en": "TentaX"
+      },
+      "priceKrw": 157000,
+      "status": "proposed",
+      "saleStatus": "FOR_SALE",
+      "aliUrl": null,
+      "image": null,
+      "values": {
+        "base": "유리",
+        "material": "유리",
+        "mousepadLength": 420,
+        "thickness": 2.5,
+        "width": 490
+      },
+      "firstSeenAt": "2026-12-11T16:26:09.676Z",
+      "testedAt": null
+    },
+    {
+      "id": "3d159106-6a60-4e25-a765-9ce6550c0195",
+      "name": "ZOFIA",
+      "manufacturer": {
+        "ko": "글라스웍스",
+        "en": "GLSSWRKS"
+      },
+      "priceKrw": 169000,
+      "status": "proposed",
+      "saleStatus": "FOR_SALE",
+      "aliUrl": null,
+      "image": null,
+      "values": {
+        "base": "유리",
+        "material": "유리",
+        "mousepadLength": 450,
+        "thickness": 2.25,
+        "width": 525
+      },
+      "firstSeenAt": "2026-12-11T16:26:09.676Z",
       "testedAt": null
     },
     {
@@ -2463,6 +2910,28 @@
         "width": 500
       },
       "firstSeenAt": null,
+      "testedAt": null
+    },
+    {
+      "id": "3dd81cca-d259-49f2-9e0e-f8d0dc791277",
+      "name": "Zane",
+      "manufacturer": {
+        "ko": "글라스웍스",
+        "en": "GLSSWRKS"
+      },
+      "priceKrw": 157000,
+      "status": "proposed",
+      "saleStatus": "FOR_SALE",
+      "aliUrl": null,
+      "image": null,
+      "values": {
+        "base": "유리",
+        "material": "유리",
+        "mousepadLength": 420,
+        "thickness": 2.8,
+        "width": 490
+      },
+      "firstSeenAt": "2026-12-11T16:26:09.676Z",
       "testedAt": null
     },
     {
@@ -2527,6 +2996,28 @@
       "testedAt": null
     },
     {
+      "id": "4052d7e6-3b5c-4cff-98f6-ff6e00f46963",
+      "name": "The Chosen",
+      "manufacturer": {
+        "ko": "자이우",
+        "en": "ZywOo"
+      },
+      "priceKrw": 55900,
+      "status": "proposed",
+      "saleStatus": "FOR_SALE",
+      "aliUrl": null,
+      "image": null,
+      "values": {
+        "base": "포론",
+        "material": "천",
+        "mousepadLength": 420,
+        "thickness": 4,
+        "width": 490
+      },
+      "firstSeenAt": "2026-12-11T16:26:09.676Z",
+      "testedAt": null
+    },
+    {
       "id": "40799331-5ad4-494c-9dc9-bb94b20398ce",
       "name": "Aqua Control+ ROB Gray",
       "manufacturer": {
@@ -2571,6 +3062,94 @@
       "testedAt": null
     },
     {
+      "id": "41b74884-608b-4762-8a51-697f6caa69d2",
+      "name": "Rain",
+      "manufacturer": {
+        "ko": "루멘",
+        "en": "Lumen"
+      },
+      "priceKrw": 119000,
+      "status": "proposed",
+      "saleStatus": "FOR_SALE",
+      "aliUrl": null,
+      "image": null,
+      "values": {
+        "base": "유리",
+        "material": "유리",
+        "mousepadLength": 420,
+        "thickness": 3,
+        "width": 490
+      },
+      "firstSeenAt": "2026-12-11T16:26:09.676Z",
+      "testedAt": null
+    },
+    {
+      "id": "41f1c35a-dc2b-479c-8a88-dccb512ca7f5",
+      "name": "The Guardian",
+      "manufacturer": {
+        "ko": "테쿠사이",
+        "en": "Tekkusai"
+      },
+      "priceKrw": 169900,
+      "status": "proposed",
+      "saleStatus": "FOR_SALE",
+      "aliUrl": null,
+      "image": null,
+      "values": {
+        "base": "유리",
+        "material": "유리",
+        "mousepadLength": 450,
+        "thickness": 2.5,
+        "width": 500
+      },
+      "firstSeenAt": "2026-12-11T16:26:09.676Z",
+      "testedAt": null
+    },
+    {
+      "id": "42bc116e-537e-4728-aca6-f54d436c4516",
+      "name": "SAI",
+      "manufacturer": {
+        "ko": "카나미",
+        "en": "Kanami"
+      },
+      "priceKrw": 131900,
+      "status": "proposed",
+      "saleStatus": "FOR_SALE",
+      "aliUrl": null,
+      "image": null,
+      "values": {
+        "base": "유리",
+        "material": "유리",
+        "mousepadLength": 420,
+        "thickness": 3,
+        "width": 490
+      },
+      "firstSeenAt": "2026-12-11T16:26:09.676Z",
+      "testedAt": null
+    },
+    {
+      "id": "4396aeca-e755-4480-9619-1ad6e8929f83",
+      "name": "Cataclysm Glass",
+      "manufacturer": {
+        "ko": "텐타엑스",
+        "en": "TentaX"
+      },
+      "priceKrw": 104200,
+      "status": "proposed",
+      "saleStatus": "FOR_SALE",
+      "aliUrl": null,
+      "image": null,
+      "values": {
+        "base": "유리",
+        "material": "유리",
+        "mousepadLength": 420,
+        "thickness": 2.5,
+        "width": 490
+      },
+      "firstSeenAt": "2026-12-11T16:26:09.676Z",
+      "testedAt": null
+    },
+    {
       "id": "43f3ebdf-b09e-4596-807f-e6b72ec2a6a5",
       "name": "NOD Glass",
       "manufacturer": {
@@ -2581,8 +3160,14 @@
       "status": "proposed",
       "saleStatus": "FOR_SALE",
       "aliUrl": null,
-      "image": null,
-      "values": {},
+      "image": "/images/ec628cff-0c9a-40cc-ad55-7ff6da07e85c.avif",
+      "values": {
+        "base": "유리",
+        "material": "유리",
+        "mousepadLength": 420,
+        "thickness": 2,
+        "width": 490
+      },
       "firstSeenAt": null,
       "testedAt": null
     },
@@ -2600,7 +3185,8 @@
       "image": null,
       "values": {
         "base": "SCR",
-        "material": "천"
+        "material": "천",
+        "thickness": 4
       },
       "firstSeenAt": null,
       "testedAt": null
@@ -2616,7 +3202,7 @@
       "status": "purchased",
       "saleStatus": "FOR_SALE",
       "aliUrl": null,
-      "image": null,
+      "image": "/images/fe9fecbb-e0e8-4d4d-bf31-7e3aafb6aa77.avif",
       "values": {
         "base": "포론",
         "material": "천",
@@ -2625,6 +3211,28 @@
         "width": 490
       },
       "firstSeenAt": null,
+      "testedAt": null
+    },
+    {
+      "id": "4632698c-19e7-4267-aa86-9a12287877cd",
+      "name": "Empress V2 Speed",
+      "manufacturer": {
+        "ko": "Padsmith",
+        "en": "Padsmith"
+      },
+      "priceKrw": 151700,
+      "status": "proposed",
+      "saleStatus": "FOR_SALE",
+      "aliUrl": null,
+      "image": null,
+      "values": {
+        "base": "유리",
+        "material": "유리",
+        "mousepadLength": 420,
+        "thickness": 2,
+        "width": 490
+      },
+      "firstSeenAt": "2026-12-11T16:26:09.676Z",
       "testedAt": null
     },
     {
@@ -2670,6 +3278,72 @@
         "width": 500
       },
       "firstSeenAt": null,
+      "testedAt": null
+    },
+    {
+      "id": "46aaa937-0ce2-4a69-ae70-92e4ef11e9cf",
+      "name": "Genesis AXIS",
+      "manufacturer": {
+        "ko": "티볼루션",
+        "en": "teevolution"
+      },
+      "priceKrw": 59000,
+      "status": "proposed",
+      "saleStatus": "FOR_SALE",
+      "aliUrl": null,
+      "image": null,
+      "values": {
+        "base": "포론",
+        "material": "천",
+        "mousepadLength": 420,
+        "thickness": 4,
+        "width": 490
+      },
+      "firstSeenAt": "2026-12-11T16:26:09.676Z",
+      "testedAt": null
+    },
+    {
+      "id": "4a22b850-094f-42c2-be68-0fc7594b9d63",
+      "name": "ULTRAPAD S3 MAYO",
+      "manufacturer": {
+        "ko": "탈론게임즈",
+        "en": "TALONGAMES"
+      },
+      "priceKrw": 131900,
+      "status": "proposed",
+      "saleStatus": "FOR_SALE",
+      "aliUrl": null,
+      "image": null,
+      "values": {
+        "base": "유리",
+        "material": "유리",
+        "mousepadLength": 420,
+        "thickness": 2.5,
+        "width": 490
+      },
+      "firstSeenAt": "2026-12-11T16:26:09.676Z",
+      "testedAt": null
+    },
+    {
+      "id": "4b9e321e-1de8-45e2-bdc4-966a03076eca",
+      "name": "Heavy Bee XSOFT",
+      "manufacturer": {
+        "ko": "엑스레이패드",
+        "en": "X-raypad"
+      },
+      "priceKrw": 51900,
+      "status": "proposed",
+      "saleStatus": "FOR_SALE",
+      "aliUrl": null,
+      "image": null,
+      "values": {
+        "base": "포론",
+        "material": "천",
+        "mousepadLength": 400,
+        "thickness": 4,
+        "width": 450
+      },
+      "firstSeenAt": "2026-12-11T16:26:09.676Z",
       "testedAt": null
     },
     {
@@ -2758,6 +3432,28 @@
       "testedAt": null
     },
     {
+      "id": "501c15d5-7548-44ad-b110-d26dc4c25c2f",
+      "name": "REMNANT TALE",
+      "manufacturer": {
+        "ko": "엉클판다",
+        "en": "Uncle Panda"
+      },
+      "priceKrw": 118700,
+      "status": "proposed",
+      "saleStatus": "FOR_SALE",
+      "aliUrl": null,
+      "image": null,
+      "values": {
+        "base": "유리",
+        "material": "유리",
+        "mousepadLength": 420,
+        "thickness": 2.5,
+        "width": 490
+      },
+      "firstSeenAt": "2026-12-11T16:26:09.676Z",
+      "testedAt": null
+    },
+    {
       "id": "504c8a94-3379-4764-af02-f2d749f1b8f3",
       "name": "NPC",
       "manufacturer": {
@@ -2768,7 +3464,7 @@
       "status": "reviewed",
       "saleStatus": "FOR_SALE",
       "aliUrl": null,
-      "image": null,
+      "image": "/images/5277a4dc-122e-4b5b-9f49-f2d824624f11.avif",
       "values": {
         "base": "포론",
         "durability": "D",
@@ -2860,7 +3556,7 @@
       "status": "reviewed",
       "saleStatus": "FOR_SALE",
       "aliUrl": null,
-      "image": null,
+      "image": "/images/75bf603b-4e52-4f19-af53-b4e719f664ba.avif",
       "values": {
         "base": "고무",
         "durability": "D",
@@ -2901,7 +3597,7 @@
       "status": "reviewed",
       "saleStatus": "FOR_SALE",
       "aliUrl": null,
-      "image": null,
+      "image": "/images/8f70a6ab-c357-4026-84af-424c36563db6.avif",
       "values": {
         "base": "고무",
         "durability": "F",
@@ -2974,6 +3670,28 @@
       "testedAt": null
     },
     {
+      "id": "55df1816-f6e9-4aa2-ab11-09355106039e",
+      "name": "ACE CONTROL",
+      "manufacturer": {
+        "ko": "엑스레이패드",
+        "en": "X-raypad"
+      },
+      "priceKrw": 26900,
+      "status": "proposed",
+      "saleStatus": "FOR_SALE",
+      "aliUrl": null,
+      "image": null,
+      "values": {
+        "base": "포론",
+        "material": "천",
+        "mousepadLength": 400,
+        "thickness": 4,
+        "width": 450
+      },
+      "firstSeenAt": "2026-12-11T16:26:09.676Z",
+      "testedAt": null
+    },
+    {
       "id": "5747e6f8-f7d1-400c-af35-dee6827367d7",
       "name": "Lotus V2 Alpha",
       "manufacturer": {
@@ -2993,6 +3711,50 @@
         "width": 500
       },
       "firstSeenAt": null,
+      "testedAt": null
+    },
+    {
+      "id": "57e57067-f248-45d8-a37f-5a310cb58f21",
+      "name": "Aqua Control Pro Neon SOFT",
+      "manufacturer": {
+        "ko": "엑스레이패드",
+        "en": "X-raypad"
+      },
+      "priceKrw": 51900,
+      "status": "proposed",
+      "saleStatus": "FOR_SALE",
+      "aliUrl": null,
+      "image": null,
+      "values": {
+        "base": "포론",
+        "material": "하이브리드",
+        "mousepadLength": 400,
+        "thickness": 4,
+        "width": 450
+      },
+      "firstSeenAt": "2026-12-11T16:26:09.676Z",
+      "testedAt": null
+    },
+    {
+      "id": "57ebb284-b4c5-454f-9bd9-f79286e815a9",
+      "name": "Superglide 2",
+      "manufacturer": {
+        "ko": "펄사",
+        "en": "Pulsar"
+      },
+      "priceKrw": 131900,
+      "status": "proposed",
+      "saleStatus": "FOR_SALE",
+      "aliUrl": null,
+      "image": null,
+      "values": {
+        "base": "유리",
+        "material": "유리",
+        "mousepadLength": 420,
+        "thickness": 2.5,
+        "width": 490
+      },
+      "firstSeenAt": "2026-12-11T16:26:09.676Z",
       "testedAt": null
     },
     {
@@ -3052,7 +3814,7 @@
       "status": "reviewed",
       "saleStatus": "FOR_SALE",
       "aliUrl": null,
-      "image": null,
+      "image": "/images/1dcf4f6b-dc64-46ac-a9cc-ad8f10816eff.avif",
       "values": {
         "base": "포론",
         "dynamicFriction": 0.096,
@@ -3095,6 +3857,50 @@
       "testedAt": null
     },
     {
+      "id": "5978a984-4b5d-4e56-bea0-6746d1e03e02",
+      "name": "CRIMSNOW",
+      "manufacturer": {
+        "ko": "엉클판다",
+        "en": "Uncle Panda"
+      },
+      "priceKrw": 131900,
+      "status": "proposed",
+      "saleStatus": "FOR_SALE",
+      "aliUrl": null,
+      "image": null,
+      "values": {
+        "base": "유리",
+        "material": "유리",
+        "mousepadLength": 420,
+        "thickness": 3,
+        "width": 490
+      },
+      "firstSeenAt": "2026-12-11T16:26:09.676Z",
+      "testedAt": null
+    },
+    {
+      "id": "59888dfa-2341-4aae-bdfd-0c40d3efb9f4",
+      "name": "Elisa",
+      "manufacturer": {
+        "ko": "하치와레",
+        "en": "Hachiware"
+      },
+      "priceKrw": 118700,
+      "status": "proposed",
+      "saleStatus": "FOR_SALE",
+      "aliUrl": null,
+      "image": null,
+      "values": {
+        "base": "유리",
+        "material": "유리",
+        "mousepadLength": 420,
+        "thickness": 2.5,
+        "width": 490
+      },
+      "firstSeenAt": "2026-12-11T16:26:09.676Z",
+      "testedAt": null
+    },
+    {
       "id": "5aec5638-f2c2-4603-ad0b-eaee02122ae1",
       "name": "QcK Performance(Pro) Balance",
       "manufacturer": {
@@ -3105,7 +3911,7 @@
       "status": "proposed",
       "saleStatus": "FOR_SALE",
       "aliUrl": null,
-      "image": null,
+      "image": "/images/f87ce481-31de-4de5-9b51-6af69653cbda.avif",
       "values": {
         "base": "포론",
         "material": "천",
@@ -3127,7 +3933,7 @@
       "status": "testing",
       "saleStatus": "FOR_SALE",
       "aliUrl": null,
-      "image": null,
+      "image": "/images/3a09ac27-54fc-43b9-a4e2-49fb502a9b65.avif",
       "values": {
         "base": "포론",
         "material": "천",
@@ -3287,6 +4093,22 @@
       "testedAt": null
     },
     {
+      "id": "5e105148-f156-4b8c-9771-f3b80c9dfbd8",
+      "name": "Noctis",
+      "manufacturer": {
+        "ko": "엘리트5",
+        "en": "Elite5"
+      },
+      "priceKrw": 54000,
+      "status": "proposed",
+      "saleStatus": "FOR_SALE",
+      "aliUrl": null,
+      "image": null,
+      "values": {},
+      "firstSeenAt": "2026-12-11T16:26:09.676Z",
+      "testedAt": null
+    },
+    {
       "id": "5e1be65e-556f-42e5-bd20-0b236177faa7",
       "name": "GB5050 포론 젠지",
       "manufacturer": {
@@ -3313,7 +4135,7 @@
       "status": "proposed",
       "saleStatus": "FOR_SALE",
       "aliUrl": null,
-      "image": null,
+      "image": "/images/b5d3c9f7-66e9-46ca-9b1e-e31142aec9cf.avif",
       "values": {
         "base": "고무",
         "material": "천",
@@ -3335,7 +4157,7 @@
       "status": "testing",
       "saleStatus": "FOR_SALE",
       "aliUrl": null,
-      "image": null,
+      "image": "/images/d98eea26-5df7-42a2-97d5-37fad1932dee.avif",
       "values": {
         "base": "포론",
         "material": "천",
@@ -3501,6 +4323,28 @@
       "testedAt": null
     },
     {
+      "id": "666f5cc4-43b2-4ca8-bd1d-ed1be9a1590f",
+      "name": "W64",
+      "manufacturer": {
+        "ko": "레이스",
+        "en": "Wraith"
+      },
+      "priceKrw": 29900,
+      "status": "proposed",
+      "saleStatus": "FOR_SALE",
+      "aliUrl": null,
+      "image": null,
+      "values": {
+        "base": "SCR",
+        "material": "천",
+        "mousepadLength": 420,
+        "thickness": 4,
+        "width": 490
+      },
+      "firstSeenAt": "2026-12-11T16:26:09.676Z",
+      "testedAt": null
+    },
+    {
       "id": "66f6add1-a523-4cfb-8b2f-8ec869b3b8a0",
       "name": "Infinity",
       "manufacturer": {
@@ -3578,9 +4422,35 @@
       "status": "testing",
       "saleStatus": "FOR_SALE",
       "aliUrl": null,
-      "image": null,
-      "values": {},
+      "image": "/images/cb38d186-357e-4dd4-83a0-702bacba9619.avif",
+      "values": {
+        "base": "포론",
+        "material": "천",
+        "thickness": 3.5
+      },
       "firstSeenAt": null,
+      "testedAt": null
+    },
+    {
+      "id": "6c4d6696-42a3-48e7-9ee8-35c32619f5b7",
+      "name": "Odyssey",
+      "manufacturer": {
+        "ko": "락온기어",
+        "en": "Lock-On Gear"
+      },
+      "priceKrw": 117400,
+      "status": "proposed",
+      "saleStatus": "FOR_SALE",
+      "aliUrl": null,
+      "image": null,
+      "values": {
+        "base": "유리",
+        "material": "유리",
+        "mousepadLength": 420,
+        "thickness": 3,
+        "width": 490
+      },
+      "firstSeenAt": "2026-12-11T16:26:09.676Z",
       "testedAt": null
     },
     {
@@ -3643,6 +4513,28 @@
       "image": null,
       "values": {},
       "firstSeenAt": null,
+      "testedAt": null
+    },
+    {
+      "id": "6fdac3aa-76d7-4aa9-be38-66e986340b37",
+      "name": "SAI II",
+      "manufacturer": {
+        "ko": "카나미",
+        "en": "Kanami"
+      },
+      "priceKrw": 165000,
+      "status": "proposed",
+      "saleStatus": "FOR_SALE",
+      "aliUrl": null,
+      "image": null,
+      "values": {
+        "base": "유리",
+        "material": "유리",
+        "mousepadLength": 420,
+        "thickness": 3,
+        "width": 490
+      },
+      "firstSeenAt": "2026-12-11T16:26:09.676Z",
       "testedAt": null
     },
     {
@@ -3730,6 +4622,28 @@
       "testedAt": null
     },
     {
+      "id": "707c2448-1b3d-4143-8c2f-d0f6bf6fe63e",
+      "name": "CARLOS",
+      "manufacturer": {
+        "ko": "스페이스패드",
+        "en": "SpacePad"
+      },
+      "priceKrw": 45000,
+      "status": "proposed",
+      "saleStatus": "FOR_SALE",
+      "aliUrl": null,
+      "image": null,
+      "values": {
+        "base": "포론",
+        "material": "천",
+        "mousepadLength": 420,
+        "thickness": 4,
+        "width": 490
+      },
+      "firstSeenAt": "2026-12-11T16:26:09.676Z",
+      "testedAt": null
+    },
+    {
       "id": "70cc33ee-cf28-4387-b3c2-2ee6e1e58dd5",
       "name": "BOB PAD Breaking",
       "manufacturer": {
@@ -3740,7 +4654,7 @@
       "status": "reviewed",
       "saleStatus": "FOR_SALE",
       "aliUrl": null,
-      "image": null,
+      "image": "/images/86d21ca1-ef87-422a-aa48-2aebd25a2021.avif",
       "values": {
         "base": "고무",
         "durability": "F",
@@ -3825,7 +4739,7 @@
       "status": "reviewed",
       "saleStatus": "DISCONTINUED",
       "aliUrl": null,
-      "image": null,
+      "image": "/images/3b03a08b-c4d3-4f2d-9bde-92411735091d.avif",
       "values": {
         "base": "고무",
         "durability": "D",
@@ -3885,7 +4799,7 @@
       "status": "proposed",
       "saleStatus": "FOR_SALE",
       "aliUrl": null,
-      "image": null,
+      "image": "/images/de442ec2-7b79-4ed0-a237-8952a330a212.avif",
       "values": {
         "base": "포론",
         "material": "천",
@@ -3907,7 +4821,7 @@
       "status": "reviewed",
       "saleStatus": "FOR_SALE",
       "aliUrl": null,
-      "image": null,
+      "image": "/images/3b6ecb7c-4c62-4b51-b325-9832284065ad.avif",
       "values": {
         "base": "포론",
         "durability": "D",
@@ -3947,7 +4861,7 @@
       "status": "reviewed",
       "saleStatus": "DISCONTINUED",
       "aliUrl": null,
-      "image": null,
+      "image": "/images/da76b092-4c59-41ac-9864-ac0dbee1adca.avif",
       "values": {
         "base": "고무",
         "durability": "D",
@@ -3995,6 +4909,28 @@
       "testedAt": null
     },
     {
+      "id": "7552488f-e94c-4362-b5e9-336b64f4767c",
+      "name": "Yuna",
+      "manufacturer": {
+        "ko": "카나미",
+        "en": "Kanami"
+      },
+      "priceKrw": 98900,
+      "status": "proposed",
+      "saleStatus": "FOR_SALE",
+      "aliUrl": null,
+      "image": null,
+      "values": {
+        "base": "유리",
+        "material": "유리",
+        "mousepadLength": 420,
+        "thickness": 3,
+        "width": 490
+      },
+      "firstSeenAt": "2026-12-11T16:26:09.676Z",
+      "testedAt": null
+    },
+    {
       "id": "76b5da77-ae2b-406c-ac45-cdee2d1e14c7",
       "name": "Memoria Pro",
       "manufacturer": {
@@ -4005,7 +4941,7 @@
       "status": "proposed",
       "saleStatus": "FOR_SALE",
       "aliUrl": null,
-      "image": null,
+      "image": "/images/f25423fc-628b-45ae-a0a6-33da65868abe.avif",
       "values": {
         "base": "포론",
         "material": "천",
@@ -4095,7 +5031,7 @@
       "status": "reviewed",
       "saleStatus": "DISCONTINUED",
       "aliUrl": null,
-      "image": null,
+      "image": "/images/fe06bf93-ea69-4581-a880-111a60a58ea5.avif",
       "values": {
         "base": "고무",
         "durability": "C",
@@ -4141,7 +5077,7 @@
       "status": "testing",
       "saleStatus": "FOR_SALE",
       "aliUrl": null,
-      "image": null,
+      "image": "/images/7fff0f8c-0040-46af-937d-9d1b6c56bc7e.avif",
       "values": {
         "base": "포론",
         "material": "천",
@@ -4163,7 +5099,7 @@
       "status": "reviewed",
       "saleStatus": "FOR_SALE",
       "aliUrl": null,
-      "image": null,
+      "image": "/images/ba400de7-8485-4435-bf54-a7b799cf7de8.avif",
       "values": {
         "base": "고무",
         "durability": "D",
@@ -4203,7 +5139,7 @@
       "status": "testing",
       "saleStatus": "FOR_SALE",
       "aliUrl": null,
-      "image": null,
+      "image": "/images/1a010240-7d6d-42e8-a68b-5c5e45fa67fb.avif",
       "values": {
         "base": "포론",
         "material": "천",
@@ -4269,7 +5205,7 @@
       "status": "testing",
       "saleStatus": "FOR_SALE",
       "aliUrl": null,
-      "image": null,
+      "image": "/images/610d3a55-72bc-4019-bb8e-14adb10e01cf.avif",
       "values": {
         "base": "고무",
         "material": "천",
@@ -4292,7 +5228,11 @@
       "saleStatus": "FOR_SALE",
       "aliUrl": null,
       "image": null,
-      "values": {},
+      "values": {
+        "base": "포론",
+        "material": "천",
+        "thickness": 3.5
+      },
       "firstSeenAt": null,
       "testedAt": null
     },
@@ -4307,7 +5247,7 @@
       "status": "reviewed",
       "saleStatus": "FOR_SALE",
       "aliUrl": "https://s.click.aliexpress.com/e/_oEHReji",
-      "image": null,
+      "image": "/images/9b87be09-8cb6-45f5-bf82-835e0cad113d.avif",
       "values": {
         "base": "포론",
         "durability": "C",
@@ -4390,7 +5330,7 @@
       "status": "testing",
       "saleStatus": "FOR_SALE",
       "aliUrl": null,
-      "image": null,
+      "image": "/images/c01dd8cd-df8c-4c5f-ba61-a63f1ddc04d4.avif",
       "values": {
         "base": "포론",
         "material": "천",
@@ -4399,6 +5339,28 @@
         "width": 500
       },
       "firstSeenAt": null,
+      "testedAt": null
+    },
+    {
+      "id": "7f55bf6b-811b-46c8-83e7-aedae1a38c00",
+      "name": "Shy",
+      "manufacturer": {
+        "ko": "베레 게이밍",
+        "en": "Behre Gaming"
+      },
+      "priceKrw": 26900,
+      "status": "proposed",
+      "saleStatus": "FOR_SALE",
+      "aliUrl": null,
+      "image": null,
+      "values": {
+        "base": "포론",
+        "material": "천",
+        "mousepadLength": 420,
+        "thickness": 4,
+        "width": 490
+      },
+      "firstSeenAt": "2026-12-11T16:26:09.676Z",
       "testedAt": null
     },
     {
@@ -4458,8 +5420,14 @@
       "status": "proposed",
       "saleStatus": "FOR_SALE",
       "aliUrl": null,
-      "image": null,
-      "values": {},
+      "image": "/images/c5335470-2a76-4020-b8e3-f92418dabf52.avif",
+      "values": {
+        "base": "유리",
+        "material": "유리",
+        "mousepadLength": 400,
+        "thickness": 1.9,
+        "width": 500
+      },
       "firstSeenAt": null,
       "testedAt": null
     },
@@ -4501,6 +5469,72 @@
         "width": 460
       },
       "firstSeenAt": null,
+      "testedAt": null
+    },
+    {
+      "id": "83d9d9a1-3cb6-4fa7-82f6-d7e2bdc44560",
+      "name": "RYNN Halloween",
+      "manufacturer": {
+        "ko": "디스포리아",
+        "en": "DYSPHORIA"
+      },
+      "priceKrw": 131900,
+      "status": "proposed",
+      "saleStatus": "DISCONTINUED",
+      "aliUrl": null,
+      "image": null,
+      "values": {
+        "base": "유리",
+        "material": "유리",
+        "mousepadLength": 420,
+        "thickness": 2.4,
+        "width": 490
+      },
+      "firstSeenAt": "2026-12-11T16:26:09.676Z",
+      "testedAt": null
+    },
+    {
+      "id": "85e26acb-1496-4229-ab38-9260fcfa5d10",
+      "name": "Phantom",
+      "manufacturer": {
+        "ko": "테쿠사이",
+        "en": "Tekkusai"
+      },
+      "priceKrw": 157000,
+      "status": "proposed",
+      "saleStatus": "FOR_SALE",
+      "aliUrl": null,
+      "image": null,
+      "values": {
+        "base": "유리",
+        "material": "유리",
+        "mousepadLength": 450,
+        "thickness": 2.5,
+        "width": 500
+      },
+      "firstSeenAt": "2026-12-11T16:26:09.676Z",
+      "testedAt": null
+    },
+    {
+      "id": "85e6062e-c572-42c8-b9bf-4af718bba488",
+      "name": "Hana",
+      "manufacturer": {
+        "ko": "글라스웍스",
+        "en": "GLSSWRKS"
+      },
+      "priceKrw": 157000,
+      "status": "proposed",
+      "saleStatus": "FOR_SALE",
+      "aliUrl": null,
+      "image": null,
+      "values": {
+        "base": "유리",
+        "material": "유리",
+        "mousepadLength": 420,
+        "thickness": 3,
+        "width": 490
+      },
+      "firstSeenAt": "2026-12-11T16:26:09.676Z",
       "testedAt": null
     },
     {
@@ -4548,6 +5582,28 @@
       "testedAt": null
     },
     {
+      "id": "87a1ef29-0408-475b-91d3-6edad30bf453",
+      "name": "Cerapad KIN V2",
+      "manufacturer": {
+        "ko": "TJ 익스클루시브",
+        "en": "TJ Exclusives"
+      },
+      "priceKrw": 171500,
+      "status": "proposed",
+      "saleStatus": "FOR_SALE",
+      "aliUrl": null,
+      "image": null,
+      "values": {
+        "base": "유리",
+        "material": "기타",
+        "mousepadLength": 405,
+        "thickness": 3.5,
+        "width": 505
+      },
+      "firstSeenAt": "2026-12-11T16:26:09.676Z",
+      "testedAt": null
+    },
+    {
       "id": "8817c881-1e7a-428c-97e6-d3a94f66cfec",
       "name": "SP-005",
       "manufacturer": {
@@ -4558,7 +5614,7 @@
       "status": "purchased",
       "saleStatus": "FOR_SALE",
       "aliUrl": null,
-      "image": null,
+      "image": "/images/e28a034d-2a31-4bbc-b8c6-3c957b1de962.avif",
       "values": {
         "base": "유리",
         "material": "유리",
@@ -4567,6 +5623,28 @@
         "width": 510
       },
       "firstSeenAt": null,
+      "testedAt": null
+    },
+    {
+      "id": "8829c1e7-6114-47d3-8775-576af5b85bba",
+      "name": "SP-004A",
+      "manufacturer": {
+        "ko": "월핵(스카이패드)",
+        "en": "WALLHACK(Skypad)"
+      },
+      "priceKrw": 145100,
+      "status": "proposed",
+      "saleStatus": "FOR_SALE",
+      "aliUrl": null,
+      "image": null,
+      "values": {
+        "base": "유리",
+        "material": "유리",
+        "mousepadLength": 430,
+        "thickness": 3.9,
+        "width": 490
+      },
+      "firstSeenAt": "2026-12-11T16:26:09.676Z",
       "testedAt": null
     },
     {
@@ -4602,7 +5680,7 @@
       "status": "reviewed",
       "saleStatus": "FOR_SALE",
       "aliUrl": "https://s.click.aliexpress.com/e/_okllbHc",
-      "image": null,
+      "image": "/images/bacca16d-a526-4b45-96c8-af12d5b5842d.avif",
       "values": {
         "base": "고무",
         "durability": "C",
@@ -4641,7 +5719,7 @@
       "status": "testing",
       "saleStatus": "FOR_SALE",
       "aliUrl": null,
-      "image": null,
+      "image": "/images/a49d9504-cee5-4880-beb7-685625a4807e.avif",
       "values": {
         "base": "고무",
         "material": "천",
@@ -4685,7 +5763,7 @@
       "status": "reviewed",
       "saleStatus": "FOR_SALE",
       "aliUrl": null,
-      "image": null,
+      "image": "/images/1649fd4f-454a-4127-873e-bf00bc2d2c23.avif",
       "values": {
         "base": "포론",
         "durability": "B",
@@ -4812,7 +5890,7 @@
       "status": "proposed",
       "saleStatus": "FOR_SALE",
       "aliUrl": null,
-      "image": null,
+      "image": "/images/96070cb8-48e9-46d8-880a-d7a5997ec9d7.avif",
       "values": {
         "base": "포론",
         "material": "하이브리드",
@@ -4821,6 +5899,28 @@
         "width": 500
       },
       "firstSeenAt": null,
+      "testedAt": null
+    },
+    {
+      "id": "8f58a2d2-f3fd-48a8-a19b-b4d7ccde8364",
+      "name": "FENON XL SOFT",
+      "manufacturer": {
+        "ko": "리젝트 기어",
+        "en": "REJECT Gear"
+      },
+      "priceKrw": 64900,
+      "status": "proposed",
+      "saleStatus": "FOR_SALE",
+      "aliUrl": null,
+      "image": null,
+      "values": {
+        "base": "포론",
+        "material": "천",
+        "mousepadLength": 450,
+        "thickness": 4,
+        "width": 500
+      },
+      "firstSeenAt": "2026-12-11T16:26:09.676Z",
       "testedAt": null
     },
     {
@@ -4834,7 +5934,7 @@
       "status": "testing",
       "saleStatus": "FOR_SALE",
       "aliUrl": null,
-      "image": null,
+      "image": "/images/4bbdfc6f-d0c4-4f5b-a735-289acd5afa19.avif",
       "values": {
         "base": "포론",
         "material": "하이브리드",
@@ -4843,6 +5943,28 @@
         "width": 490
       },
       "firstSeenAt": null,
+      "testedAt": null
+    },
+    {
+      "id": "902efce5-3dc7-43f6-80d8-c40d9c9b89a4",
+      "name": "Shinrai Edgeless",
+      "manufacturer": {
+        "ko": "텐타엑스",
+        "en": "TentaX"
+      },
+      "priceKrw": 52800,
+      "status": "proposed",
+      "saleStatus": "FOR_SALE",
+      "aliUrl": null,
+      "image": null,
+      "values": {
+        "base": "포론",
+        "material": "천",
+        "mousepadLength": 420,
+        "thickness": 3.5,
+        "width": 490
+      },
+      "firstSeenAt": "2026-12-11T16:26:09.676Z",
       "testedAt": null
     },
     {
@@ -4856,7 +5978,7 @@
       "status": "proposed",
       "saleStatus": "FOR_SALE",
       "aliUrl": null,
-      "image": null,
+      "image": "/images/03dde459-2661-4d59-bd68-dc9e32983156.avif",
       "values": {
         "base": "포론",
         "material": "천",
@@ -4878,7 +6000,7 @@
       "status": "reviewed",
       "saleStatus": "DISCONTINUED",
       "aliUrl": null,
-      "image": null,
+      "image": "/images/4ea9178c-d508-42b7-97dc-a3abed3f1145.avif",
       "values": {
         "base": "고무",
         "durability": "D",
@@ -4918,7 +6040,7 @@
       "status": "proposed",
       "saleStatus": "FOR_SALE",
       "aliUrl": null,
-      "image": null,
+      "image": "/images/34aab3cc-0261-4c2d-8b7a-da1e30981ec7.avif",
       "values": {
         "base": "고무",
         "material": "천",
@@ -4927,6 +6049,28 @@
         "width": 500
       },
       "firstSeenAt": null,
+      "testedAt": null
+    },
+    {
+      "id": "936dca3a-3c2d-4f56-af6f-d577b29a3475",
+      "name": "Hoshino",
+      "manufacturer": {
+        "ko": "카나미",
+        "en": "Kanami"
+      },
+      "priceKrw": 145100,
+      "status": "proposed",
+      "saleStatus": "FOR_SALE",
+      "aliUrl": null,
+      "image": null,
+      "values": {
+        "base": "유리",
+        "material": "유리",
+        "mousepadLength": 420,
+        "thickness": 3,
+        "width": 490
+      },
+      "firstSeenAt": "2026-12-11T16:26:09.676Z",
       "testedAt": null
     },
     {
@@ -5000,7 +6144,7 @@
       "status": "purchased",
       "saleStatus": "FOR_SALE",
       "aliUrl": null,
-      "image": null,
+      "image": "/images/dbce30c6-2d76-4f95-8690-9e0b591e12c6.avif",
       "values": {
         "base": "유리",
         "material": "유리",
@@ -5022,7 +6166,7 @@
       "status": "reviewed",
       "saleStatus": "DISCONTINUED",
       "aliUrl": null,
-      "image": null,
+      "image": "/images/b9ba254f-d8f6-4800-8d68-664e47ac50ec.avif",
       "values": {
         "base": "포론",
         "durability": "C",
@@ -5050,6 +6194,72 @@
         "width": 490
       },
       "firstSeenAt": null,
+      "testedAt": null
+    },
+    {
+      "id": "948b43a4-d9ab-4f64-8ef8-336b5d594125",
+      "name": "ARIA",
+      "manufacturer": {
+        "ko": "디스포리아",
+        "en": "DYSPHORIA"
+      },
+      "priceKrw": 118700,
+      "status": "proposed",
+      "saleStatus": "FOR_SALE",
+      "aliUrl": null,
+      "image": null,
+      "values": {
+        "base": "유리",
+        "material": "유리",
+        "mousepadLength": 420,
+        "thickness": 2.5,
+        "width": 490
+      },
+      "firstSeenAt": "2026-12-11T16:26:09.676Z",
+      "testedAt": null
+    },
+    {
+      "id": "953a6681-04ff-46fc-9f26-df961ed728a3",
+      "name": "Polarity",
+      "manufacturer": {
+        "ko": "글라스웍스",
+        "en": "GLSSWRKS"
+      },
+      "priceKrw": 157000,
+      "status": "proposed",
+      "saleStatus": "FOR_SALE",
+      "aliUrl": null,
+      "image": null,
+      "values": {
+        "base": "유리",
+        "material": "유리",
+        "mousepadLength": 420,
+        "thickness": 3,
+        "width": 490
+      },
+      "firstSeenAt": "2026-12-11T16:26:09.676Z",
+      "testedAt": null
+    },
+    {
+      "id": "95aa144e-be51-4d41-a528-5bfeea94ad8b",
+      "name": "Rainy Night",
+      "manufacturer": {
+        "ko": "키리사메",
+        "en": "Kirisame"
+      },
+      "priceKrw": 158300,
+      "status": "proposed",
+      "saleStatus": "FOR_SALE",
+      "aliUrl": null,
+      "image": null,
+      "values": {
+        "base": "유리",
+        "material": "유리",
+        "mousepadLength": 420,
+        "thickness": 3,
+        "width": 490
+      },
+      "firstSeenAt": "2026-12-11T16:26:09.676Z",
       "testedAt": null
     },
     {
@@ -5148,7 +6358,7 @@
       "status": "testing",
       "saleStatus": "FOR_SALE",
       "aliUrl": null,
-      "image": null,
+      "image": "/images/aa2c68e0-bf70-4297-8602-0c851e85ee19.avif",
       "values": {
         "base": "고무",
         "material": "천",
@@ -5157,6 +6367,28 @@
         "width": 340
       },
       "firstSeenAt": null,
+      "testedAt": null
+    },
+    {
+      "id": "98db33a9-2716-4ef9-9a1e-de9697ef94d9",
+      "name": "Chuan Yun (창윈)",
+      "manufacturer": {
+        "ko": "타이거 게이밍",
+        "en": "ESPTiger"
+      },
+      "priceKrw": 55000,
+      "status": "proposed",
+      "saleStatus": "FOR_SALE",
+      "aliUrl": null,
+      "image": null,
+      "values": {
+        "base": "포론",
+        "material": "천",
+        "mousepadLength": 400,
+        "thickness": 4,
+        "width": 480
+      },
+      "firstSeenAt": "2026-12-11T16:26:09.676Z",
       "testedAt": null
     },
     {
@@ -5170,7 +6402,7 @@
       "status": "reviewed",
       "saleStatus": "FOR_SALE",
       "aliUrl": null,
-      "image": null,
+      "image": "/images/12f0dcc1-38b9-4b5e-a685-d2488fdbec75.avif",
       "values": {
         "base": "고무",
         "durability": "F",
@@ -5246,6 +6478,28 @@
       "testedAt": null
     },
     {
+      "id": "9c6e91d3-7927-44d4-b1b4-9a50422f6699",
+      "name": "Singularity",
+      "manufacturer": {
+        "ko": "테쿠사이",
+        "en": "Tekkusai"
+      },
+      "priceKrw": 58900,
+      "status": "proposed",
+      "saleStatus": "FOR_SALE",
+      "aliUrl": null,
+      "image": null,
+      "values": {
+        "base": "유리",
+        "material": "유리",
+        "mousepadLength": 420,
+        "thickness": 3,
+        "width": 490
+      },
+      "firstSeenAt": "2026-12-11T16:26:09.676Z",
+      "testedAt": null
+    },
+    {
       "id": "9c7d051e-c5a4-426c-b140-c7eb1193c296",
       "name": "QcK Edge",
       "manufacturer": {
@@ -5256,7 +6510,7 @@
       "status": "proposed",
       "saleStatus": "FOR_SALE",
       "aliUrl": null,
-      "image": null,
+      "image": "/images/3acc2335-2f89-4ef8-9946-ab4c9c93bf44.avif",
       "values": {
         "base": "고무",
         "material": "천",
@@ -5265,6 +6519,28 @@
         "width": 450
       },
       "firstSeenAt": null,
+      "testedAt": null
+    },
+    {
+      "id": "9d6e5f98-6b69-49a7-a99c-a17dddb0662a",
+      "name": "Asuka Sonar Ravenspear Glass",
+      "manufacturer": {
+        "ko": "게임센스",
+        "en": "GAMESENSE"
+      },
+      "priceKrw": 129000,
+      "status": "proposed",
+      "saleStatus": "FOR_SALE",
+      "aliUrl": null,
+      "image": null,
+      "values": {
+        "base": "유리",
+        "material": "유리",
+        "mousepadLength": 420,
+        "thickness": 3,
+        "width": 490
+      },
+      "firstSeenAt": "2026-12-11T16:26:09.676Z",
       "testedAt": null
     },
     {
@@ -5278,7 +6554,7 @@
       "status": "arrived",
       "saleStatus": "FOR_SALE",
       "aliUrl": null,
-      "image": null,
+      "image": "/images/e6b546ff-76be-44a2-b57c-e61015e7ead2.avif",
       "values": {
         "base": "포론",
         "material": "하이브리드",
@@ -5300,8 +6576,14 @@
       "status": "proposed",
       "saleStatus": "FOR_SALE",
       "aliUrl": null,
-      "image": null,
-      "values": {},
+      "image": "/images/93e85a88-a992-4a8f-aac0-3523067ef357.avif",
+      "values": {
+        "base": "유리",
+        "material": "유리",
+        "mousepadLength": 420,
+        "thickness": 3.5,
+        "width": 490
+      },
       "firstSeenAt": null,
       "testedAt": null
     },
@@ -5344,6 +6626,28 @@
         "uniformity": "A"
       },
       "firstSeenAt": null,
+      "testedAt": null
+    },
+    {
+      "id": "9f253492-827b-4942-85a8-e17219498356",
+      "name": "Kohaku",
+      "manufacturer": {
+        "ko": "테쿠사이",
+        "en": "Tekkusai"
+      },
+      "priceKrw": 59000,
+      "status": "proposed",
+      "saleStatus": "FOR_SALE",
+      "aliUrl": null,
+      "image": null,
+      "values": {
+        "base": "유리",
+        "material": "유리",
+        "mousepadLength": 450,
+        "thickness": 2,
+        "width": 500
+      },
+      "firstSeenAt": "2026-12-11T16:26:09.676Z",
       "testedAt": null
     },
     {
@@ -5470,7 +6774,9 @@
       "saleStatus": "FOR_SALE",
       "aliUrl": null,
       "image": null,
-      "values": {},
+      "values": {
+        "material": "천"
+      },
       "firstSeenAt": null,
       "testedAt": null
     },
@@ -5607,6 +6913,66 @@
       "testedAt": null
     },
     {
+      "id": "ad64857f-d37c-4e8a-ace7-fcaed51a4bd0",
+      "name": "mio",
+      "manufacturer": {
+        "ko": "디스포리아",
+        "en": "DYSPHORIA"
+      },
+      "priceKrw": 151700,
+      "status": "proposed",
+      "saleStatus": "FOR_SALE",
+      "aliUrl": null,
+      "image": null,
+      "values": {},
+      "firstSeenAt": "2026-12-11T16:26:09.676Z",
+      "testedAt": null
+    },
+    {
+      "id": "b0ea45f0-c88a-4ccb-bb61-e2a7db9d5115",
+      "name": "Rena",
+      "manufacturer": {
+        "ko": "쿄미",
+        "en": "Kyomi"
+      },
+      "priceKrw": 145100,
+      "status": "unreleased",
+      "saleStatus": "unreleased",
+      "aliUrl": null,
+      "image": null,
+      "values": {
+        "base": "유리",
+        "material": "유리",
+        "mousepadLength": 450,
+        "thickness": 1.7,
+        "width": 500
+      },
+      "firstSeenAt": "2026-12-11T16:26:09.676Z",
+      "testedAt": null
+    },
+    {
+      "id": "b19e27fe-8b62-41d0-9e73-b211e97b45bd",
+      "name": "Godzilla 70th Anniversary Glass",
+      "manufacturer": {
+        "ko": "아비터 스튜디오",
+        "en": "ARBITER STUDIO"
+      },
+      "priceKrw": 174000,
+      "status": "proposed",
+      "saleStatus": "FOR_SALE",
+      "aliUrl": null,
+      "image": null,
+      "values": {
+        "base": "유리",
+        "material": "유리",
+        "mousepadLength": 400,
+        "thickness": 3.2,
+        "width": 500
+      },
+      "firstSeenAt": "2026-12-11T16:26:09.676Z",
+      "testedAt": null
+    },
+    {
       "id": "b39c1503-1a3c-4f02-8024-8f06babea897",
       "name": "PREMIUM 2 OCEANUS",
       "manufacturer": {
@@ -5617,7 +6983,7 @@
       "status": "testing",
       "saleStatus": "FOR_SALE",
       "aliUrl": null,
-      "image": null,
+      "image": "/images/90caef71-f512-4107-9a1b-356d2bfcb58b.avif",
       "values": {
         "base": "포론",
         "material": "하이브리드",
@@ -5626,6 +6992,28 @@
         "width": 510
       },
       "firstSeenAt": null,
+      "testedAt": null
+    },
+    {
+      "id": "b4b8a8f6-2648-4d56-9a4e-334d6d5ecd1d",
+      "name": "Prosperity",
+      "manufacturer": {
+        "ko": "Padsmith",
+        "en": "Padsmith"
+      },
+      "priceKrw": 125300,
+      "status": "proposed",
+      "saleStatus": "FOR_SALE",
+      "aliUrl": null,
+      "image": null,
+      "values": {
+        "base": "유리",
+        "material": "유리",
+        "mousepadLength": 420,
+        "thickness": 2.5,
+        "width": 490
+      },
+      "firstSeenAt": "2026-12-11T16:26:09.676Z",
       "testedAt": null
     },
     {
@@ -5639,7 +7027,7 @@
       "status": "purchased",
       "saleStatus": "FOR_SALE",
       "aliUrl": null,
-      "image": null,
+      "image": "/images/c81075fd-e59e-4e93-bc7c-d31599037395.avif",
       "values": {
         "base": "포론",
         "material": "천",
@@ -5661,7 +7049,7 @@
       "status": "testing",
       "saleStatus": "FOR_SALE",
       "aliUrl": null,
-      "image": null,
+      "image": "/images/68f5a4bb-47a4-47ec-bfb1-082ebee94ce9.avif",
       "values": {
         "base": "포론",
         "material": "천",
@@ -5684,7 +7072,10 @@
       "saleStatus": "FOR_SALE",
       "aliUrl": null,
       "image": null,
-      "values": {},
+      "values": {
+        "material": "하이브리드",
+        "thickness": 4
+      },
       "firstSeenAt": null,
       "testedAt": null
     },
@@ -5715,7 +7106,7 @@
       "status": "reviewed",
       "saleStatus": "DISCONTINUED",
       "aliUrl": null,
-      "image": null,
+      "image": "/images/1a3a1cb7-47f7-46f0-83ff-55a322bb3e39.avif",
       "values": {
         "base": "고무",
         "dynamicFriction": 0.105,
@@ -5781,6 +7172,28 @@
       "testedAt": null
     },
     {
+      "id": "b9cab7f6-ccf0-45e4-9f20-7f53b1e87f6d",
+      "name": "Minami",
+      "manufacturer": {
+        "ko": "카나미",
+        "en": "Kanami"
+      },
+      "priceKrw": 165000,
+      "status": "proposed",
+      "saleStatus": "FOR_SALE",
+      "aliUrl": null,
+      "image": null,
+      "values": {
+        "base": "유리",
+        "material": "유리",
+        "mousepadLength": 420,
+        "thickness": 3,
+        "width": 490
+      },
+      "firstSeenAt": "2026-12-11T16:26:09.676Z",
+      "testedAt": null
+    },
+    {
       "id": "bd4eb84b-6854-4d74-b701-c1cac776309c",
       "name": "MPC450",
       "manufacturer": {
@@ -5825,6 +7238,28 @@
       "testedAt": null
     },
     {
+      "id": "bddb92bb-d84f-4ced-987b-3718a5dd1670",
+      "name": "SV BASE Haus Edition",
+      "manufacturer": {
+        "ko": "프리폴",
+        "en": "FreeFall"
+      },
+      "priceKrw": 45000,
+      "status": "proposed",
+      "saleStatus": "FOR_SALE",
+      "aliUrl": null,
+      "image": null,
+      "values": {
+        "base": "고무",
+        "material": "하이브리드",
+        "mousepadLength": 450,
+        "thickness": 3,
+        "width": 450
+      },
+      "firstSeenAt": "2026-12-11T16:26:09.676Z",
+      "testedAt": null
+    },
+    {
       "id": "beacb533-980e-4aee-aaa0-d2f5f72d8088",
       "name": "NINJA FX HAYATE-KOU SOFT",
       "manufacturer": {
@@ -5835,7 +7270,7 @@
       "status": "proposed",
       "saleStatus": "FOR_SALE",
       "aliUrl": null,
-      "image": null,
+      "image": "/images/39c30af8-29e2-42bc-8dfd-a6bbf14a9b21.avif",
       "values": {
         "base": "포론",
         "material": "하이브리드",
@@ -5898,8 +7333,12 @@
       "status": "proposed",
       "saleStatus": "FOR_SALE",
       "aliUrl": null,
-      "image": null,
-      "values": {},
+      "image": "/images/6c895934-358d-425c-a8a7-a8f3fd03a6a0.avif",
+      "values": {
+        "base": "유리",
+        "material": "유리",
+        "thickness": 2.5
+      },
       "firstSeenAt": null,
       "testedAt": null
     },
@@ -5948,6 +7387,28 @@
       "testedAt": null
     },
     {
+      "id": "c0b821ae-4158-4f48-8faf-61333ed3611b",
+      "name": "Akari",
+      "manufacturer": {
+        "ko": "글라스웍스",
+        "en": "GLSSWRKS"
+      },
+      "priceKrw": 157000,
+      "status": "proposed",
+      "saleStatus": "DISCONTINUED",
+      "aliUrl": null,
+      "image": null,
+      "values": {
+        "base": "유리",
+        "material": "유리",
+        "mousepadLength": 420,
+        "thickness": 3,
+        "width": 490
+      },
+      "firstSeenAt": "2026-12-11T16:26:09.676Z",
+      "testedAt": null
+    },
+    {
       "id": "c1224425-f297-4cfc-a26c-2d8c62b9a23f",
       "name": "Aqua Control Zero White",
       "manufacturer": {
@@ -5991,6 +7452,28 @@
         "width": 500
       },
       "firstSeenAt": null,
+      "testedAt": null
+    },
+    {
+      "id": "c14f8eb7-edbc-41a4-89c0-d21302d0e953",
+      "name": "Glimpse",
+      "manufacturer": {
+        "ko": "레이스",
+        "en": "Wraith"
+      },
+      "priceKrw": 69000,
+      "status": "proposed",
+      "saleStatus": "FOR_SALE",
+      "aliUrl": null,
+      "image": null,
+      "values": {
+        "base": "포론",
+        "material": "하이브리드",
+        "mousepadLength": 420,
+        "thickness": 4,
+        "width": 490
+      },
+      "firstSeenAt": "2026-12-11T16:26:09.676Z",
       "testedAt": null
     },
     {
@@ -6074,6 +7557,28 @@
       "testedAt": null
     },
     {
+      "id": "c3e378e8-2a37-421c-9984-0eeefe9cca6f",
+      "name": "FEATHER-FREE",
+      "manufacturer": {
+        "ko": "엉클판다",
+        "en": "Uncle Panda"
+      },
+      "priceKrw": 92300,
+      "status": "proposed",
+      "saleStatus": "FOR_SALE",
+      "aliUrl": null,
+      "image": null,
+      "values": {
+        "base": "유리",
+        "material": "유리",
+        "mousepadLength": 420,
+        "thickness": 3,
+        "width": 490
+      },
+      "firstSeenAt": "2026-12-11T16:26:09.676Z",
+      "testedAt": null
+    },
+    {
       "id": "c4310acf-2982-4005-81a0-080f87439538",
       "name": "Hyperion FIRM",
       "manufacturer": {
@@ -6084,7 +7589,7 @@
       "status": "testing",
       "saleStatus": "FOR_SALE",
       "aliUrl": null,
-      "image": null,
+      "image": "/images/62f62cf5-3c07-454f-9a5e-fa5d6e63b44e.avif",
       "values": {
         "base": "포론",
         "material": "천",
@@ -6106,7 +7611,7 @@
       "status": "arrived",
       "saleStatus": "DISCONTINUED",
       "aliUrl": null,
-      "image": null,
+      "image": "/images/e50cd510-8897-466b-a6d1-94b875fcf8d9.avif",
       "values": {
         "base": "포론",
         "eyejokerRating": "ANTICIPATING",
@@ -6135,6 +7640,28 @@
       "testedAt": null
     },
     {
+      "id": "c5c04080-6ed9-48ff-ac76-5be58e315ee2",
+      "name": "Genesis GRAVIS",
+      "manufacturer": {
+        "ko": "티볼루션",
+        "en": "teevolution"
+      },
+      "priceKrw": 59000,
+      "status": "proposed",
+      "saleStatus": "FOR_SALE",
+      "aliUrl": null,
+      "image": null,
+      "values": {
+        "base": "포론",
+        "material": "천",
+        "mousepadLength": 420,
+        "thickness": 4,
+        "width": 490
+      },
+      "firstSeenAt": "2026-12-11T16:26:09.676Z",
+      "testedAt": null
+    },
+    {
       "id": "c7c2491c-3471-49eb-973a-967d82c48267",
       "name": "NEON Blue",
       "manufacturer": {
@@ -6145,7 +7672,7 @@
       "status": "reviewed",
       "saleStatus": "FOR_SALE",
       "aliUrl": null,
-      "image": null,
+      "image": "/images/89cfe9df-2f97-44a5-ae7b-9f3256c1d111.avif",
       "values": {
         "base": "포론",
         "durability": "D",
@@ -6180,7 +7707,7 @@
         "ko": "판패드",
         "en": "PAN PAD"
       },
-      "priceKrw": 44600,
+      "priceKrw": 43800,
       "status": "reviewed",
       "saleStatus": "FOR_SALE",
       "aliUrl": null,
@@ -6209,7 +7736,7 @@
       "status": "reviewed",
       "saleStatus": "DISCONTINUED",
       "aliUrl": null,
-      "image": null,
+      "image": "/images/738862d3-cb2b-43d8-a09e-7edef2ec5b78.avif",
       "values": {
         "base": "고무",
         "durability": "F",
@@ -6244,13 +7771,35 @@
       "testedAt": null
     },
     {
+      "id": "c9cde410-5e16-4c71-a5f0-1671983bf2a5",
+      "name": "Origin Pro XSOFT",
+      "manufacturer": {
+        "ko": "엑스레이패드",
+        "en": "X-raypad"
+      },
+      "priceKrw": 56000,
+      "status": "proposed",
+      "saleStatus": "FOR_SALE",
+      "aliUrl": null,
+      "image": null,
+      "values": {
+        "base": "포론",
+        "material": "천",
+        "mousepadLength": 400,
+        "thickness": 4,
+        "width": 450
+      },
+      "firstSeenAt": "2026-12-11T16:26:09.676Z",
+      "testedAt": null
+    },
+    {
       "id": "c9e7cc0b-ddfb-4a89-a148-914cf24b7819",
       "name": "SP-004 miku (짭)",
       "manufacturer": {
         "ko": "판패드",
         "en": "PAN PAD"
       },
-      "priceKrw": 55700,
+      "priceKrw": 54700,
       "status": "reviewed",
       "saleStatus": "FOR_SALE",
       "aliUrl": null,
@@ -6266,6 +7815,22 @@
         "tendency": "극슬라이딩"
       },
       "firstSeenAt": null,
+      "testedAt": null
+    },
+    {
+      "id": "ca4d5ec6-6673-4b0d-a61b-f446fd9affeb",
+      "name": "DAZZLER",
+      "manufacturer": {
+        "ko": "겜용이",
+        "en": "Gameyonge"
+      },
+      "priceKrw": 55000,
+      "status": "proposed",
+      "saleStatus": "FOR_SALE",
+      "aliUrl": null,
+      "image": null,
+      "values": {},
+      "firstSeenAt": "2026-12-11T16:26:09.676Z",
       "testedAt": null
     },
     {
@@ -6341,7 +7906,7 @@
       "status": "proposed",
       "saleStatus": "DISCONTINUED",
       "aliUrl": null,
-      "image": null,
+      "image": "/images/ec04b2de-2113-4cca-9cb7-051c21a15398.avif",
       "values": {
         "base": "포론",
         "coating": "유리섬유",
@@ -6440,13 +8005,35 @@
       "testedAt": null
     },
     {
+      "id": "d41d26af-fa65-4424-8bca-8f468c9b898c",
+      "name": "HARUT",
+      "manufacturer": {
+        "ko": "락온기어",
+        "en": "Lock-On Gear"
+      },
+      "priceKrw": 130600,
+      "status": "proposed",
+      "saleStatus": "FOR_SALE",
+      "aliUrl": null,
+      "image": null,
+      "values": {
+        "base": "유리",
+        "material": "유리",
+        "mousepadLength": 420,
+        "thickness": 4,
+        "width": 490
+      },
+      "firstSeenAt": "2026-12-11T16:26:09.676Z",
+      "testedAt": null
+    },
+    {
       "id": "d4e375cf-0225-40e8-b0be-00ee60fd71f3",
       "name": "SP-004 Summer miku (짭)",
       "manufacturer": {
         "ko": "판패드",
         "en": "PAN PAD"
       },
-      "priceKrw": 55700,
+      "priceKrw": 54700,
       "status": "reviewed",
       "saleStatus": "FOR_SALE",
       "aliUrl": null,
@@ -6498,8 +8085,10 @@
       "status": "testing",
       "saleStatus": "FOR_SALE",
       "aliUrl": null,
-      "image": null,
-      "values": {},
+      "image": "/images/952924df-9b2e-41c5-a58e-2f6ad6e31858.avif",
+      "values": {
+        "material": "천"
+      },
       "firstSeenAt": null,
       "testedAt": null
     },
@@ -6520,6 +8109,28 @@
       "testedAt": null
     },
     {
+      "id": "d67b95a8-9268-4f32-a8ff-ee987180320b",
+      "name": "RAN V2",
+      "manufacturer": {
+        "ko": "루멘",
+        "en": "Lumen"
+      },
+      "priceKrw": 129000,
+      "status": "proposed",
+      "saleStatus": "FOR_SALE",
+      "aliUrl": null,
+      "image": null,
+      "values": {
+        "base": "유리",
+        "material": "유리",
+        "mousepadLength": 420,
+        "thickness": 3,
+        "width": 490
+      },
+      "firstSeenAt": "2026-12-11T16:26:09.676Z",
+      "testedAt": null
+    },
+    {
       "id": "d6d9bcb3-37e9-4edb-8486-77a244c456a9",
       "name": "Jupiter XSOFT",
       "manufacturer": {
@@ -6530,7 +8141,7 @@
       "status": "testing",
       "saleStatus": "FOR_SALE",
       "aliUrl": null,
-      "image": null,
+      "image": "/images/b92c8a94-d247-46d6-92f0-394d36a89a45.avif",
       "values": {
         "base": "포론",
         "material": "천",
@@ -6539,6 +8150,50 @@
         "width": 500
       },
       "firstSeenAt": null,
+      "testedAt": null
+    },
+    {
+      "id": "d71a7d9f-7ddf-44e3-a2dc-e296f59bb0c2",
+      "name": "The Last Stand V2 Glass",
+      "manufacturer": {
+        "ko": "텐타엑스",
+        "en": "TentaX"
+      },
+      "priceKrw": 117400,
+      "status": "proposed",
+      "saleStatus": "FOR_SALE",
+      "aliUrl": null,
+      "image": null,
+      "values": {
+        "base": "유리",
+        "material": "유리",
+        "mousepadLength": 420,
+        "thickness": 2.5,
+        "width": 490
+      },
+      "firstSeenAt": "2026-12-11T16:26:09.676Z",
+      "testedAt": null
+    },
+    {
+      "id": "d813d54c-b35d-4610-83a3-799d5ebe188f",
+      "name": "NAPOLI",
+      "manufacturer": {
+        "ko": "스페이스패드",
+        "en": "SpacePad"
+      },
+      "priceKrw": 45000,
+      "status": "proposed",
+      "saleStatus": "FOR_SALE",
+      "aliUrl": null,
+      "image": null,
+      "values": {
+        "base": "포론",
+        "material": "천",
+        "mousepadLength": 420,
+        "thickness": 4,
+        "width": 490
+      },
+      "firstSeenAt": "2026-12-11T16:26:09.676Z",
       "testedAt": null
     },
     {
@@ -6552,7 +8207,7 @@
       "status": "reviewed",
       "saleStatus": "FOR_SALE",
       "aliUrl": null,
-      "image": null,
+      "image": "/images/1970a803-6745-455e-9bde-f0010231f4f6.avif",
       "values": {
         "dynamicFrictionLegacy": 46,
         "eyejokerRating": "RECOMMENDED",
@@ -6578,7 +8233,7 @@
       "status": "testing",
       "saleStatus": "FOR_SALE",
       "aliUrl": null,
-      "image": null,
+      "image": "/images/a9b55d29-33b9-4289-9fd8-78f5b0069ba6.avif",
       "values": {
         "base": "포론",
         "material": "천",
@@ -6600,7 +8255,7 @@
       "status": "reviewed",
       "saleStatus": "DISCONTINUED",
       "aliUrl": null,
-      "image": null,
+      "image": "/images/bc0893ba-d27b-4fe2-aae9-fdcc4f10245a.avif",
       "values": {
         "base": "포론",
         "durability": "D",
@@ -6646,7 +8301,7 @@
       "status": "purchased",
       "saleStatus": "FOR_SALE",
       "aliUrl": null,
-      "image": "/images/bb5b9ace-1ad1-4efb-aed4-ab8b3e5d64bf.avif",
+      "image": "/images/20932eff-946b-4594-b05b-579002282ed9.avif",
       "values": {
         "base": "고무",
         "material": "천",
@@ -6746,6 +8401,50 @@
       "testedAt": null
     },
     {
+      "id": "dfdd8065-5f40-4aaa-8c90-46ed7a1659b6",
+      "name": "Thorn",
+      "manufacturer": {
+        "ko": "에임스타",
+        "en": "AimStar"
+      },
+      "priceKrw": 42000,
+      "status": "proposed",
+      "saleStatus": "FOR_SALE",
+      "aliUrl": null,
+      "image": null,
+      "values": {
+        "base": "포론",
+        "material": "천",
+        "mousepadLength": 420,
+        "thickness": 4,
+        "width": 490
+      },
+      "firstSeenAt": "2026-12-11T16:26:09.676Z",
+      "testedAt": null
+    },
+    {
+      "id": "e0872836-bde3-4c49-82e1-01cc4acc60ed",
+      "name": "Pro Series Meiy Glass",
+      "manufacturer": {
+        "ko": "펄사",
+        "en": "Pulsar"
+      },
+      "priceKrw": 158200,
+      "status": "proposed",
+      "saleStatus": "FOR_SALE",
+      "aliUrl": null,
+      "image": null,
+      "values": {
+        "base": "유리",
+        "material": "유리",
+        "mousepadLength": 420,
+        "thickness": 2.5,
+        "width": 490
+      },
+      "firstSeenAt": "2026-12-11T16:26:09.676Z",
+      "testedAt": null
+    },
+    {
       "id": "e1a4af34-cacf-4712-9b6c-f0a38354175b",
       "name": "ROG HONE ACE AIM LAB",
       "manufacturer": {
@@ -6797,7 +8496,7 @@
         "ko": "판패드",
         "en": "PAN PAD"
       },
-      "priceKrw": 58700,
+      "priceKrw": 57600,
       "status": "reviewed",
       "saleStatus": "FOR_SALE",
       "aliUrl": null,
@@ -6826,10 +8525,11 @@
       "status": "testing",
       "saleStatus": "FOR_SALE",
       "aliUrl": null,
-      "image": null,
+      "image": "/images/64a38914-0890-42bf-bf46-8571ee66de7e.avif",
       "values": {
         "material": "하이브리드",
         "mousepadLength": 420,
+        "thickness": 4,
         "width": 490
       },
       "firstSeenAt": null,
@@ -6995,7 +8695,7 @@
       "status": "arrived",
       "saleStatus": "FOR_SALE",
       "aliUrl": null,
-      "image": null,
+      "image": "/images/ebe6895f-405a-425d-90c3-971fd0b742e3.avif",
       "values": {
         "base": "포론",
         "material": "하이브리드",
@@ -7063,7 +8763,7 @@
       "status": "reviewed",
       "saleStatus": "FOR_SALE",
       "aliUrl": null,
-      "image": null,
+      "image": "/images/250ce5a6-29c9-42a7-844f-5c8065a8c996.avif",
       "values": {
         "base": "고무",
         "durability": "F",
@@ -7148,13 +8848,35 @@
       "status": "arrived",
       "saleStatus": "FOR_SALE",
       "aliUrl": null,
-      "image": null,
+      "image": "/images/3e8acbc3-f705-4a1f-b37f-db1c3f4414d1.avif",
       "values": {
         "mousepadLength": 500,
         "thickness": 4,
         "width": 500
       },
       "firstSeenAt": null,
+      "testedAt": null
+    },
+    {
+      "id": "e73a7107-7061-4277-9198-56f4e1a297d2",
+      "name": "Fumo x AlienStage Glass",
+      "manufacturer": {
+        "ko": "후모",
+        "en": "Fumo"
+      },
+      "priceKrw": 139000,
+      "status": "proposed",
+      "saleStatus": "FOR_SALE",
+      "aliUrl": null,
+      "image": null,
+      "values": {
+        "base": "유리",
+        "material": "유리",
+        "mousepadLength": 420,
+        "thickness": 3,
+        "width": 490
+      },
+      "firstSeenAt": "2026-12-11T16:26:09.676Z",
       "testedAt": null
     },
     {
@@ -7168,7 +8890,7 @@
       "status": "proposed",
       "saleStatus": "FOR_SALE",
       "aliUrl": null,
-      "image": null,
+      "image": "/images/83408185-5a3d-4f3a-acf5-92bfda3fbe2b.avif",
       "values": {
         "mousepadLength": 420,
         "thickness": 4,
@@ -7188,7 +8910,7 @@
       "status": "reviewed",
       "saleStatus": "FOR_SALE",
       "aliUrl": null,
-      "image": null,
+      "image": "/images/3ef296f9-184a-448b-9123-817121dbaa5a.avif",
       "values": {
         "base": "포론",
         "dynamicFriction": 0.108,
@@ -7209,6 +8931,28 @@
       "testedAt": null
     },
     {
+      "id": "eb0892c1-fdb3-47b5-9780-09a8bcf0643d",
+      "name": "Butterfly",
+      "manufacturer": {
+        "ko": "베레 게이밍",
+        "en": "Behre Gaming"
+      },
+      "priceKrw": 23900,
+      "status": "proposed",
+      "saleStatus": "FOR_SALE",
+      "aliUrl": null,
+      "image": null,
+      "values": {
+        "base": "포론",
+        "material": "천",
+        "mousepadLength": 420,
+        "thickness": 4,
+        "width": 490
+      },
+      "firstSeenAt": "2026-12-11T16:26:09.676Z",
+      "testedAt": null
+    },
+    {
       "id": "eb34ded7-1a14-43b5-9d39-8befc404de24",
       "name": "H-SR 3(G-SR 3 큰 버전)",
       "manufacturer": {
@@ -7219,7 +8963,7 @@
       "status": "proposed",
       "saleStatus": "FOR_SALE",
       "aliUrl": null,
-      "image": null,
+      "image": "/images/32e5efa5-8d4d-4df1-b8ba-c4100070a135.avif",
       "values": {
         "base": "고무",
         "material": "천",
@@ -7241,7 +8985,7 @@
       "status": "testing",
       "saleStatus": "FOR_SALE",
       "aliUrl": null,
-      "image": null,
+      "image": "/images/68266b26-36ad-4442-b0e3-32e2e74400ed.avif",
       "values": {
         "base": "포론",
         "material": "천",
@@ -7263,7 +9007,7 @@
       "status": "reviewed",
       "saleStatus": "DISCONTINUED",
       "aliUrl": null,
-      "image": null,
+      "image": "/images/8ee46fbd-fa60-433f-9ede-869812933977.avif",
       "values": {
         "base": "고무",
         "durability": "C",
@@ -7303,7 +9047,7 @@
       "status": "proposed",
       "saleStatus": "FOR_SALE",
       "aliUrl": null,
-      "image": null,
+      "image": "/images/9144105e-714e-47d1-8fbe-6ea21a91f732.avif",
       "values": {
         "base": "고무",
         "material": "천",
@@ -7325,7 +9069,7 @@
       "status": "arrived",
       "saleStatus": "FOR_SALE",
       "aliUrl": null,
-      "image": null,
+      "image": "/images/fcfedba3-8649-4cc7-93a4-a308e627f0d3.avif",
       "values": {
         "base": "포론",
         "material": "천",
@@ -7376,6 +9120,22 @@
       "testedAt": null
     },
     {
+      "id": "ee03718d-3777-49a1-a62a-f50582c0a3bf",
+      "name": "BLUE",
+      "manufacturer": {
+        "ko": "엉클판다",
+        "en": "Uncle Panda"
+      },
+      "priceKrw": 78900,
+      "status": "proposed",
+      "saleStatus": "FOR_SALE",
+      "aliUrl": null,
+      "image": null,
+      "values": {},
+      "firstSeenAt": "2026-12-11T16:26:09.676Z",
+      "testedAt": null
+    },
+    {
       "id": "ee3a8fa6-87d2-46cc-bd8f-213910d27e73",
       "name": "H-SR-SE Blue 2",
       "manufacturer": {
@@ -7386,7 +9146,7 @@
       "status": "proposed",
       "saleStatus": "FOR_SALE",
       "aliUrl": null,
-      "image": null,
+      "image": "/images/ab9976ca-0bcf-441b-b2dd-e867ba3fca6a.avif",
       "values": {
         "base": "고무",
         "firmwareVersion": "G-SR-SE의 신형. 습기 저항이 올라갔다고 함. 그 중에 앞이 G붙은건 기존 사이즈 H 붙은건 큰 버전",
@@ -7486,6 +9246,28 @@
       "testedAt": null
     },
     {
+      "id": "effcdd92-640a-46de-b0fc-92e61f3a7be8",
+      "name": "ULTRAPAD S4 ZERO DAY",
+      "manufacturer": {
+        "ko": "탈론게임즈",
+        "en": "TALONGAMES"
+      },
+      "priceKrw": 139800,
+      "status": "proposed",
+      "saleStatus": "FOR_SALE",
+      "aliUrl": null,
+      "image": null,
+      "values": {
+        "base": "유리",
+        "material": "유리",
+        "mousepadLength": 420,
+        "thickness": 2,
+        "width": 490
+      },
+      "firstSeenAt": "2026-12-11T16:26:09.676Z",
+      "testedAt": null
+    },
+    {
       "id": "f06f149c-f1c1-43d1-b98d-551efca83c58",
       "name": "QcK",
       "manufacturer": {
@@ -7496,7 +9278,7 @@
       "status": "proposed",
       "saleStatus": "FOR_SALE",
       "aliUrl": null,
-      "image": null,
+      "image": "/images/b5b9f117-6f48-40c8-a6e5-34d15420bbfd.avif",
       "values": {
         "base": "고무",
         "material": "천",
@@ -7518,7 +9300,7 @@
       "status": "reviewed",
       "saleStatus": "FOR_SALE",
       "aliUrl": "https://s.click.aliexpress.com/e/_oEZGkSi",
-      "image": null,
+      "image": "/images/0ed3de66-3cd9-4058-8512-38363d737b99.avif",
       "values": {
         "base": "고무",
         "durability": "D",
@@ -7548,6 +9330,28 @@
       "testedAt": null
     },
     {
+      "id": "f1be4da4-10ca-46b3-9fb1-eaec6672639f",
+      "name": "Jinsoku Edgeless",
+      "manufacturer": {
+        "ko": "텐타엑스",
+        "en": "TentaX"
+      },
+      "priceKrw": 52800,
+      "status": "proposed",
+      "saleStatus": "FOR_SALE",
+      "aliUrl": null,
+      "image": null,
+      "values": {
+        "base": "포론",
+        "material": "천",
+        "mousepadLength": 420,
+        "thickness": 3.5,
+        "width": 490
+      },
+      "firstSeenAt": "2026-12-11T16:26:09.676Z",
+      "testedAt": null
+    },
+    {
       "id": "f2743258-ea6f-4f89-b901-d6ed1ecd2039",
       "name": "PE Black",
       "manufacturer": {
@@ -7558,7 +9362,7 @@
       "status": "arrived",
       "saleStatus": "FOR_SALE",
       "aliUrl": null,
-      "image": null,
+      "image": "/images/90e9a974-3127-4a6c-b214-e11ec53e547a.avif",
       "values": {
         "base": "고무",
         "material": "천",
@@ -7580,7 +9384,7 @@
       "status": "arrived",
       "saleStatus": "FOR_SALE",
       "aliUrl": null,
-      "image": null,
+      "image": "/images/f368b2dc-2b5d-4d3d-bbed-959738e27563.avif",
       "values": {
         "base": "고무",
         "material": "천",
@@ -7589,6 +9393,28 @@
         "width": 460
       },
       "firstSeenAt": null,
+      "testedAt": null
+    },
+    {
+      "id": "f2f777ca-ed2b-463d-ab59-34f60af371d8",
+      "name": "Tang Dao (당도)",
+      "manufacturer": {
+        "ko": "타이거 게이밍",
+        "en": "ESPTiger"
+      },
+      "priceKrw": 49000,
+      "status": "proposed",
+      "saleStatus": "FOR_SALE",
+      "aliUrl": null,
+      "image": null,
+      "values": {
+        "base": "포론",
+        "material": "천",
+        "mousepadLength": 400,
+        "thickness": 4,
+        "width": 480
+      },
+      "firstSeenAt": "2026-12-11T16:26:09.676Z",
       "testedAt": null
     },
     {
@@ -7618,7 +9444,7 @@
       "status": "proposed",
       "saleStatus": "FOR_SALE",
       "aliUrl": null,
-      "image": null,
+      "image": "/images/4cb7991e-d4f0-4841-a123-53d50e007fa5.avif",
       "values": {
         "base": "포론",
         "material": "천",
@@ -7684,7 +9510,7 @@
       "status": "arrived",
       "saleStatus": "FOR_SALE",
       "aliUrl": null,
-      "image": null,
+      "image": "/images/9c074b88-2c41-4e3d-b9ef-7e738ec52e81.avif",
       "values": {
         "base": "유리",
         "coating": "특수코팅",
@@ -7694,6 +9520,28 @@
         "width": 450
       },
       "firstSeenAt": null,
+      "testedAt": null
+    },
+    {
+      "id": "f7fbc9ea-ebeb-4866-bb99-9fa173ee8d20",
+      "name": "Wu Jie (무계)",
+      "manufacturer": {
+        "ko": "타이거 게이밍",
+        "en": "ESPTiger"
+      },
+      "priceKrw": 49000,
+      "status": "proposed",
+      "saleStatus": "FOR_SALE",
+      "aliUrl": null,
+      "image": null,
+      "values": {
+        "base": "포론",
+        "material": "하이브리드",
+        "mousepadLength": 400,
+        "thickness": 4,
+        "width": 480
+      },
+      "firstSeenAt": "2026-12-11T16:26:09.676Z",
       "testedAt": null
     },
     {
@@ -7707,7 +9555,7 @@
       "status": "purchased",
       "saleStatus": "FOR_SALE",
       "aliUrl": null,
-      "image": null,
+      "image": "/images/1c978ed3-7d5e-442a-84fc-1ddf8615e627.avif",
       "values": {
         "base": "포론",
         "eyejokerRating": "ANTICIPATING",
@@ -7717,6 +9565,28 @@
         "width": 500
       },
       "firstSeenAt": null,
+      "testedAt": null
+    },
+    {
+      "id": "f9c2ba0c-6d2d-43f2-b8c5-36108bfeaaa9",
+      "name": "Heavy Bee SOFT",
+      "manufacturer": {
+        "ko": "엑스레이패드",
+        "en": "X-raypad"
+      },
+      "priceKrw": 51900,
+      "status": "proposed",
+      "saleStatus": "FOR_SALE",
+      "aliUrl": null,
+      "image": null,
+      "values": {
+        "base": "포론",
+        "material": "천",
+        "mousepadLength": 400,
+        "thickness": 4,
+        "width": 450
+      },
+      "firstSeenAt": "2026-12-11T16:26:09.676Z",
       "testedAt": null
     },
     {
@@ -7784,7 +9654,7 @@
       "status": "testing",
       "saleStatus": "FOR_SALE",
       "aliUrl": null,
-      "image": null,
+      "image": "/images/a9645787-0563-462c-ae97-d61ba7bd4c5a.avif",
       "values": {
         "base": "포론",
         "material": "천",
@@ -7806,7 +9676,7 @@
       "status": "testing",
       "saleStatus": "FOR_SALE",
       "aliUrl": null,
-      "image": null,
+      "image": "/images/4d590302-435d-4025-931c-6121feaa9d3a.avif",
       "values": {
         "base": "고무",
         "material": "천",
@@ -7828,7 +9698,7 @@
       "status": "testing",
       "saleStatus": "FOR_SALE",
       "aliUrl": null,
-      "image": null,
+      "image": "/images/f951175a-b681-49ba-a028-fb11f98e88c9.avif",
       "values": {
         "base": "포론",
         "material": "하이브리드",
@@ -7850,7 +9720,7 @@
       "status": "reviewed",
       "saleStatus": "FOR_SALE",
       "aliUrl": "https://s.click.aliexpress.com/e/_omMyNTu",
-      "image": null,
+      "image": "/images/e4fe950a-5eb8-48d8-9abb-c501d388cc15.avif",
       "values": {
         "base": "고무",
         "durability": "B",

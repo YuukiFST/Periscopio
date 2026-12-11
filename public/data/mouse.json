@@ -5359,7 +5359,7 @@
         "ko": "라푸",
         "en": "RAPOO"
       },
-      "priceKrw": 80200,
+      "priceKrw": 78700,
       "status": "proposed",
       "saleStatus": "FOR_SALE",
       "aliUrl": null,
@@ -5405,6 +5405,7 @@
       "values": {
         "acceleration": 50,
         "dpiMax": 30000,
+        "encoder": "optical",
         "height": 40.2,
         "holeBody": "no",
         "housingMouse": [
@@ -5420,6 +5421,7 @@
         "sensor": "paw3950",
         "sensorLodMode": "options",
         "sensorLodOptions": "0.7, 1.0, 2.0 mm",
+        "switch": "huanoTransparentBlueShellPinkDot",
         "weight": 65
       },
       "firstSeenAt": null,
@@ -5491,7 +5493,7 @@
         "ko": "VGN",
         "en": "VGN"
       },
-      "priceKrw": 28000,
+      "priceKrw": 27400,
       "status": "reviewed",
       "saleStatus": "FOR_SALE",
       "aliUrl": "https://s.click.aliexpress.com/e/_c4UrtAu7",
@@ -5639,12 +5641,21 @@
         "dpiMax": 60000,
         "dpiStep": 1,
         "encoder": "optical",
+        "height": 39,
+        "housingMouse": [
+          "대칭"
+        ],
         "ips": 750,
+        "length": 119,
+        "maxPollingRate": "8000",
+        "maxWidth": 62,
+        "mouseConnection": "유무선",
         "mouseMcu": "nordicnrf54lm20",
         "sensor": "paw3955ultimate",
         "sensorLodMode": "range",
         "sensorLodOptions": "0.7~1.7 mm (11 steps)",
-        "switch": "rapooOptical"
+        "switch": "rapooOptical",
+        "weight": 52
       },
       "firstSeenAt": null,
       "testedAt": null
@@ -5656,7 +5667,7 @@
         "ko": "글로리어스",
         "en": "Glorious"
       },
-      "priceKrw": 215000,
+      "priceKrw": 211100,
       "status": "proposed",
       "saleStatus": "FOR_SALE",
       "aliUrl": null,
@@ -5892,7 +5903,7 @@
         "ko": "발키리",
         "en": "VALKYRIE"
       },
-      "priceKrw": 9900,
+      "priceKrw": 9700,
       "status": "testing",
       "saleStatus": "FOR_SALE",
       "aliUrl": null,
@@ -5994,7 +6005,7 @@
         "ko": "엠초스",
         "en": "MCHOSE"
       },
-      "priceKrw": 56200,
+      "priceKrw": 55200,
       "status": "testing",
       "saleStatus": "FOR_SALE",
       "aliUrl": null,
@@ -6036,18 +6047,29 @@
         "ko": "어택샤크",
         "en": "AttackShark"
       },
-      "priceKrw": 49100,
+      "priceKrw": 48200,
       "status": "proposed",
       "saleStatus": "FOR_SALE",
       "aliUrl": null,
       "image": null,
       "values": {
+        "acceleration": 40,
+        "battery": "500",
         "dpiMax": 12000,
+        "encoder": "ttcSilver",
+        "height": 40,
         "housingMouse": [
           "비대칭"
         ],
+        "ips": 400,
+        "length": 128,
+        "maxPollingRate": "1000",
+        "maxWidth": 64,
+        "mouseConnection": "유무선",
         "mouseMcu": "bekenbk3633",
+        "port": "usbTypeC",
         "sensor": "paw3315",
+        "switch": "omron100m",
         "weight": 66
       },
       "firstSeenAt": null,
@@ -6138,21 +6160,26 @@
         "ko": "아우라",
         "en": "AULA"
       },
-      "priceKrw": 30000,
+      "priceKrw": 29400,
       "status": "proposed",
       "saleStatus": "FOR_SALE",
       "aliUrl": null,
       "image": null,
       "values": {
         "acceleration": 50,
+        "battery": "600",
         "dpiMax": 26000,
         "dpiStep": 50,
+        "height": 39.85,
         "ips": 650,
+        "length": 125.39,
         "maxPollingRate": "8000",
+        "maxWidth": 63.7,
         "mouseConnection": "유무선",
         "sensor": "paw3395",
         "sensorLodMode": "options",
-        "sensorLodOptions": "1.0, 2.0 mm"
+        "sensorLodOptions": "1.0, 2.0 mm",
+        "weight": 58
       },
       "firstSeenAt": null,
       "testedAt": null
@@ -6168,11 +6195,20 @@
       "status": "proposed",
       "saleStatus": "FOR_SALE",
       "aliUrl": null,
-      "image": null,
+      "image": "/images/2607ddfc-0b00-4e6f-a417-fedfa594ccbb.avif",
       "values": {
+        "acceleration": 50,
+        "battery": "500",
+        "dpiMax": 20000,
+        "encoder": "fSwitch",
+        "height": 40.5,
         "housingMouse": [
           "대칭"
         ],
+        "ips": 500,
+        "length": 125.5,
+        "maxWidth": 63.3,
+        "mouseConnection": "유무선",
         "weight": 60
       },
       "firstSeenAt": null,
@@ -6185,11 +6221,11 @@
         "ko": "ATK",
         "en": "ATK"
       },
-      "priceKrw": 141100,
+      "priceKrw": 138500,
       "status": "proposed",
       "saleStatus": "FOR_SALE",
       "aliUrl": null,
-      "image": null,
+      "image": "/images/7102d6b4-4fa4-4ea2-95df-e985e23a0afe.avif",
       "values": {
         "acceleration": 75,
         "battery": "300",
@@ -6230,8 +6266,10 @@
       "aliUrl": null,
       "image": "/images/7e933d8a-b783-4a58-86cd-0e4c8817d8d1.avif",
       "values": {
+        "acceleration": 50,
         "clickGhosting": false,
         "dpiMax": 20000,
+        "encoder": "ttcSilver",
         "eyejokerRating": "NO_RECOMMENDATION",
         "height": 35,
         "holeBody": "yes",
@@ -6414,11 +6452,11 @@
         "ko": "에임원",
         "en": "AIM1"
       },
-      "priceKrw": 143800,
+      "priceKrw": 139000,
       "status": "proposed",
       "saleStatus": "FOR_SALE",
       "aliUrl": null,
-      "image": null,
+      "image": "/images/386b972b-49d5-49c8-af40-ea60de93c5a6.avif",
       "values": {
         "acceleration": 50,
         "dpiMax": 30000,
@@ -6432,9 +6470,11 @@
         "maxPollingRate": "8000",
         "maxWidth": 61,
         "mouseConnection": "유무선",
+        "port": "usbTypeC",
         "sensor": "paw3950",
         "sensorLodMode": "options",
         "sensorLodOptions": "0.7, 1.0, 2.0 mm",
+        "switch": "omronOptical",
         "weight": 45
       },
       "firstSeenAt": null,
@@ -6507,7 +6547,7 @@
         "ko": "Mivix",
         "en": "Mivix"
       },
-      "priceKrw": 65800,
+      "priceKrw": 64600,
       "status": "unreleased",
       "saleStatus": "unreleased",
       "aliUrl": null,
@@ -6515,6 +6555,8 @@
       "values": {
         "dpiMax": 4000,
         "height": 13.5,
+        "length": 51.5,
+        "maxWidth": 45,
         "mouseConnection": "유무선",
         "port": "usbTypeC",
         "weight": 38
@@ -6582,13 +6624,15 @@
       "priceKrw": 79000,
       "status": "proposed",
       "saleStatus": "FOR_SALE",
-      "aliUrl": null,
+      "aliUrl": "https://s.click.aliexpress.com/e/_c3Mh91XR",
       "image": "/images/dfae22fa-b7e7-475c-a995-4faf0ff995ec.avif",
       "values": {
         "acceleration": 50,
         "battery": "500",
         "dpiMax": 30000,
+        "encoder": "ttcGold",
         "height": 38.3,
+        "holeBody": "no",
         "housingMouse": [
           "대칭"
         ],
@@ -6620,6 +6664,7 @@
       "aliUrl": null,
       "image": null,
       "values": {
+        "acceleration": 60,
         "battery": "300",
         "dpiMax": 65000,
         "encoder": "ttcGold",
@@ -6627,6 +6672,7 @@
         "housingMouse": [
           "비대칭"
         ],
+        "ips": 750,
         "length": 125,
         "maxPollingRate": "8000",
         "maxWidth": 68,
@@ -6953,9 +6999,20 @@
       "image": "/images/d9bfd05c-3c08-4d8b-a549-87db0293bd28.avif",
       "values": {
         "acceleration": 60,
+        "battery": "500",
         "dpiMax": 40000,
+        "encoder": "TTC Optical",
+        "height": 40.5,
+        "housingMouse": [
+          "비대칭"
+        ],
         "ips": 750,
-        "sensor": "paw3955turbo"
+        "length": 122.6,
+        "maxPollingRate": "8000",
+        "maxWidth": 62.6,
+        "mouseConnection": "유무선",
+        "sensor": "paw3955turbo",
+        "weight": 52
       },
       "firstSeenAt": null,
       "testedAt": null
@@ -7137,7 +7194,9 @@
       "image": "/images/4a79e9ee-03f3-4c84-b983-ba79f9a67254.avif",
       "values": {
         "acceleration": 50,
+        "battery": "800",
         "dpiMax": 30000,
+        "encoder": "fSwitchE10",
         "height": 39.1,
         "housingMouse": [
           "대칭"
@@ -7146,10 +7205,13 @@
         "length": 123.7,
         "maxPollingRate": "1000",
         "maxWidth": 64.6,
+        "mouseConnection": "유무선",
         "mouseMcu": "nordicnrf52840",
+        "port": "usbTypeC",
         "sensor": "paw3395ultra",
         "sensorLodMode": "options",
         "sensorLodOptions": "1.0, 2.0 mm",
+        "switch": "huanoIceBerryPinkDot",
         "weight": 55
       },
       "firstSeenAt": null,
@@ -7162,7 +7224,7 @@
         "ko": "NovelKeys",
         "en": "NovelKeys"
       },
-      "priceKrw": 114200,
+      "priceKrw": 112100,
       "status": "unreleased",
       "saleStatus": "unreleased",
       "aliUrl": null,
@@ -7171,7 +7233,11 @@
         "acceleration": 50,
         "battery": "230",
         "dpiMax": 30000,
+        "encoder": "ttcGold",
         "height": 41,
+        "housingMouse": [
+          "대칭"
+        ],
         "ips": 750,
         "length": 119.5,
         "maxPollingRate": "8000",
@@ -7205,13 +7271,17 @@
         "dpiMax": 60000,
         "dpiStep": 1,
         "encoder": "optical",
+        "height": 39,
         "housingMouse": [
           "대칭"
         ],
         "ips": 750,
+        "length": 119,
         "maxPollingRate": "8000",
+        "maxWidth": 62,
         "mouseConnection": "유무선",
         "mouseMcu": "nordicnrf54l15",
+        "port": "usbTypeC",
         "sensor": "paw3955ultimate",
         "sensorLodMode": "range",
         "sensorLodOptions": "0.7~1.7 mm (11 steps)",
@@ -7313,6 +7383,7 @@
         "maxPollingRate": "1000",
         "maxWidth": 64,
         "mouseConnection": "유무선",
+        "mouseMcu": "nordicnrf52833",
         "optimalResponseSpeed": 2,
         "optimalStddev": 0.29,
         "overallRatingMouse": "UNRATED",
@@ -7333,6 +7404,7 @@
         "sensorLodOptions": "1.0, 2.0 mm",
         "slamClick": false,
         "slamClickPrevention": false,
+        "switch": "Huano 80M",
         "weight": 55
       },
       "firstSeenAt": null,
@@ -7405,18 +7477,23 @@
         "ko": "KYSONA",
         "en": "KYSONA"
       },
-      "priceKrw": 61800,
-      "status": "earlyAccess",
+      "priceKrw": 60700,
+      "status": "reviewed",
       "saleStatus": "FOR_SALE",
       "aliUrl": "https://s.click.aliexpress.com/e/_c3dvATT1",
       "image": "/images/1184275c-6960-4ebc-8f79-17bc5413b045.avif",
       "values": {
         "acceleration": 50,
         "battery": "500",
+        "clickGhosting": false,
+        "debounce": 19,
+        "detachAvgWireless": 2.35,
+        "detachStddevWireless": 0.3,
         "dpiMax": 26000,
         "dpiStep": 50,
         "earlyAccessAt": "2026-11-18T00:00:00.000Z",
         "encoder": "ttcDustproofSilver",
+        "eyejokerRating": "MILD_RECOMMENDATION",
         "firmwareVersion": "ID2524_v301",
         "height": 40,
         "holeBody": "no",
@@ -7425,6 +7502,7 @@
         ],
         "ips": 650,
         "length": 127.5,
+        "lodMin": 0.6,
         "maxPollingRate": "8000",
         "maxWidth": 64.3,
         "mouseConnection": "유무선",
@@ -7432,18 +7510,29 @@
           "POLYMER"
         ],
         "mouseMcu": "panchippan1080ua3c",
+        "overallRatingMouse": "TIER_0",
+        "pcbAvgOptimal": 2.36,
+        "pcbAvgOptimalDetach": 2.35,
+        "pcbAvgWireless": 2.36,
+        "pcbStddevOptimal": 0.28,
+        "pcbStddevOptimalDetach": 0.3,
+        "pcbStddevWireless": 0.28,
         "port": "usbTypeC",
         "publicReleaseAt": "2026-11-25T00:00:00.000Z",
         "sensor": "paw3395",
+        "sensorAvgWireless": 1.04,
+        "sensorDeviationWireless": 0.14,
         "sensorLodMode": "options",
         "sensorLodOptions": "1.0, 2.0 mm",
         "sideSwitch": "ttcMicroSwitch",
+        "slamClick": true,
+        "slamClickPrevention": false,
         "switch": "huanoTransparentGreenShellWhiteDot",
         "weight": 49,
         "wheelSwitch": "2핀 택트"
       },
       "firstSeenAt": null,
-      "testedAt": null
+      "testedAt": "2026-12-11T16:26:09.676Z"
     },
     {
       "id": "1679f869-26b8-40c8-9a9d-24629524c170",
@@ -7511,7 +7600,7 @@
         "ko": "엠초스",
         "en": "MCHOSE"
       },
-      "priceKrw": 46100,
+      "priceKrw": 45200,
       "status": "reviewed",
       "saleStatus": "FOR_SALE",
       "aliUrl": null,
@@ -7752,7 +7841,7 @@
         "ko": "어택샤크",
         "en": "AttackShark"
       },
-      "priceKrw": 107500,
+      "priceKrw": 105500,
       "status": "proposed",
       "saleStatus": "FOR_SALE",
       "aliUrl": null,
@@ -7797,6 +7886,7 @@
       "image": "/images/c6640194-5254-4887-9031-5ed58e0d939e.avif",
       "values": {
         "acceleration": 50,
+        "battery": "450",
         "clickGhosting": false,
         "debounce": 15,
         "dpiMax": 19000,
@@ -7840,11 +7930,11 @@
         "ko": "펄사",
         "en": "Pulsar"
       },
-      "priceKrw": 188000,
+      "priceKrw": 184600,
       "status": "arrived",
       "saleStatus": "FOR_SALE",
       "aliUrl": null,
-      "image": null,
+      "image": "/images/956b4c0d-b808-4f94-9231-4d3501733c08.avif",
       "values": {
         "acceleration": 70,
         "dpiMax": 42000,
@@ -7859,6 +7949,7 @@
         "maxPollingRate": "8000",
         "maxWidth": 62.3,
         "mouseConnection": "유무선",
+        "mouseMcu": "nordicnrf54l15",
         "port": "usbTypeC",
         "sensor": "XS-2",
         "sensorLodMode": "range",
@@ -8173,7 +8264,7 @@
         "ko": "산와 서플라이",
         "en": "Sanwa Supply"
       },
-      "priceKrw": 46600,
+      "priceKrw": 45000,
       "status": "proposed",
       "saleStatus": "FOR_SALE",
       "aliUrl": null,
@@ -8279,14 +8370,20 @@
       "image": "/images/8ad2b728-f754-4744-be00-4627d728689e.avif",
       "values": {
         "acceleration": 60,
+        "battery": "500",
         "dpiMax": 40000,
+        "encoder": "ttcGold",
         "housingMouse": [
           "대칭"
         ],
         "ips": 750,
         "maxPollingRate": "8000",
         "mouseConnection": "유무선",
-        "sensor": "paw3955"
+        "mouseMcu": "nordicnrf54l15",
+        "port": "usbTypeC",
+        "sensor": "paw3955",
+        "switch": "omronOptical",
+        "weight": 63
       },
       "firstSeenAt": null,
       "testedAt": null
@@ -8339,7 +8436,7 @@
         "ko": "키크론",
         "en": "Keychron"
       },
-      "priceKrw": 126700,
+      "priceKrw": 122500,
       "status": "proposed",
       "saleStatus": "FOR_SALE",
       "aliUrl": null,
@@ -8449,7 +8546,7 @@
       "priceKrw": null,
       "status": "proposed",
       "saleStatus": "FOR_SALE",
-      "aliUrl": null,
+      "aliUrl": "https://s.click.aliexpress.com/e/_c3qgfwhn",
       "image": "/images/398bfcff-bcc0-4de7-81ba-6ad3f47a15ae.avif",
       "values": {
         "dpiMax": 12800,
@@ -8603,6 +8700,7 @@
       "values": {
         "acceleration": 50,
         "dpiMax": 30000,
+        "encoder": "optical",
         "height": 38.1,
         "holeBody": "no",
         "housingMouse": [
@@ -8665,13 +8763,29 @@
       "testedAt": null
     },
     {
+      "id": "211ac9ed-83c0-408c-81a7-496ff7dfafad",
+      "name": "G7 Pro Max",
+      "manufacturer": {
+        "ko": "머신아이크",
+        "en": "Machenike"
+      },
+      "priceKrw": 39300,
+      "status": "purchased",
+      "saleStatus": "FOR_SALE",
+      "aliUrl": null,
+      "image": null,
+      "values": {},
+      "firstSeenAt": "2026-12-11T16:26:09.676Z",
+      "testedAt": null
+    },
+    {
       "id": "21d8de28-9a93-437e-82c4-cc0b22564dc3",
       "name": "FLX 7",
       "manufacturer": {
         "ko": "간스",
         "en": "GANSS"
       },
-      "priceKrw": 40000,
+      "priceKrw": 39300,
       "status": "proposed",
       "saleStatus": "FOR_SALE",
       "aliUrl": null,
@@ -8680,12 +8794,17 @@
         "acceleration": 35,
         "battery": "300",
         "dpiMax": 12000,
+        "height": 38.7,
+        "holeBody": "no",
         "housingMouse": [
           "대칭"
         ],
         "ips": 300,
+        "length": 120,
         "maxPollingRate": "1000",
+        "maxWidth": 60.8,
         "mouseConnection": "유무선",
+        "mouseMcu": "bekenbk3633",
         "port": "usbTypeC",
         "sensor": "paw3311",
         "weight": 69.3
@@ -8700,7 +8819,7 @@
         "ko": "ATK",
         "en": "ATK"
       },
-      "priceKrw": 70800,
+      "priceKrw": 69500,
       "status": "reviewed",
       "saleStatus": "FOR_SALE",
       "aliUrl": "https://s.click.aliexpress.com/e/_c2vNiPcp",
@@ -8831,8 +8950,28 @@
       "status": "unreleased",
       "saleStatus": "unreleased",
       "aliUrl": null,
-      "image": null,
-      "values": {},
+      "image": "/images/01a3826d-6985-4a4d-adbb-d44b096352e4.avif",
+      "values": {
+        "acceleration": 70,
+        "battery": "200",
+        "dpiMax": 42000,
+        "dpiStep": 1,
+        "encoder": "TTC Optical",
+        "height": 37.5,
+        "housingMouse": [
+          "대칭"
+        ],
+        "ips": 800,
+        "length": 121,
+        "maxPollingRate": "8000",
+        "maxWidth": 63,
+        "mouseConnection": "유무선",
+        "sensor": "XS-2",
+        "sensorLodMode": "range",
+        "sensorLodOptions": "0.7~1.7 mm (0.1 mm step)",
+        "switch": "pulsarOptical",
+        "weight": 44
+      },
       "firstSeenAt": null,
       "testedAt": null
     },
@@ -8956,11 +9095,11 @@
         "ko": "WL마우스",
         "en": "WLMouse"
       },
-      "priceKrw": 208300,
+      "priceKrw": 204500,
       "status": "proposed",
       "saleStatus": "FOR_SALE",
-      "aliUrl": null,
-      "image": "/images/5fa3b641-5a45-4406-af33-ac19e532817c.avif",
+      "aliUrl": "https://s.click.aliexpress.com/e/_c36MxzKH",
+      "image": "/images/0dcba96f-0125-4f1b-b2af-38e15709d01c.avif",
       "values": {
         "acceleration": 60,
         "battery": "300",
@@ -9056,7 +9195,7 @@
       "status": "testing",
       "saleStatus": "FOR_SALE",
       "aliUrl": null,
-      "image": null,
+      "image": "/images/fd0e388a-d25a-4272-afe4-fbd952f8974f.avif",
       "values": {
         "acceleration": 70,
         "battery": "300",
@@ -9093,7 +9232,7 @@
         "ko": "ATK",
         "en": "ATK"
       },
-      "priceKrw": 120500,
+      "priceKrw": 118200,
       "status": "reviewed",
       "saleStatus": "FOR_SALE",
       "aliUrl": null,
@@ -9174,7 +9313,7 @@
         "ko": "VGN",
         "en": "VGN"
       },
-      "priceKrw": 73800,
+      "priceKrw": 72400,
       "status": "reviewed",
       "saleStatus": "FOR_SALE",
       "aliUrl": "https://s.click.aliexpress.com/e/_c42PjeQP",
@@ -9357,7 +9496,7 @@
         "ko": "자운코닉",
         "en": "Zaunkoenig"
       },
-      "priceKrw": 532100,
+      "priceKrw": 522400,
       "status": "proposed",
       "saleStatus": "FOR_SALE",
       "aliUrl": null,
@@ -9399,7 +9538,7 @@
         "ko": "VGN",
         "en": "VGN"
       },
-      "priceKrw": 107400,
+      "priceKrw": 105400,
       "status": "reviewed",
       "saleStatus": "FOR_SALE",
       "aliUrl": null,
@@ -9707,7 +9846,7 @@
         "ko": "Fiberaim",
         "en": "Fiberaim"
       },
-      "priceKrw": 277200,
+      "priceKrw": 269800,
       "status": "proposed",
       "saleStatus": "FOR_SALE",
       "aliUrl": null,
@@ -9852,6 +9991,22 @@
         "wheelSwitch": "카일 GM 2.0"
       },
       "firstSeenAt": null,
+      "testedAt": null
+    },
+    {
+      "id": "2ac0e81c-c825-41d4-9374-b05bd5bc4995",
+      "name": "Viper V4 HyperSpeed",
+      "manufacturer": {
+        "ko": "레이저",
+        "en": "RAZER"
+      },
+      "priceKrw": null,
+      "status": "unreleased",
+      "saleStatus": "unreleased",
+      "aliUrl": null,
+      "image": null,
+      "values": {},
+      "firstSeenAt": "2026-12-11T16:26:09.676Z",
       "testedAt": null
     },
     {
@@ -10113,7 +10268,7 @@
       },
       "priceKrw": 78300,
       "status": "reviewed",
-      "saleStatus": "unreleased",
+      "saleStatus": "FOR_SALE",
       "aliUrl": "https://s.click.aliexpress.com/e/_c4cU7ySR",
       "image": "/images/fddb340b-561b-483b-9ea2-726680fea136.avif",
       "values": {
@@ -10191,11 +10346,11 @@
         "ko": "펄사",
         "en": "Pulsar"
       },
-      "priceKrw": 174600,
+      "priceKrw": 171400,
       "status": "proposed",
       "saleStatus": "FOR_SALE",
       "aliUrl": null,
-      "image": null,
+      "image": "/images/f61c1f36-ed17-4e92-a499-c024ba1377df.avif",
       "values": {
         "acceleration": 50,
         "dpiMax": 32000,
@@ -10204,7 +10359,11 @@
           "대칭"
         ],
         "ips": 750,
-        "sensor": "xs1"
+        "maxPollingRate": "8000",
+        "mouseConnection": "유무선",
+        "port": "usbTypeC",
+        "sensor": "xs1",
+        "switch": "pulsarOptical"
       },
       "firstSeenAt": null,
       "testedAt": null
@@ -10522,7 +10681,7 @@
         "ko": "ATK",
         "en": "ATK"
       },
-      "priceKrw": 134300,
+      "priceKrw": 131900,
       "status": "proposed",
       "saleStatus": "FOR_SALE",
       "aliUrl": null,
@@ -10560,11 +10719,11 @@
         "ko": "ATK",
         "en": "ATK"
       },
-      "priceKrw": 87300,
+      "priceKrw": 85700,
       "status": "proposed",
       "saleStatus": "FOR_SALE",
       "aliUrl": null,
-      "image": null,
+      "image": "/images/6e8b67fb-1da7-4cd9-a2e6-fa3dce2c772f.avif",
       "values": {
         "acceleration": 50,
         "battery": "300",
@@ -10600,16 +10759,18 @@
         "ko": "IPI",
         "en": "IPI"
       },
-      "priceKrw": 80200,
-      "status": "testing",
+      "priceKrw": 78700,
+      "status": "reviewed",
       "saleStatus": "FOR_SALE",
       "aliUrl": null,
       "image": "/images/b4628402-3857-4bc7-a700-50dc3a18ff3d.avif",
       "values": {
         "acceleration": 60,
         "battery": "300",
+        "clickGhosting": false,
         "dpiMax": 40000,
         "earlyAccessAt": "2026-11-24T00:00:00.000Z",
+        "eyejokerRating": "MILD_RECOMMENDATION",
         "height": 40,
         "holeBody": "no",
         "housingMouse": [
@@ -10623,13 +10784,16 @@
         "mouseMaterial": [
           "POLYMER"
         ],
+        "overallRatingMouse": "UNRATED",
         "port": "usbTypeC",
         "publicReleaseAt": "2026-12-01T00:00:00.000Z",
         "sensor": "paw3955",
+        "slamClick": false,
+        "slamClickPrevention": false,
         "weight": 63
       },
       "firstSeenAt": null,
-      "testedAt": null
+      "testedAt": "2026-12-11T16:26:09.676Z"
     },
     {
       "id": "2e64a051-a29a-472f-9cba-53a6a59ddccf",
@@ -10812,21 +10976,25 @@
         "ko": "아코",
         "en": "Akko"
       },
-      "priceKrw": 67200,
+      "priceKrw": 66000,
       "status": "proposed",
       "saleStatus": "FOR_SALE",
       "aliUrl": null,
-      "image": null,
+      "image": "/images/ae1c0bca-ca86-479a-9a2d-b2cd626180b2.avif",
       "values": {
         "acceleration": 50,
         "battery": "300",
         "dpiMax": 30000,
         "encoder": "ttcGold",
+        "height": 37.01,
+        "holeBody": "yesBottom",
         "housingMouse": [
           "대칭"
         ],
         "ips": 750,
+        "length": 117.56,
         "maxPollingRate": "8000",
+        "maxWidth": 60.91,
         "mouseConnection": "유무선",
         "mouseMaterial": [
           "POLYMER"
@@ -10888,16 +11056,17 @@
         "ko": "벤큐 조위",
         "en": "BenQ Zowie"
       },
-      "priceKrw": 201500,
+      "priceKrw": 197900,
       "status": "proposed",
       "saleStatus": "FOR_SALE",
       "aliUrl": null,
       "image": "/images/925fe5de-6aba-4c3a-b48c-29a901c42e26.avif",
       "values": {
         "acceleration": 50,
-        "dpiMax": 3200,
+        "dpiMax": 30000,
         "encoder": "optical",
         "height": 41.4,
+        "holeBody": "no",
         "housingMouse": [
           "대칭"
         ],
@@ -10911,6 +11080,9 @@
         ],
         "mouseMcu": "nordicnrf52833",
         "port": "usbTypeC",
+        "sensor": "paw3950",
+        "sensorLodMode": "options",
+        "sensorLodOptions": "0.7, 1.0, 2.0 mm",
         "switch": "huanoTransparentBlueShellPinkDot",
         "weight": 55
       },
@@ -11111,7 +11283,7 @@
         "ko": "GamaKay",
         "en": "GamaKay"
       },
-      "priceKrw": 80600,
+      "priceKrw": 79100,
       "status": "proposed",
       "saleStatus": "FOR_SALE",
       "aliUrl": null,
@@ -11400,12 +11572,24 @@
       "status": "unreleased",
       "saleStatus": "unreleased",
       "aliUrl": null,
-      "image": null,
+      "image": "/images/19699c6a-3fbf-45f6-aa4d-f132e57d171d.avif",
       "values": {
         "acceleration": 70,
         "dpiMax": 65000,
+        "dpiStep": 1,
+        "height": 44.15,
+        "housingMouse": [
+          "비대칭"
+        ],
         "ips": 800,
+        "length": 127.5,
         "maxPollingRate": "8000",
+        "maxWidth": 67.7,
+        "mouseConnection": "유무선",
+        "port": "usbTypeC",
+        "sensor": "ROG AimPoint Pro 65K",
+        "sensorLodMode": "range",
+        "sensorLodOptions": "0.7~2.0 mm (0.1 mm step)",
         "switch": "rog",
         "weight": 56
       },
@@ -11423,7 +11607,7 @@
       "status": "unreleased",
       "saleStatus": "unreleased",
       "aliUrl": null,
-      "image": null,
+      "image": "/images/bfc59a71-34b1-49a3-b179-dc9fcd9de561.avif",
       "values": {
         "housingMouse": [
           "대칭"
@@ -11507,8 +11691,20 @@
       "status": "proposed",
       "saleStatus": "FOR_SALE",
       "aliUrl": null,
-      "image": null,
-      "values": {},
+      "image": "/images/1d2a4f7d-4d3c-420d-aba3-e817e71328d9.avif",
+      "values": {
+        "height": 28.3,
+        "housingMouse": [
+          "대칭"
+        ],
+        "ips": 750,
+        "length": 81.7,
+        "maxPollingRate": "8000",
+        "maxWidth": 61.2,
+        "mouseConnection": "유무선",
+        "port": "usbTypeC",
+        "weight": 18.9
+      },
       "firstSeenAt": null,
       "testedAt": null
     },
@@ -11519,7 +11715,7 @@
         "ko": "아코",
         "en": "Akko"
       },
-      "priceKrw": 60100,
+      "priceKrw": 59000,
       "status": "reviewed",
       "saleStatus": "FOR_SALE",
       "aliUrl": null,
@@ -11604,9 +11800,9 @@
         "ko": "펄사",
         "en": "Pulsar"
       },
-      "priceKrw": null,
+      "priceKrw": 197800,
       "status": "testing",
-      "saleStatus": "unreleased",
+      "saleStatus": "FOR_SALE",
       "aliUrl": null,
       "image": null,
       "values": {
@@ -11719,12 +11915,21 @@
         "dpiMax": 60000,
         "dpiStep": 1,
         "encoder": "optical",
+        "height": 42,
+        "housingMouse": [
+          "비대칭"
+        ],
         "ips": 750,
+        "length": 126,
+        "maxPollingRate": "8000",
+        "maxWidth": 68,
+        "mouseConnection": "유무선",
         "mouseMcu": "nordicnrf54lm20",
         "sensor": "paw3955ultimate",
         "sensorLodMode": "range",
         "sensorLodOptions": "0.7~1.7 mm (11 steps)",
-        "switch": "rapooOptical"
+        "switch": "rapooOptical",
+        "weight": 55
       },
       "firstSeenAt": null,
       "testedAt": null
@@ -11800,19 +12005,31 @@
         "ko": "펄사",
         "en": "Pulsar"
       },
-      "priceKrw": 185300,
+      "priceKrw": 179200,
       "status": "arrived",
       "saleStatus": "FOR_SALE",
       "aliUrl": null,
-      "image": null,
+      "image": "/images/fec7c3d3-901a-4934-9bae-1e6abd87f865.avif",
       "values": {
         "acceleration": 70,
         "dpiMax": 42000,
         "dpiStep": 1,
+        "encoder": "ttcDustproofGold",
+        "height": 38,
+        "housingMouse": [
+          "대칭"
+        ],
         "ips": 800,
+        "length": 114,
+        "maxPollingRate": "8000",
+        "maxWidth": 61,
+        "mouseConnection": "유무선",
+        "port": "usbTypeC",
         "sensor": "XS-2",
         "sensorLodMode": "range",
-        "sensorLodOptions": "0.7~1.7 mm (0.1 mm step)"
+        "sensorLodOptions": "0.7~1.7 mm (0.1 mm step)",
+        "switch": "pulsarOptical",
+        "weight": 43
       },
       "firstSeenAt": null,
       "testedAt": null
@@ -11824,17 +12041,54 @@
         "ko": "VICTKONG",
         "en": "VICTKONG"
       },
-      "priceKrw": 15900,
+      "priceKrw": 15600,
       "status": "proposed",
       "saleStatus": "FOR_SALE",
       "aliUrl": null,
       "image": null,
       "values": {
+        "battery": "500",
         "dpiMax": 12000,
+        "encoder": "ttc",
+        "mouseConnection": "유무선",
         "sensor": "paw3315",
+        "switch": "kailhOptical",
         "weight": 62
       },
       "firstSeenAt": null,
+      "testedAt": null
+    },
+    {
+      "id": "367e9106-6b81-4caf-a4bd-1aca7771c6d7",
+      "name": "AIR28",
+      "manufacturer": {
+        "ko": "다모샥",
+        "en": "Darmoshark"
+      },
+      "priceKrw": 98500,
+      "status": "proposed",
+      "saleStatus": "FOR_SALE",
+      "aliUrl": null,
+      "image": null,
+      "values": {
+        "acceleration": 60,
+        "dpiMax": 40000,
+        "encoder": "fSwitch",
+        "height": 27.06,
+        "housingMouse": [
+          "비대칭"
+        ],
+        "ips": 750,
+        "length": 73.9,
+        "maxPollingRate": "8000",
+        "maxWidth": 59.6,
+        "mouseConnection": "유무선",
+        "mouseMcu": "nordicnrf54l15",
+        "port": "usbTypeC",
+        "sensor": "paw3955",
+        "weight": 28
+      },
+      "firstSeenAt": "2026-12-11T16:26:09.676Z",
       "testedAt": null
     },
     {
@@ -11851,9 +12105,11 @@
       "image": "/images/6dc9e194-e734-4c9c-84c2-967d186c3a65.avif",
       "values": {
         "acceleration": 40,
+        "battery": "550",
         "clickGhosting": false,
         "debounce": 25,
         "dpiMax": 16000,
+        "encoder": "ttcBlack126mm",
         "eyejokerRating": "NO_RECOMMENDATION",
         "height": 42.4,
         "holeBody": "no",
@@ -12085,9 +12341,10 @@
       "status": "proposed",
       "saleStatus": "FOR_SALE",
       "aliUrl": null,
-      "image": null,
+      "image": "/images/4626df54-7fb6-4096-a635-0ebfa1e41859.avif",
       "values": {
         "acceleration": 30,
+        "battery": "X",
         "dpiMax": 6200,
         "height": 38,
         "holeBody": "no",
@@ -12099,6 +12356,7 @@
         "maxPollingRate": "1000",
         "maxWidth": 62,
         "mouseConnection": "유선",
+        "port": "일체형",
         "sensor": "pixart3327",
         "sensorLodMode": "options",
         "sensorLodOptions": "1.0, 2.0 mm",
@@ -12375,6 +12633,7 @@
         "debounce": 5,
         "dpiMax": 26000,
         "dpiStep": 50,
+        "encoder": "ttcSilver",
         "eyejokerRating": "NO_RECOMMENDATION",
         "height": 38.2,
         "holeBody": "no",
@@ -12404,6 +12663,7 @@
         "sidePreTravel": 5,
         "slamClick": true,
         "slamClickPrevention": false,
+        "switch": "hyperxCustom100m",
         "weight": 50,
         "wheelLeeway": 5
       },
@@ -12417,7 +12677,7 @@
         "ko": "VGN",
         "en": "VGN"
       },
-      "priceKrw": 80500,
+      "priceKrw": 79000,
       "status": "reviewed",
       "saleStatus": "FOR_SALE",
       "aliUrl": "https://s.click.aliexpress.com/e/_c383f45H",
@@ -12905,7 +13165,26 @@
       "saleStatus": "FOR_SALE",
       "aliUrl": null,
       "image": null,
-      "values": {},
+      "values": {
+        "acceleration": 50,
+        "battery": "300",
+        "dpiMax": 26000,
+        "dpiStep": 50,
+        "height": 41,
+        "housingMouse": [
+          "대칭"
+        ],
+        "ips": 650,
+        "length": 119,
+        "maxPollingRate": "1000",
+        "maxWidth": 61,
+        "mouseConnection": "유무선",
+        "port": "usbTypeC",
+        "sensor": "paw3395",
+        "sensorLodMode": "options",
+        "sensorLodOptions": "1.0, 2.0 mm",
+        "weight": 56
+      },
       "firstSeenAt": "2026-11-09T19:27:21.592Z",
       "testedAt": null
     },
@@ -12917,17 +13196,19 @@
         "en": "Pulsar"
       },
       "priceKrw": 199000,
-      "status": "earlyAccess",
+      "status": "reviewed",
       "saleStatus": "FOR_SALE",
       "aliUrl": null,
       "image": "/images/7da97cd6-66e3-4b6b-b417-0ca6d4b3839c.avif",
       "values": {
         "acceleration": 50,
         "battery": "300",
+        "clickGhosting": false,
         "dpiMax": 32000,
         "dpiStep": 50,
         "earlyAccessAt": "2026-11-19T00:00:00.000Z",
         "encoder": "pulsarBlue",
+        "eyejokerRating": "MILD_RECOMMENDATION",
         "height": 41.8,
         "holeBody": "yesBottom",
         "housingMouse": [
@@ -12942,18 +13223,29 @@
           "POLYMER"
         ],
         "mouseMcu": "wchCh32v305Gbu6NordicNrf52840",
+        "overallRatingMouse": "FLAWLESS",
         "port": "usbTypeC",
         "publicReleaseAt": "2026-11-26T00:00:00.000Z",
         "sensor": "xs1",
+        "sensorAvg": 0.309627272727273,
+        "sensorAvgMotionSyncOff": 0.309627272727273,
+        "sensorAvgWired": 0.309627272727273,
+        "sensorAvgWiredMotionSyncOff": 0.309627272727273,
+        "sensorDeviationMotionSyncOff": 0.054471153181529224,
+        "sensorDeviationOpt": 0.054471153181529224,
+        "sensorDeviationWired": 0.054471153181529224,
+        "sensorDeviationWiredMotionSyncOff": 0.054471153181529224,
         "sensorLodMode": "options",
         "sensorLodOptions": "0.7, 1, 2",
         "sideSwitch": "huanoMicroSwitch",
+        "slamClick": false,
+        "slamClickPrevention": false,
         "switch": "pulsarOptical",
         "weight": 59,
         "wheelSwitch": "Huano Micro Switch"
       },
       "firstSeenAt": null,
-      "testedAt": null
+      "testedAt": "2026-12-11T16:26:09.676Z"
     },
     {
       "id": "4115a8ce-6b27-48ee-b346-beefb05b5b11",
@@ -12962,13 +13254,19 @@
         "ko": "Kzzi",
         "en": "Kzzi"
       },
-      "priceKrw": 15900,
+      "priceKrw": 15600,
       "status": "proposed",
       "saleStatus": "FOR_SALE",
       "aliUrl": null,
       "image": null,
       "values": {
+        "battery": "500",
         "dpiMax": 12000,
+        "height": 39.5,
+        "length": 118,
+        "maxPollingRate": "1000",
+        "maxWidth": 62,
+        "mouseConnection": "유무선",
         "sensor": "paw3315",
         "weight": 52
       },
@@ -12998,7 +13296,7 @@
         "ko": "VGN",
         "en": "VGN"
       },
-      "priceKrw": 40200,
+      "priceKrw": 39400,
       "status": "testing",
       "saleStatus": "FOR_SALE",
       "aliUrl": null,
@@ -13145,15 +13443,17 @@
         "ko": "람주",
         "en": "LAMZU"
       },
-      "priceKrw": 170700,
+      "priceKrw": 167500,
       "status": "testing",
       "saleStatus": "FOR_SALE",
       "aliUrl": null,
       "image": "/images/981137af-9a95-4377-b99d-71f634167341.avif",
       "values": {
         "acceleration": 80,
+        "battery": "250",
         "dpiMax": 50000,
         "dpiStep": 1,
+        "encoder": "ttcDustproofGold",
         "height": 35,
         "holeBody": "no",
         "housingMouse": [
@@ -13164,11 +13464,16 @@
         "maxPollingRate": "8000",
         "maxWidth": 56,
         "mouseConnection": "유무선",
+        "mouseMaterial": [
+          "POLYMER"
+        ],
         "mouseMcu": "nordicnrf54h20",
         "port": "usbTypeC",
         "sensor": "pawnexti",
+        "sideSwitch": "kailhMicroDot",
         "switch": "genericOptical",
-        "weight": 38
+        "weight": 38,
+        "wheelSwitch": "2핀택"
       },
       "firstSeenAt": null,
       "testedAt": null
@@ -13301,7 +13606,7 @@
         "ko": "VGN",
         "en": "VGN"
       },
-      "priceKrw": 34000,
+      "priceKrw": 33300,
       "status": "reviewed",
       "saleStatus": "FOR_SALE",
       "aliUrl": "https://s.click.aliexpress.com/e/_c4UrtAu7",
@@ -13383,7 +13688,7 @@
       "status": "testing",
       "saleStatus": "FOR_SALE",
       "aliUrl": null,
-      "image": null,
+      "image": "/images/de5d36dc-5ee8-4055-9c77-4ef70f4845df.avif",
       "values": {
         "acceleration": 50,
         "battery": "250",
@@ -13422,7 +13727,7 @@
         "ko": "앵그리마오",
         "en": "Angry Miao"
       },
-      "priceKrw": 215000,
+      "priceKrw": 211100,
       "status": "reviewed",
       "saleStatus": "FOR_SALE",
       "aliUrl": "https://s.click.aliexpress.com/e/_c3FFonAT",
@@ -13603,7 +13908,7 @@
         "ko": "RAWM",
         "en": "RAWM"
       },
-      "priceKrw": 120900,
+      "priceKrw": 118700,
       "status": "reviewed",
       "saleStatus": "FOR_SALE",
       "aliUrl": "https://s.click.aliexpress.com/e/_c4nEVHNH",
@@ -13820,7 +14125,7 @@
       "status": "proposed",
       "saleStatus": "FOR_SALE",
       "aliUrl": null,
-      "image": null,
+      "image": "/images/edb6dac6-060b-42be-8856-ca73f8c4e6b5.avif",
       "values": {
         "acceleration": 50,
         "battery": "400",
@@ -13993,7 +14298,7 @@
         "ko": "레노버",
         "en": "Lenovo"
       },
-      "priceKrw": 44000,
+      "priceKrw": 43200,
       "status": "proposed",
       "saleStatus": "FOR_SALE",
       "aliUrl": null,
@@ -14016,7 +14321,8 @@
         "sensor": "paw3395",
         "sensorLodMode": "options",
         "sensorLodOptions": "1.0, 2.0 mm",
-        "switch": "genericOptical"
+        "switch": "genericOptical",
+        "weight": 80
       },
       "firstSeenAt": null,
       "testedAt": null
@@ -14028,7 +14334,7 @@
         "ko": "VGN",
         "en": "VGN"
       },
-      "priceKrw": 80600,
+      "priceKrw": 79100,
       "status": "reviewed",
       "saleStatus": "FOR_SALE",
       "aliUrl": null,
@@ -14120,9 +14426,10 @@
       "priceKrw": null,
       "status": "proposed",
       "saleStatus": "FOR_SALE",
-      "aliUrl": null,
+      "aliUrl": "https://s.click.aliexpress.com/e/_c301hpFX",
       "image": "/images/6bd54f25-32f3-4dfc-9807-602168e8cf21.avif",
       "values": {
+        "acceleration": 35,
         "battery": "500",
         "dpiMax": 12000,
         "height": 41,
@@ -14130,6 +14437,7 @@
         "housingMouse": [
           "대칭"
         ],
+        "ips": 300,
         "length": 118,
         "maxPollingRate": "1000",
         "maxWidth": 61,
@@ -14224,7 +14532,7 @@
         "ko": "다모샥",
         "en": "Darmoshark"
       },
-      "priceKrw": 130500,
+      "priceKrw": 128100,
       "status": "reviewed",
       "saleStatus": "FOR_SALE",
       "aliUrl": null,
@@ -14307,13 +14615,28 @@
       "status": "proposed",
       "saleStatus": "FOR_SALE",
       "aliUrl": null,
-      "image": null,
+      "image": "/images/df419880-91a2-4af8-bb28-88dc0a810471.avif",
       "values": {
         "acceleration": 50,
+        "battery": "400",
         "dpiMax": 30000,
+        "encoder": "fSwitch9mm",
+        "height": 37.9,
+        "holeBody": "no",
+        "housingMouse": [
+          "대칭"
+        ],
+        "ips": 750,
+        "length": 120.8,
         "maxPollingRate": "8000",
+        "maxWidth": 64.3,
         "mouseConnection": "유무선",
-        "port": "usbTypeC"
+        "port": "usbTypeC",
+        "sensor": "paw3950",
+        "sensorLodMode": "options",
+        "sensorLodOptions": "0.7, 1.0, 2.0 mm",
+        "switch": "huanoTransparentBlueShellPinkDot",
+        "weight": 49
       },
       "firstSeenAt": null,
       "testedAt": null
@@ -14332,7 +14655,9 @@
       "image": "/images/5a293fbc-ab8d-4ce7-897c-a9dbe8603e84.avif",
       "values": {
         "acceleration": 50,
+        "battery": "400",
         "dpiMax": 30000,
+        "encoder": "alpsBlack7mm",
         "eyejokerRating": "ANTICIPATING",
         "height": 38.5,
         "holeBody": "no",
@@ -14344,9 +14669,12 @@
         "maxPollingRate": "8000",
         "maxWidth": 63,
         "mouseConnection": "유무선",
+        "mouseMcu": "pixartpar2862",
+        "port": "usbTypeC",
         "sensor": "paw3950",
         "sensorLodMode": "options",
         "sensorLodOptions": "0.7, 1.0, 2.0 mm",
+        "switch": "huanoTransparentBlueShellPinkDot",
         "weight": 59
       },
       "firstSeenAt": null,
@@ -14419,11 +14747,11 @@
         "ko": "매드캣츠",
         "en": "Mad Catz"
       },
-      "priceKrw": 201500,
+      "priceKrw": 197900,
       "status": "proposed",
       "saleStatus": "FOR_SALE",
       "aliUrl": null,
-      "image": null,
+      "image": "/images/fa14d201-f0e5-4b6e-9047-5f0962a310ae.avif",
       "values": {
         "acceleration": 50,
         "dpiMax": 26000,
@@ -14462,7 +14790,23 @@
       "saleStatus": "FOR_SALE",
       "aliUrl": null,
       "image": "/images/d8eeb7be-c7bb-4f29-9d8b-cd90b980056d.avif",
-      "values": {},
+      "values": {
+        "acceleration": 70,
+        "battery": "210",
+        "dpiMax": 42000,
+        "encoder": "optical",
+        "height": 38.21,
+        "housingMouse": [
+          "대칭"
+        ],
+        "ips": 800,
+        "length": 119.25,
+        "maxPollingRate": "8000",
+        "maxWidth": 62.55,
+        "mouseConnection": "유무선",
+        "port": "usbTypeC",
+        "weight": 37
+      },
       "firstSeenAt": "2026-11-23T20:50:02.736Z",
       "testedAt": null
     },
@@ -14473,13 +14817,14 @@
         "ko": "커세어",
         "en": "CORSAIR"
       },
-      "priceKrw": 174700,
+      "priceKrw": 171500,
       "status": "proposed",
       "saleStatus": "FOR_SALE",
       "aliUrl": null,
       "image": "/images/4a1547d9-8ffc-4523-832b-d59730e5d1c3.avif",
       "values": {
         "acceleration": 50,
+        "battery": "500",
         "dpiMax": 33000,
         "dpiStep": 1,
         "height": 40.9,
@@ -14586,11 +14931,11 @@
         "ko": "펄사",
         "en": "Pulsar"
       },
-      "priceKrw": 241800,
+      "priceKrw": 237400,
       "status": "reviewed",
       "saleStatus": "FOR_SALE",
       "aliUrl": null,
-      "image": "/images/fa2cdc71-8cda-4d72-8d8b-b6935fa00947.avif",
+      "image": "/images/2f06ff16-877b-4385-ada4-df7eb26fc830.avif",
       "values": {
         "acceleration": 70,
         "battery": "500",
@@ -14679,8 +15024,27 @@
       "status": "proposed",
       "saleStatus": "FOR_SALE",
       "aliUrl": null,
-      "image": null,
-      "values": {},
+      "image": "/images/f2834f12-58ba-440d-a266-eadaa2d2c9d9.avif",
+      "values": {
+        "acceleration": 50,
+        "battery": "500",
+        "dpiMax": 30000,
+        "height": 43.5,
+        "housingMouse": [
+          "대칭"
+        ],
+        "ips": 750,
+        "length": 136.5,
+        "maxPollingRate": "8000",
+        "maxWidth": 68.1,
+        "mouseConnection": "유무선",
+        "mouseMcu": "nordicnrf54l15",
+        "port": "usbTypeC",
+        "sensor": "paw3950",
+        "sensorLodMode": "options",
+        "sensorLodOptions": "0.7, 1.0, 2.0 mm",
+        "weight": 59
+      },
       "firstSeenAt": null,
       "testedAt": null
     },
@@ -14691,7 +15055,7 @@
         "ko": "라푸",
         "en": "RAPOO"
       },
-      "priceKrw": 74700,
+      "priceKrw": 73300,
       "status": "reviewed",
       "saleStatus": "FOR_SALE",
       "aliUrl": null,
@@ -14768,7 +15132,7 @@
         "ko": "VGN",
         "en": "VGN"
       },
-      "priceKrw": 19900,
+      "priceKrw": 19500,
       "status": "reviewed",
       "saleStatus": "FOR_SALE",
       "aliUrl": "https://s.click.aliexpress.com/e/_c4UrtAu7",
@@ -14964,11 +15328,11 @@
         "ko": "머신아이크",
         "en": "Machenike"
       },
-      "priceKrw": 19900,
+      "priceKrw": 19500,
       "status": "proposed",
       "saleStatus": "FOR_SALE",
-      "aliUrl": null,
-      "image": null,
+      "aliUrl": "https://s.click.aliexpress.com/e/_c3531Itf",
+      "image": "/images/23cdf7f6-5a96-4193-b4cb-bf93458f1c6b.avif",
       "values": {
         "acceleration": 80,
         "battery": "600",
@@ -15001,10 +15365,13 @@
       "aliUrl": null,
       "image": "/images/1634531a-20fa-4662-b84c-0cc5edcd6636.avif",
       "values": {
+        "acceleration": 50,
+        "battery": "X",
         "dpiMax": 18000,
         "dpiStep": 1,
         "encoder": "Kailh",
         "height": 37.8,
+        "holeBody": "no",
         "housingMouse": [
           "대칭"
         ],
@@ -15017,6 +15384,7 @@
           "POLYMER"
         ],
         "mouseMcu": "NXP LPC11U68J",
+        "port": "일체형",
         "sideSwitch": "kailh",
         "switch": "50mD2fcFK",
         "weight": 73
@@ -15220,7 +15588,7 @@
       "status": "proposed",
       "saleStatus": "FOR_SALE",
       "aliUrl": null,
-      "image": null,
+      "image": "/images/1f846fb0-907a-40e3-8940-2044bdc7d28f.avif",
       "values": {
         "battery": "290",
         "dpiMax": 4000,
@@ -15300,6 +15668,48 @@
       "testedAt": null
     },
     {
+      "id": "4c97a24d-2eff-4d93-969f-97db41c4f888",
+      "name": "VM800",
+      "manufacturer": {
+        "ko": "엘레컴",
+        "en": "Elecom"
+      },
+      "priceKrw": null,
+      "status": "testing",
+      "saleStatus": "FOR_SALE",
+      "aliUrl": null,
+      "image": null,
+      "values": {
+        "acceleration": 50,
+        "battery": "480",
+        "dpiMax": 30000,
+        "height": 41,
+        "holeBody": "no",
+        "housingMouse": [
+          "비대칭"
+        ],
+        "ips": 750,
+        "length": 122,
+        "maxPollingRate": "8000",
+        "maxWidth": 66,
+        "mouseConnection": "유무선",
+        "mouseMaterial": [
+          "POLYMER"
+        ],
+        "mouseMcu": "nxplpc5528",
+        "port": "usbTypeC",
+        "sensor": "paw3950",
+        "sensorLodMode": "options",
+        "sensorLodOptions": "0.7, 1.0, 2.0 mm",
+        "sideSwitch": "kailhMicroSwitch",
+        "switch": "raesha",
+        "weight": 41,
+        "wheelSwitch": "카일 마이크로 스위치"
+      },
+      "firstSeenAt": "2026-12-11T16:26:09.676Z",
+      "testedAt": null
+    },
+    {
       "id": "4cf5079e-aa0e-4563-bb08-71c9715bafa7",
       "name": "G24 Pro",
       "manufacturer": {
@@ -15364,7 +15774,7 @@
         "ko": "글로리어스",
         "en": "Glorious"
       },
-      "priceKrw": 215000,
+      "priceKrw": 211100,
       "status": "proposed",
       "saleStatus": "FOR_SALE",
       "aliUrl": null,
@@ -15519,19 +15929,27 @@
         "ko": "zynoo",
         "en": "zynoo"
       },
-      "priceKrw": 106400,
+      "priceKrw": 104400,
       "status": "proposed",
       "saleStatus": "FOR_SALE",
-      "aliUrl": null,
+      "aliUrl": "https://s.click.aliexpress.com/e/_c3ZhJcQp",
       "image": null,
       "values": {
         "acceleration": 60,
         "battery": "300",
         "dpiMax": 40000,
         "encoder": "ttcDustproofGold",
+        "height": 37.9,
+        "housingMouse": [
+          "대칭"
+        ],
         "ips": 750,
+        "length": 120.1,
         "maxPollingRate": "8000",
+        "maxWidth": 62.1,
+        "mouseConnection": "유무선",
         "mouseMcu": "pixartPar2863",
+        "port": "usbTypeC",
         "sensor": "paw3955",
         "sensorLodMode": "range",
         "switch": "omronOptical",
@@ -15722,6 +16140,7 @@
       "image": "/images/79b31be4-2a66-4e32-afdf-6afdc0d4bf72.avif",
       "values": {
         "battery": "AA",
+        "dpiMax": 400,
         "height": 45,
         "length": 145,
         "maxWidth": 95,
@@ -15994,20 +16413,28 @@
         "ko": "이와든",
         "en": "EWEADN"
       },
-      "priceKrw": 93900,
+      "priceKrw": 92200,
       "status": "proposed",
       "saleStatus": "FOR_SALE",
       "aliUrl": null,
-      "image": null,
+      "image": "/images/a652f8a1-f438-447f-8f4b-c4194215d214.avif",
       "values": {
         "acceleration": 60,
+        "battery": "500",
         "dpiMax": 40000,
+        "encoder": "ttcDustproofGold",
+        "height": 40.5,
         "housingMouse": [
           "대칭"
         ],
         "ips": 750,
+        "length": 127,
+        "maxPollingRate": "8000",
+        "maxWidth": 64,
+        "mouseConnection": "유무선",
         "mouseMcu": "nordicnrf54l15",
         "sensor": "paw3955",
+        "switch": "kailhOptical",
         "weight": 61
       },
       "firstSeenAt": null,
@@ -16213,7 +16640,9 @@
       "image": "/images/d592c872-36cb-4501-8d54-cbfe123e1741.avif",
       "values": {
         "acceleration": 50,
+        "battery": "800",
         "dpiMax": 30000,
+        "encoder": "ttcGold",
         "height": 40,
         "holeBody": "no",
         "housingMouse": [
@@ -16227,6 +16656,7 @@
         "mouseMcu": "nordicnrf54h20",
         "port": "usbTypeC",
         "sensor": "paw3950ultra30k",
+        "switch": "atkSwiftlight",
         "weight": 54
       },
       "firstSeenAt": null,
@@ -16240,11 +16670,39 @@
         "en": "Pulsar"
       },
       "priceKrw": null,
-      "status": "unreleased",
+      "status": "testing",
       "saleStatus": "unreleased",
       "aliUrl": null,
       "image": null,
-      "values": {},
+      "values": {
+        "acceleration": 70,
+        "battery": "300",
+        "dpiMax": 42000,
+        "dpiStep": 1,
+        "encoder": "ttcBlack",
+        "height": 38,
+        "housingMouse": [
+          "대칭"
+        ],
+        "ips": 800,
+        "length": 120,
+        "maxPollingRate": "8000",
+        "maxWidth": 63.5,
+        "mouseConnection": "유무선",
+        "mouseMaterial": [
+          "POLYMER"
+        ],
+        "mouseMcu": "pixartpar2863",
+        "mouseSolution": "자체 솔루션",
+        "port": "usbTypeC",
+        "sensor": "XS-2",
+        "sensorLodMode": "range",
+        "sensorLodOptions": "0.7~1.7 mm (0.1 mm step)",
+        "sideSwitch": "omronMicroSwitch",
+        "switch": "pulsarOptical",
+        "weight": 57,
+        "wheelSwitch": "2핀 택트"
+      },
       "firstSeenAt": "2026-11-16T19:13:21.419Z",
       "testedAt": null
     },
@@ -16271,7 +16729,7 @@
         "ko": "엠초스",
         "en": "MCHOSE"
       },
-      "priceKrw": null,
+      "priceKrw": 47200,
       "status": "testing",
       "saleStatus": "FOR_SALE",
       "aliUrl": null,
@@ -16578,10 +17036,12 @@
         "height": 43,
         "ips": 450,
         "length": 127,
+        "maxPollingRate": "2000",
         "maxWidth": 89,
         "mouseConnection": "유무선",
         "port": "usbTypeC",
         "sensor": "PixArt PAW3392",
+        "switch": "omronMechanical",
         "weight": 133
       },
       "firstSeenAt": null,
@@ -17179,7 +17639,7 @@
         "ko": "아자즈",
         "en": "AJAZZ"
       },
-      "priceKrw": 30000,
+      "priceKrw": 29400,
       "status": "testing",
       "saleStatus": "FOR_SALE",
       "aliUrl": null,
@@ -17227,7 +17687,7 @@
       "status": "proposed",
       "saleStatus": "FOR_SALE",
       "aliUrl": null,
-      "image": null,
+      "image": "/images/f10d0cda-abb3-42f4-a9f1-58a1084e1616.avif",
       "values": {
         "acceleration": 75,
         "battery": "800",
@@ -17259,7 +17719,7 @@
         "ko": "레이저",
         "en": "RAZER"
       },
-      "priceKrw": 241800,
+      "priceKrw": 237500,
       "status": "proposed",
       "saleStatus": "FOR_SALE",
       "aliUrl": null,
@@ -17277,6 +17737,7 @@
         "maxPollingRate": "8000",
         "maxWidth": 75.5,
         "mouseConnection": "유무선",
+        "mouseMcu": "nordicnrf52840",
         "port": "usbTypeC",
         "sensor": "focuspro50k",
         "sensorLodMode": "options",
@@ -17304,13 +17765,17 @@
         "dpiMax": 60000,
         "dpiStep": 1,
         "encoder": "optical",
+        "height": 39,
         "housingMouse": [
           "대칭"
         ],
         "ips": 750,
+        "length": 125,
         "maxPollingRate": "8000",
+        "maxWidth": 65,
         "mouseConnection": "유무선",
         "mouseMcu": "nordicnrf54l15",
+        "port": "usbTypeC",
         "sensor": "paw3955ultimate",
         "sensorLodMode": "range",
         "sensorLodOptions": "0.7~1.7 mm (11 steps)",
@@ -17531,7 +17996,7 @@
       "status": "proposed",
       "saleStatus": "FOR_SALE",
       "aliUrl": null,
-      "image": null,
+      "image": "/images/e1e83738-d761-43db-9ac3-caeffb636371.avif",
       "values": {
         "battery": "500",
         "dpiMax": 3200,
@@ -17565,6 +18030,7 @@
         "clickGhosting": false,
         "debounce": 21,
         "dpiMax": 16000,
+        "encoder": "ttc",
         "eyejokerRating": "NO_RECOMMENDATION",
         "height": 38,
         "holeBody": "no",
@@ -17599,11 +18065,11 @@
         "ko": "펄사",
         "en": "Pulsar"
       },
-      "priceKrw": 185300,
+      "priceKrw": 179200,
       "status": "testing",
       "saleStatus": "FOR_SALE",
       "aliUrl": null,
-      "image": null,
+      "image": "/images/e950a276-4d18-490e-b86e-a54be035df2b.avif",
       "values": {
         "acceleration": 70,
         "battery": "300",
@@ -17719,6 +18185,7 @@
       "values": {
         "acceleration": 40,
         "dpiMax": 26000,
+        "encoder": "ttc",
         "height": 38,
         "holeBody": "yes",
         "housingMouse": [
@@ -17787,18 +18254,22 @@
         "ko": "아자즈",
         "en": "AJAZZ"
       },
-      "priceKrw": 40000,
-      "status": "earlyAccess",
+      "priceKrw": 39300,
+      "status": "reviewed",
       "saleStatus": "FOR_SALE",
       "aliUrl": "https://s.click.aliexpress.com/e/_c4ETab4j",
       "image": "/images/08a86a94-9eeb-4ca6-950a-46b34b8e75f9.avif",
       "values": {
         "acceleration": 50,
         "battery": "400",
+        "clickGhosting": false,
+        "detachAvgWired": 3.596533663366335,
+        "detachStddevWired": 0.30080054467812917,
         "dpiMax": 26000,
         "dpiStep": 50,
         "earlyAccessAt": "2026-11-23T00:00:00.000Z",
         "encoder": "fSwitch",
+        "eyejokerRating": "MILD_RECOMMENDATION",
         "height": 37.7,
         "holeBody": "no",
         "housingMouse": [
@@ -17813,16 +18284,31 @@
           "POLYMER"
         ],
         "mouseMcu": "compxModelUnspecified",
+        "optimalResponseSpeed": 3.498078712871286,
+        "optimalStddev": 0.29763311722302577,
+        "overallRatingMouse": "TIER_1",
+        "pcbAvgOptimal": 3.399623762376237,
+        "pcbAvgOptimalDetach": 3.596533663366335,
+        "pcbAvgWired": 3.399623762376237,
+        "pcbStddevOptimal": 0.29443161728512035,
+        "pcbStddevOptimalDetach": 0.30080054467812917,
+        "pcbStddevWired": 0.29443161728512035,
         "port": "usbTypeC",
         "publicReleaseAt": "2026-11-30T00:00:00.000Z",
         "sensor": "paw3395",
+        "sensorAvg": 1.3018774193548395,
+        "sensorAvgWired": 1.3018774193548395,
+        "sensorDeviationOpt": 0.10469949844190005,
+        "sensorDeviationWired": 0.10469949844190005,
         "sensorLodMode": "options",
         "sensorLodOptions": "1.0, 2.0 mm",
+        "slamClick": false,
+        "slamClickPrevention": false,
         "switch": "huanoTransparentGreenShellWhiteDot",
         "weight": 56
       },
       "firstSeenAt": null,
-      "testedAt": null
+      "testedAt": "2026-12-11T16:26:09.676Z"
     },
     {
       "id": "5e7f278a-9d18-4529-b24c-160542140f6d",
@@ -17835,16 +18321,25 @@
       "status": "unreleased",
       "saleStatus": "unreleased",
       "aliUrl": null,
-      "image": null,
+      "image": "/images/7811ea3d-3c50-479d-baed-7759b5eccb82.avif",
       "values": {
         "acceleration": 70,
         "dpiMax": 65000,
+        "dpiStep": 1,
+        "encoder": "ttcGold",
         "height": 45,
+        "housingMouse": [
+          "비대칭"
+        ],
         "ips": 800,
         "length": 137,
         "maxWidth": 89,
         "mouseConnection": "유무선",
+        "mouseMcu": "nordicnrf54h20",
         "port": "usbTypeC",
+        "sensor": "ROG AimPoint Pro 65K",
+        "sensorLodMode": "range",
+        "sensorLodOptions": "0.7~2.0 mm (0.1 mm step)",
         "switch": "asusRog2",
         "weight": 125
       },
@@ -17921,45 +18416,6 @@
         "wheelSwitch": "카일 흑축"
       },
       "firstSeenAt": null,
-      "testedAt": null
-    },
-    {
-      "id": "605fc6df-643b-4360-a00d-7052c9d4fa57",
-      "name": "VT2 RT MASTER V3",
-      "manufacturer": {
-        "ko": "라푸",
-        "en": "RAPOO"
-      },
-      "priceKrw": null,
-      "status": "testing",
-      "saleStatus": "unreleased",
-      "aliUrl": null,
-      "image": null,
-      "values": {
-        "acceleration": 60,
-        "battery": "300",
-        "dpiMax": 60000,
-        "dpiStep": 1,
-        "encoder": "raeshaOpticalDustproofEncoder",
-        "holeBody": "no",
-        "housingMouse": [
-          "대칭"
-        ],
-        "ips": 750,
-        "maxPollingRate": "8000",
-        "mouseConnection": "유무선",
-        "mouseMaterial": [
-          "POLYMER"
-        ],
-        "mouseMcu": "Nordic nRF54LM20A",
-        "port": "usbTypeC",
-        "sensor": "paw3955ultimate",
-        "sensorLodMode": "range",
-        "sensorLodOptions": "0.7~1.7 mm (11 steps)",
-        "sideSwitch": "kailhMicroSwitch",
-        "wheelSwitch": "2핀택트"
-      },
-      "firstSeenAt": "2026-11-16T19:13:21.419Z",
       "testedAt": null
     },
     {
@@ -18085,11 +18541,11 @@
         "ko": "지울브스",
         "en": "G-Wolves"
       },
-      "priceKrw": 213600,
+      "priceKrw": 209800,
       "status": "unreleased",
       "saleStatus": "unreleased",
       "aliUrl": null,
-      "image": null,
+      "image": "/images/3f38f79e-19f1-49f6-b1a7-2293de798503.avif",
       "values": {
         "acceleration": 60,
         "dpiMax": 40000,
@@ -18102,6 +18558,7 @@
         "maxPollingRate": "8000",
         "maxWidth": 59.96,
         "mouseConnection": "유무선",
+        "mouseMcu": "nordicNrf54lSeriesUnspecified",
         "port": "usbTypeC",
         "sensor": "paw3955",
         "sensorLodMode": "options",
@@ -18217,7 +18674,7 @@
         "ko": "라푸",
         "en": "RAPOO"
       },
-      "priceKrw": 70200,
+      "priceKrw": 68900,
       "status": "proposed",
       "saleStatus": "FOR_SALE",
       "aliUrl": null,
@@ -18228,11 +18685,14 @@
         "dpiMax": 60000,
         "dpiStep": 1,
         "encoder": "optical",
+        "height": 39,
         "housingMouse": [
           "대칭"
         ],
         "ips": 750,
+        "length": 125,
         "maxPollingRate": "8000",
+        "maxWidth": 65,
         "mouseConnection": "유무선",
         "mouseMcu": "nordicnrf54lm20",
         "sensor": "paw3955ultimate",
@@ -18257,13 +18717,16 @@
       "aliUrl": null,
       "image": "/images/69bf08ac-aabe-4166-baaf-27fb44c7e72f.avif",
       "values": {
+        "acceleration": 10,
         "battery": "100",
         "dpiMax": 4000,
         "dpiStep": 100,
         "height": 33,
+        "ips": 30,
         "length": 122,
         "maxWidth": 57,
         "mouseConnection": "무선",
+        "mouseMcu": "nordicnrf52820",
         "port": "usbTypeC",
         "weight": 79
       },
@@ -18277,7 +18740,7 @@
         "ko": "이와든",
         "en": "EWEADN"
       },
-      "priceKrw": 8000,
+      "priceKrw": 7900,
       "status": "proposed",
       "saleStatus": "FOR_SALE",
       "aliUrl": null,
@@ -18299,8 +18762,24 @@
       "status": "unreleased",
       "saleStatus": "unreleased",
       "aliUrl": null,
-      "image": null,
-      "values": {},
+      "image": "/images/cc200694-299f-4b6b-a574-00b0b8be5575.avif",
+      "values": {
+        "acceleration": 70,
+        "dpiMax": 42000,
+        "height": 38.3,
+        "housingMouse": [
+          "대칭"
+        ],
+        "ips": 800,
+        "length": 127.1,
+        "maxPollingRate": "8000",
+        "maxWidth": 66.9,
+        "mouseConnection": "유무선",
+        "port": "usbTypeC",
+        "sensor": "hyperxPerformance42k",
+        "switch": "hyperxOptical",
+        "weight": 47
+      },
       "firstSeenAt": null,
       "testedAt": null
     },
@@ -18311,16 +18790,23 @@
         "ko": "다모샥",
         "en": "Darmoshark"
       },
-      "priceKrw": 100800,
+      "priceKrw": 98900,
       "status": "proposed",
       "saleStatus": "FOR_SALE",
       "aliUrl": null,
-      "image": null,
+      "image": "/images/5da4471a-1025-42e2-84d8-6aee3f5477de.avif",
       "values": {
         "acceleration": 50,
+        "battery": "200",
         "dpiMax": 30000,
+        "height": 34,
         "ips": 750,
+        "length": 106,
+        "maxPollingRate": "8000",
+        "maxWidth": 55,
+        "mouseConnection": "유무선",
         "mouseMcu": "nordicnrf54l15",
+        "port": "usbTypeC",
         "sensor": "paw3950",
         "sensorLodMode": "options",
         "sensorLodOptions": "0.7, 1.0, 2.0 mm",
@@ -18592,6 +19078,34 @@
       "testedAt": null
     },
     {
+      "id": "64f35f72-3ba6-473d-ae27-146faf300f6a",
+      "name": "G24 HE Haptic",
+      "manufacturer": {
+        "ko": "키크론",
+        "en": "Keychron"
+      },
+      "priceKrw": null,
+      "status": "unreleased",
+      "saleStatus": "unreleased",
+      "aliUrl": null,
+      "image": null,
+      "values": {
+        "acceleration": 60,
+        "dpiMax": 40000,
+        "housingMouse": [
+          "대칭"
+        ],
+        "ips": 750,
+        "maxPollingRate": "8000",
+        "mouseConnection": "유무선",
+        "port": "usbTypeC",
+        "sensor": "paw3955",
+        "weight": 62
+      },
+      "firstSeenAt": "2026-12-11T16:26:09.676Z",
+      "testedAt": null
+    },
+    {
       "id": "653415f8-efe0-4d96-a07e-140d051b3b62",
       "name": "Fenrir Asym 8K",
       "manufacturer": {
@@ -18602,9 +19116,10 @@
       "status": "proposed",
       "saleStatus": "FOR_SALE",
       "aliUrl": null,
-      "image": null,
+      "image": "/images/4c97b422-c8e1-43f6-a122-c88e9e299579.avif",
       "values": {
         "acceleration": 50,
+        "battery": "200",
         "dpiMax": 30000,
         "encoder": "ttcBlack45mm",
         "gripWidth": 58.6,
@@ -18620,9 +19135,11 @@
         "mouseConnection": "유무선",
         "mouseMcu": "nordicnrf52840",
         "port": "usbTypeC",
+        "sensor": "paw3950",
         "sensorLodMode": "options",
-        "sensorLodOptions": "1.0, 2.0 mm",
-        "switch": "omronD2ls21"
+        "sensorLodOptions": "0.7, 1.0, 2.0 mm",
+        "switch": "omronD2ls21",
+        "weight": 20.4
       },
       "firstSeenAt": null,
       "testedAt": null
@@ -18641,6 +19158,7 @@
       "image": "/images/3f398bef-a518-40cb-8033-5ce2fc2e0be2.avif",
       "values": {
         "acceleration": 50,
+        "battery": "500",
         "clickGhosting": false,
         "debounce": 20,
         "dpiMax": 19000,
@@ -18780,7 +19298,7 @@
         "ko": "OYREIN",
         "en": "OYREIN"
       },
-      "priceKrw": 118400,
+      "priceKrw": 116200,
       "status": "reviewed",
       "saleStatus": "FOR_SALE",
       "aliUrl": null,
@@ -18861,7 +19379,7 @@
         "ko": "라푸",
         "en": "RAPOO"
       },
-      "priceKrw": 107500,
+      "priceKrw": 105500,
       "status": "proposed",
       "saleStatus": "FOR_SALE",
       "aliUrl": null,
@@ -18960,6 +19478,42 @@
       "testedAt": null
     },
     {
+      "id": "67e9f1f6-49b6-455f-97fe-0faccfe2b070",
+      "name": "ROG Gladius IV Ace Max",
+      "manufacturer": {
+        "ko": "에이수스",
+        "en": "ASUS"
+      },
+      "priceKrw": 211100,
+      "status": "proposed",
+      "saleStatus": "FOR_SALE",
+      "aliUrl": null,
+      "image": null,
+      "values": {
+        "acceleration": 70,
+        "battery": "290",
+        "dpiMax": 65000,
+        "dpiStep": 1,
+        "height": 44.5,
+        "housingMouse": [
+          "비대칭"
+        ],
+        "ips": 800,
+        "length": 128.6,
+        "maxPollingRate": "8000",
+        "maxWidth": 69,
+        "mouseConnection": "유무선",
+        "port": "usbTypeC",
+        "sensor": "ROG AimPoint Pro 65K",
+        "sensorLodMode": "range",
+        "sensorLodOptions": "0.7~2.0 mm (0.1 mm step)",
+        "switch": "rog",
+        "weight": 59
+      },
+      "firstSeenAt": "2026-12-11T16:26:09.676Z",
+      "testedAt": null
+    },
+    {
       "id": "67f4e55f-c706-4efb-88f2-1708216b6032",
       "name": "Beast X",
       "manufacturer": {
@@ -18973,11 +19527,13 @@
       "image": "/images/4262214a-6acc-4914-84d2-85c0f2c57b1b.avif",
       "values": {
         "acceleration": 50,
+        "battery": "300",
         "clickGhosting": false,
         "detachAvgWireless": 12.19,
         "detachStddevWireless": 0.35,
         "dpiMax": 26000,
         "dpiStep": 50,
+        "encoder": "ttcDustproofSilver",
         "eyejokerRating": "NO_RECOMMENDATION",
         "height": 37,
         "holeBody": "yes",
@@ -19016,7 +19572,7 @@
         "ko": "엠초스",
         "en": "MCHOSE"
       },
-      "priceKrw": 64300,
+      "priceKrw": 63100,
       "status": "reviewed",
       "saleStatus": "FOR_SALE",
       "aliUrl": "https://s.click.aliexpress.com/e/_c36IX4Or",
@@ -19147,7 +19703,7 @@
       "status": "proposed",
       "saleStatus": "FOR_SALE",
       "aliUrl": null,
-      "image": null,
+      "image": "/images/972dea8e-e1d2-4b45-8ee4-bef25367f604.avif",
       "values": {
         "battery": "AA",
         "dpiMax": 1600,
@@ -19435,7 +19991,7 @@
       "priceKrw": 70600,
       "status": "reviewed",
       "saleStatus": "FOR_SALE",
-      "aliUrl": null,
+      "aliUrl": "https://s.click.aliexpress.com/e/_c2xfeNil",
       "image": "/images/875cc1b7-97ee-4e64-baaf-791fc969330d.avif",
       "values": {
         "acceleration": 50,
@@ -19576,7 +20132,7 @@
         "ko": "ATK",
         "en": "ATK"
       },
-      "priceKrw": 87300,
+      "priceKrw": 85700,
       "status": "reviewed",
       "saleStatus": "FOR_SALE",
       "aliUrl": null,
@@ -19664,7 +20220,7 @@
         "ko": "미오닉스",
         "en": "Mionix"
       },
-      "priceKrw": 322500,
+      "priceKrw": 316600,
       "status": "unreleased",
       "saleStatus": "unreleased",
       "aliUrl": null,
@@ -19712,6 +20268,7 @@
         "battery": "AA",
         "clickGhosting": false,
         "debounce": 46,
+        "dpiMax": 1000,
         "eyejokerRating": "NO_RECOMMENDATION",
         "height": 32,
         "holeBody": "no",
@@ -19873,6 +20430,7 @@
         "sensor": "paw3335",
         "slamClick": false,
         "slamClickPrevention": false,
+        "switch": "kailhGm80",
         "weight": 66
       },
       "firstSeenAt": null,
@@ -19898,14 +20456,18 @@
         "clickPreTravel": 3,
         "clickRattle": 4,
         "debounce": 40,
+        "dpiMax": 12800,
         "eyejokerRating": "NO_RECOMMENDATION",
+        "height": 43,
         "holeBody": "no",
         "housingMouse": [
           "대칭"
         ],
         "ips": 100,
+        "length": 130,
         "lodMin": 3,
         "maxPollingRate": "125",
+        "maxWidth": 76,
         "mouseConnection": "유선",
         "optimalResponseSpeed": 41.01,
         "optimalStddev": 4.42,
@@ -19921,6 +20483,7 @@
         "sidePreTravel": 4,
         "slamClick": false,
         "slamClickPrevention": false,
+        "weight": 118,
         "wheelLeeway": 3
       },
       "firstSeenAt": null,
@@ -20009,6 +20572,7 @@
       "image": "/images/fe677f99-e842-4bea-991f-428b2ad60968.avif",
       "values": {
         "acceleration": 50,
+        "battery": "500",
         "dpiMax": 26000,
         "dpiStep": 50,
         "height": 38.2,
@@ -20036,7 +20600,7 @@
         "ko": "싸이록스",
         "en": "ScyRox"
       },
-      "priceKrw": 52100,
+      "priceKrw": 51100,
       "status": "proposed",
       "saleStatus": "FOR_SALE",
       "aliUrl": null,
@@ -20281,12 +20845,13 @@
         "ko": "ATK",
         "en": "ATK"
       },
-      "priceKrw": 17900,
+      "priceKrw": 17600,
       "status": "purchased",
       "saleStatus": "FOR_SALE",
       "aliUrl": null,
       "image": "/images/e0555ecf-028a-4ad9-b635-f53cc19ff7a8.avif",
       "values": {
+        "acceleration": 40,
         "battery": "520",
         "dpiMax": 15000,
         "dpiStep": 100,
@@ -20295,11 +20860,13 @@
         "housingMouse": [
           "대칭"
         ],
+        "ips": 400,
         "length": 116.6,
         "maxPollingRate": "1000",
         "maxWidth": 62.15,
         "mouseConnection": "유무선",
         "mouseMcu": "atkOne",
+        "port": "usbTypeC",
         "sensor": "xheroai",
         "switch": "huanoBlueShellWhiteDotV2",
         "weight": 54
@@ -20377,6 +20944,7 @@
       "image": "/images/ef392eec-c02f-4f89-8a9b-1303d383a6b3.avif",
       "values": {
         "acceleration": 50,
+        "battery": "300",
         "clickGhosting": false,
         "debounce": 6,
         "dpiMax": 19000,
@@ -20405,6 +20973,7 @@
         "sensor": "paw3370",
         "slamClick": true,
         "slamClickPrevention": false,
+        "switch": "60m",
         "weight": 74
       },
       "firstSeenAt": null,
@@ -20417,11 +20986,11 @@
         "ko": "Nyfter",
         "en": "Nyfter"
       },
-      "priceKrw": 118000,
+      "priceKrw": 114800,
       "status": "proposed",
       "saleStatus": "FOR_SALE",
       "aliUrl": null,
-      "image": null,
+      "image": "/images/d1708028-4e6c-4449-96d9-79932a420380.avif",
       "values": {
         "acceleration": 50,
         "dpiMax": 26000,
@@ -20436,6 +21005,7 @@
         "maxWidth": 68,
         "mouseConnection": "유무선",
         "mouseMcu": "nordicnrf52840",
+        "port": "usbTypeC",
         "sensor": "paw3395",
         "sensorLodMode": "options",
         "sensorLodOptions": "1.0, 2.0 mm",
@@ -20458,15 +21028,18 @@
       "status": "unreleased",
       "saleStatus": "unreleased",
       "aliUrl": null,
-      "image": null,
+      "image": "/images/00a575bf-d141-4a90-8cf4-16b3b0373a77.avif",
       "values": {
         "acceleration": 70,
         "dpiMax": 42000,
+        "height": 38.3,
         "housingMouse": [
           "대칭"
         ],
         "ips": 800,
+        "length": 127.1,
         "maxPollingRate": "8000",
+        "maxWidth": 66.9,
         "mouseConnection": "유무선",
         "mouseMaterial": [
           "CARBON_FIBER"
@@ -20547,7 +21120,7 @@
         "ko": "닌젓소",
         "en": "Ninjutso"
       },
-      "priceKrw": 130500,
+      "priceKrw": 128100,
       "status": "reviewed",
       "saleStatus": "FOR_SALE",
       "aliUrl": null,
@@ -20625,10 +21198,10 @@
         "ko": "엔드게임기어",
         "en": "EndGame Gear"
       },
-      "priceKrw": 174700,
+      "priceKrw": 171500,
       "status": "proposed",
       "saleStatus": "FOR_SALE",
-      "aliUrl": null,
+      "aliUrl": "https://s.click.aliexpress.com/e/_c4Ks7FTn",
       "image": "/images/47fbc507-7fc1-4aef-9e09-b39c457a2bce.avif",
       "values": {
         "acceleration": 50,
@@ -20669,28 +21242,32 @@
         "ko": "싸이록스",
         "en": "ScyRox"
       },
-      "priceKrw": 70200,
+      "priceKrw": 68900,
       "status": "testing",
       "saleStatus": "FOR_SALE",
-      "aliUrl": null,
-      "image": null,
+      "aliUrl": "https://s.click.aliexpress.com/e/_c4Kkgb3j",
+      "image": "/images/dd4874fa-c3ea-4eab-b4db-723087caf1c0.avif",
       "values": {
         "acceleration": 80,
         "battery": "250",
         "dpiMax": 50000,
         "dpiStep": 1,
         "encoder": "ttcBlack",
+        "height": 39.85,
         "holeBody": "no",
         "housingMouse": [
           "대칭"
         ],
         "ips": 880,
+        "length": 125.96,
         "maxPollingRate": "8000",
+        "maxWidth": 61.01,
         "mouseConnection": "유무선",
         "mouseMaterial": [
           "POLYMER"
         ],
         "mouseMcu": "nordicnrf54h20",
+        "port": "usbTypeC",
         "sensor": "pawnexti",
         "sensorLodMode": "range",
         "sensorLodOptions": "0.1",
@@ -20718,13 +21295,21 @@
         "acceleration": 50,
         "battery": "300",
         "dpiMax": 26000,
+        "dpiStep": 50,
         "height": 40,
+        "holeBody": "yesBottom",
+        "housingMouse": [
+          "비대칭"
+        ],
         "ips": 650,
         "length": 113,
         "maxPollingRate": "1000",
         "maxWidth": 62,
         "mouseConnection": "유무선",
         "port": "usbTypeC",
+        "sensor": "paw3395",
+        "sensorLodMode": "options",
+        "sensorLodOptions": "1.0, 2.0 mm",
         "switch": "Huano 80M",
         "weight": 48
       },
@@ -20738,11 +21323,11 @@
         "ko": "라푸",
         "en": "RAPOO"
       },
-      "priceKrw": 72500,
+      "priceKrw": 71200,
       "status": "proposed",
       "saleStatus": "FOR_SALE",
       "aliUrl": null,
-      "image": null,
+      "image": "/images/455a6ff1-855f-4a08-8122-94101e6da5b5.avif",
       "values": {
         "acceleration": 50,
         "battery": "800",
@@ -21103,13 +21688,14 @@
         "ko": "KYSONA",
         "en": "KYSONA"
       },
-      "priceKrw": 95400,
+      "priceKrw": 93700,
       "status": "proposed",
       "saleStatus": "FOR_SALE",
       "aliUrl": null,
-      "image": null,
+      "image": "/images/615c2bb8-0057-47d4-9ee6-5e2483a18ab8.avif",
       "values": {
         "acceleration": 50,
+        "battery": "500",
         "dpiMax": 30000,
         "encoder": "ttcGold",
         "height": 39,
@@ -21145,7 +21731,7 @@
       "status": "unreleased",
       "saleStatus": "unreleased",
       "aliUrl": null,
-      "image": null,
+      "image": "/images/a07d8679-bc8c-4284-a567-7357bf70b539.avif",
       "values": {
         "housingMouse": [
           "대칭"
@@ -21165,20 +21751,26 @@
       "status": "proposed",
       "saleStatus": "FOR_SALE",
       "aliUrl": null,
-      "image": null,
+      "image": "/images/67ccc737-cd38-40bf-b869-36e85b0ef0c6.avif",
       "values": {
+        "acceleration": 50,
         "battery": "450",
         "dpiMax": 26000,
+        "dpiStep": 50,
         "encoder": "fSwitch11mm",
         "height": 38,
         "housingMouse": [
           "대칭"
         ],
+        "ips": 650,
         "length": 122,
         "maxPollingRate": "8000",
         "maxWidth": 64,
         "mouseConnection": "유무선",
         "port": "usbTypeC",
+        "sensor": "paw3395",
+        "sensorLodMode": "options",
+        "sensorLodOptions": "1.0, 2.0 mm",
         "sideSwitch": "huanoMiniBlackShellYellowDot",
         "switch": "huanoTransparentBlueShellPinkDot",
         "weight": 55,
@@ -21186,6 +21778,78 @@
       },
       "firstSeenAt": null,
       "testedAt": null
+    },
+    {
+      "id": "776acb32-0f4c-4113-8163-e116dc156859",
+      "name": "Rival PRO Mini",
+      "manufacturer": {
+        "ko": "스틸시리즈",
+        "en": "Steelseries"
+      },
+      "priceKrw": 279000,
+      "status": "reviewed",
+      "saleStatus": "FOR_SALE",
+      "aliUrl": null,
+      "image": "/images/31132c2c-0c33-44af-a0e3-32953f6c61b7.avif",
+      "values": {
+        "acceleration": 70,
+        "clickGhosting": false,
+        "detachAvgWireless": 8.214252475247534,
+        "detachStddevWireless": 0.10088270131477556,
+        "dpiMax": 42000,
+        "dpiStep": 1,
+        "eyejokerRating": "RECOMMENDED",
+        "height": 40.5,
+        "holeBody": "no",
+        "housingMouse": [
+          "비대칭"
+        ],
+        "ips": 800,
+        "length": 120.7,
+        "maxPollingRate": "8000",
+        "maxWidth": 65.4,
+        "mouseConnection": "유무선",
+        "mouseMaterial": [
+          "POLYMER"
+        ],
+        "optimalResponseSpeed": 4.323057920792081,
+        "optimalStddev": 0.05982834241455245,
+        "overallRatingMouse": "TIER_2",
+        "pcbAvgOptimal": 0.4318633663366342,
+        "pcbAvgOptimalDetach": 8.214252475247534,
+        "pcbAvgWireless": 0.4318633663366342,
+        "pcbStddevOptimal": 0.059098417198774886,
+        "pcbStddevOptimalDetach": 0.10088270131477556,
+        "pcbStddevWireless": 0.059098417198774886,
+        "port": "배터리",
+        "publicReleaseAt": "2026-12-03T11:19:00.000Z",
+        "sensor": "TrueMove42KPro",
+        "sensorAvg": 0.4511,
+        "sensorAvgMotionSyncOff": 0.4511,
+        "sensorAvgMotionSyncOn": 0.6046000000000001,
+        "sensorAvgWireless": 0.4511,
+        "sensorAvgWirelessMotionSyncOff": 0.4511,
+        "sensorAvgWirelessMotionSyncOn": 0.6046000000000001,
+        "sensorDeviationMotionSyncOff": 0.06546504271885735,
+        "sensorDeviationMotionSyncOn": 0.3183968135975781,
+        "sensorDeviationOpt": 0.06546504271885735,
+        "sensorDeviationWireless": 0.06546504271885735,
+        "sensorDeviationWirelessMotionSyncOff": 0.06546504271885735,
+        "sensorDeviationWirelessMotionSyncOn": 0.3183968135975781,
+        "sensorLodMode": "range",
+        "sensorLodOptions": "0.7~1.7 mm (0.1 mm step)",
+        "slamClick": false,
+        "slamClickPressAvg": 6.182228712871287,
+        "slamClickPressStddev": 0.31316588804177975,
+        "slamClickPrevention": false,
+        "slamClickReleaseAvg": 20.032216831683172,
+        "slamClickReleaseStddev": 0.37049088324570084,
+        "slamClickResponseSpeed": 13.10722277227723,
+        "switch": "steelseriesOptical100m",
+        "weight": 49
+      },
+      "firstSeenAt": "2026-12-11T16:26:09.676Z",
+      "testedAt": "2026-12-11T16:26:09.676Z"
     },
     {
       "id": "778d2579-91b5-4284-b651-b39f7f7ebd16",
@@ -21283,17 +21947,23 @@
         "ko": "VGN",
         "en": "VGN"
       },
-      "priceKrw": 100800,
-      "status": "earlyAccess",
+      "priceKrw": 98900,
+      "status": "reviewed",
       "saleStatus": "FOR_SALE",
       "aliUrl": null,
       "image": "/images/ce1ff5a4-03aa-40b8-9559-a1563d7b5351.avif",
       "values": {
         "acceleration": 60,
         "battery": "500",
+        "clickGhosting": false,
+        "detachAvgWired": 4.410464356435641,
+        "detachAvgWireless": 4.443837623762371,
+        "detachStddevWired": 0.04985862405745529,
+        "detachStddevWireless": 0.10124148843479192,
         "dpiMax": 50000,
         "earlyAccessAt": "2026-11-22T00:00:00.000Z",
         "encoder": "ttcDustproofGold",
+        "eyejokerRating": "NO_RECOMMENDATION",
         "height": 37.8,
         "holeBody": "no",
         "housingMouse": [
@@ -21301,6 +21971,7 @@
         ],
         "ips": 750,
         "length": 121.5,
+        "lodMin": 0.7,
         "maxPollingRate": "8000",
         "maxWidth": 63.7,
         "mouseConnection": "유무선",
@@ -21308,14 +21979,45 @@
           "POLYMER"
         ],
         "mouseMcu": "nordicnrf54lm20",
+        "optimalResponseSpeed": 3.4402891089108945,
+        "optimalStddev": 0.07003682609953879,
+        "overallRatingMouse": "TIER_2",
+        "pcbAvgOptimal": 2.436740594059407,
+        "pcbAvgOptimalDetach": 4.443837623762371,
+        "pcbAvgWired": 2.410281188118816,
+        "pcbAvgWireless": 2.436740594059407,
+        "pcbStddevOptimal": 0.07805704968539157,
+        "pcbStddevOptimalDetach": 0.10124148843479192,
+        "pcbStddevWired": 0.05039719604189706,
+        "pcbStddevWireless": 0.07805704968539157,
         "port": "usbTypeC",
         "publicReleaseAt": "2026-11-29T00:00:00.000Z",
         "sensor": "PAW3955Extreme",
+        "sensorAvg": 0.48164545454545454,
+        "sensorAvgMotionSyncOff": 0.48164545454545454,
+        "sensorAvgMotionSyncOn": 0.7052727272727274,
+        "sensorAvgWired": 0.40016363636363667,
+        "sensorAvgWiredMotionSyncOff": 0.40016363636363667,
+        "sensorAvgWiredMotionSyncOn": 0.5901181818181819,
+        "sensorAvgWireless": 0.48164545454545454,
+        "sensorAvgWirelessMotionSyncOff": 0.48164545454545454,
+        "sensorAvgWirelessMotionSyncOn": 0.7052727272727274,
+        "sensorDeviationMotionSyncOff": 0.07684737960442188,
+        "sensorDeviationMotionSyncOn": 0.3247243280941518,
+        "sensorDeviationOpt": 0.07684737960442188,
+        "sensorDeviationWired": 0.05553009458805809,
+        "sensorDeviationWiredMotionSyncOff": 0.05553009458805809,
+        "sensorDeviationWiredMotionSyncOn": 0.27780580960671014,
+        "sensorDeviationWireless": 0.07684737960442188,
+        "sensorDeviationWirelessMotionSyncOff": 0.07684737960442188,
+        "sensorDeviationWirelessMotionSyncOn": 0.3247243280941518,
+        "slamClick": false,
+        "slamClickPrevention": false,
         "switch": "kailhOptical",
         "weight": 56
       },
       "firstSeenAt": null,
-      "testedAt": null
+      "testedAt": "2026-12-11T16:26:09.676Z"
     },
     {
       "id": "781bebad-7b1a-4834-80c0-8fa65b28d128",
@@ -21393,7 +22095,7 @@
         "ko": "라푸",
         "en": "RAPOO"
       },
-      "priceKrw": 40000,
+      "priceKrw": 39300,
       "status": "reviewed",
       "saleStatus": "FOR_SALE",
       "aliUrl": null,
@@ -21536,7 +22238,7 @@
       },
       "priceKrw": 279000,
       "status": "reviewed",
-      "saleStatus": "unreleased",
+      "saleStatus": "FOR_SALE",
       "aliUrl": "https://s.click.aliexpress.com/e/_c4BfgSsn",
       "image": "/images/9b4a7e3c-0d13-4722-9eb0-ac971211b270.avif",
       "values": {
@@ -21570,6 +22272,7 @@
         "pcbStddevOptimal": 0.059098417198774886,
         "pcbStddevOptimalDetach": 0.10088270131477556,
         "pcbStddevWireless": 0.059098417198774886,
+        "port": "배터리",
         "publicReleaseAt": "2026-11-22T00:00:00.000Z",
         "sensor": "TrueMove42KPro",
         "sensorAvg": 0.4511,
@@ -21606,7 +22309,7 @@
         "ko": "엠초스",
         "en": "MCHOSE"
       },
-      "priceKrw": 119600,
+      "priceKrw": 117400,
       "status": "proposed",
       "saleStatus": "FOR_SALE",
       "aliUrl": null,
@@ -21642,7 +22345,7 @@
         "ko": "VGN",
         "en": "VGN"
       },
-      "priceKrw": 100600,
+      "priceKrw": 98800,
       "status": "reviewed",
       "saleStatus": "FOR_SALE",
       "aliUrl": "https://s.click.aliexpress.com/e/_c3iA3xn3",
@@ -21802,11 +22505,11 @@
         "ko": "다얼유",
         "en": "DAREU"
       },
-      "priceKrw": 120900,
+      "priceKrw": 118700,
       "status": "testing",
       "saleStatus": "FOR_SALE",
       "aliUrl": null,
-      "image": null,
+      "image": "/images/88cef23f-e01d-4be7-a4c3-110fe0f5b070.avif",
       "values": {
         "acceleration": 50,
         "battery": "500",
@@ -21844,7 +22547,7 @@
         "ko": "레이저",
         "en": "RAZER"
       },
-      "priceKrw": 1796400,
+      "priceKrw": 1763900,
       "status": "reviewed",
       "saleStatus": "DISCONTINUED",
       "aliUrl": null,
@@ -21914,7 +22617,7 @@
         "ko": "라푸",
         "en": "RAPOO"
       },
-      "priceKrw": 60100,
+      "priceKrw": 59000,
       "status": "reviewed",
       "saleStatus": "FOR_SALE",
       "aliUrl": "https://s.click.aliexpress.com/e/_c3dmOG9P",
@@ -22060,12 +22763,26 @@
         "ko": "레이저",
         "en": "RAZER"
       },
-      "priceKrw": null,
+      "priceKrw": 268800,
       "status": "testing",
       "saleStatus": "FOR_SALE",
       "aliUrl": null,
-      "image": null,
-      "values": {},
+      "image": "/images/944f893e-7e2e-4527-a86b-bdf15e0748c0.avif",
+      "values": {
+        "acceleration": 90,
+        "dpiMax": 50000,
+        "housingMouse": [
+          "비대칭"
+        ],
+        "ips": 930,
+        "length": 127.5,
+        "maxPollingRate": "8000",
+        "maxWidth": 75.8,
+        "mouseConnection": "유무선",
+        "port": "usbTypeC",
+        "switch": "razer4",
+        "weight": 100
+      },
       "firstSeenAt": null,
       "testedAt": null
     },
@@ -22149,7 +22866,7 @@
       "status": "proposed",
       "saleStatus": "FOR_SALE",
       "aliUrl": null,
-      "image": null,
+      "image": "/images/968e1fa4-8f3b-4339-9b46-537aa9f015c3.avif",
       "values": {
         "battery": "500",
         "dpiMax": 2400,
@@ -22173,7 +22890,7 @@
         "ko": "ATK",
         "en": "ATK"
       },
-      "priceKrw": 60400,
+      "priceKrw": 59300,
       "status": "proposed",
       "saleStatus": "FOR_SALE",
       "aliUrl": null,
@@ -22212,7 +22929,7 @@
         "ko": "Ausdom",
         "en": "Ausdom"
       },
-      "priceKrw": 48100,
+      "priceKrw": 47200,
       "status": "reviewed",
       "saleStatus": "FOR_SALE",
       "aliUrl": null,
@@ -22288,11 +23005,11 @@
         "ko": "Huawei",
         "en": "Huawei"
       },
-      "priceKrw": 25900,
+      "priceKrw": 25500,
       "status": "proposed",
       "saleStatus": "FOR_SALE",
       "aliUrl": null,
-      "image": null,
+      "image": "/images/297b4791-2bb3-4b96-bbab-6b3e6404e312.avif",
       "values": {
         "battery": "AA",
         "dpiMax": 12000,
@@ -22376,7 +23093,7 @@
         "ko": "멜긱",
         "en": "MelGeek"
       },
-      "priceKrw": 119500,
+      "priceKrw": 117200,
       "status": "reviewed",
       "saleStatus": "FOR_SALE",
       "aliUrl": null,
@@ -22583,7 +23300,7 @@
       "status": "proposed",
       "saleStatus": "FOR_SALE",
       "aliUrl": null,
-      "image": null,
+      "image": "/images/f2a86b28-f775-4efd-ad91-37e05aa5fae3.avif",
       "values": {
         "battery": "500",
         "dpiMax": 1600,
@@ -22629,8 +23346,10 @@
       "aliUrl": null,
       "image": null,
       "values": {
+        "acceleration": 50,
         "battery": "500",
         "dpiMax": 30000,
+        "encoder": "ttcGold",
         "height": 38.3,
         "housingMouse": [
           "대칭"
@@ -22640,7 +23359,9 @@
         "maxPollingRate": "8000",
         "maxWidth": 63,
         "mouseConnection": "유무선",
+        "mouseMcu": "realtekrtl8762g",
         "port": "usbTypeC",
+        "sensor": "paw3950",
         "sensorLodMode": "options",
         "sensorLodOptions": "0.7, 1.0, 2.0 mm",
         "switch": "Huano 120M",
@@ -22656,7 +23377,7 @@
         "ko": "라푸",
         "en": "RAPOO"
       },
-      "priceKrw": 60100,
+      "priceKrw": 59000,
       "status": "reviewed",
       "saleStatus": "FOR_SALE",
       "aliUrl": "https://s.click.aliexpress.com/e/_c3tnIkyl",
@@ -22810,21 +23531,28 @@
         "ko": "펄사",
         "en": "Pulsar"
       },
-      "priceKrw": 188000,
+      "priceKrw": 184600,
       "status": "proposed",
       "saleStatus": "FOR_SALE",
       "aliUrl": null,
-      "image": null,
+      "image": "/images/2bd5a489-1eac-4f96-83f7-af7ec4fd052d.avif",
       "values": {
         "acceleration": 50,
         "dpiMax": 32000,
         "dpiStep": 50,
+        "encoder": "ttcGold",
+        "height": 38,
         "housingMouse": [
           "대칭"
         ],
         "ips": 750,
+        "length": 120.4,
+        "maxPollingRate": "8000",
+        "maxWidth": 63,
+        "mouseConnection": "유무선",
         "mouseMcu": "nordicnrf52840",
         "sensor": "xs1",
+        "switch": "pulsarOptical",
         "weight": 39.2
       },
       "firstSeenAt": null,
@@ -22968,12 +23696,31 @@
         "ko": "싸이록스",
         "en": "ScyRox"
       },
-      "priceKrw": null,
+      "priceKrw": 68900,
       "status": "testing",
-      "saleStatus": "unreleased",
-      "aliUrl": null,
-      "image": null,
-      "values": {},
+      "saleStatus": "FOR_SALE",
+      "aliUrl": "https://s.click.aliexpress.com/e/_c4EhCkEl",
+      "image": "/images/5f676db4-c906-4719-9214-391d54f49fba.avif",
+      "values": {
+        "acceleration": 80,
+        "battery": "250",
+        "dpiMax": 50000,
+        "dpiStep": 1,
+        "height": 38.31,
+        "housingMouse": [
+          "대칭"
+        ],
+        "ips": 880,
+        "length": 122,
+        "maxPollingRate": "8000",
+        "maxWidth": 62.69,
+        "mouseConnection": "유무선",
+        "mouseMcu": "nordicnrf54h20",
+        "port": "usbTypeC",
+        "sensor": "pawnexti",
+        "switch": "kailhOptical",
+        "weight": 49
+      },
       "firstSeenAt": null,
       "testedAt": null
     },
@@ -22994,16 +23741,21 @@
         "battery": "600",
         "dpiMax": 26000,
         "dpiStep": 50,
+        "encoder": "ttcGold",
+        "height": 42,
         "housingMouse": [
           "비대칭"
         ],
         "ips": 650,
+        "length": 125,
         "maxPollingRate": "8000",
+        "maxWidth": 68,
         "mouseConnection": "유무선",
         "port": "usbTypeC",
         "sensor": "paw3395",
         "sensorLodMode": "options",
         "sensorLodOptions": "1.0, 2.0 mm",
+        "switch": "ttc100m",
         "weight": 58
       },
       "firstSeenAt": null,
@@ -23109,6 +23861,7 @@
       "aliUrl": "https://s.click.aliexpress.com/e/_oCn6I7I",
       "image": "/images/05e30b25-782a-453c-aa5e-bf5885413870.avif",
       "values": {
+        "battery": "240",
         "clickGhosting": false,
         "debounce": 48,
         "dpiMax": 4000,
@@ -23356,11 +24109,11 @@
         "ko": "ATK",
         "en": "ATK"
       },
-      "priceKrw": 134300,
-      "status": "arrived",
+      "priceKrw": 131900,
+      "status": "testing",
       "saleStatus": "FOR_SALE",
       "aliUrl": null,
-      "image": null,
+      "image": "/images/39998fed-f496-4705-a6f8-c5b8cb827de0.avif",
       "values": {
         "acceleration": 75,
         "battery": "300",
@@ -23463,6 +24216,7 @@
       "image": "/images/3137826e-f7e0-4e65-acba-5534a444d57b.avif",
       "values": {
         "acceleration": 50,
+        "battery": "250",
         "clickGhosting": false,
         "detachAvgWireless": 20.5,
         "detachStddevWireless": 0.08,
@@ -23494,6 +24248,7 @@
         "sensorLodOptions": "1.0, 2.0 mm",
         "slamClick": false,
         "slamClickPrevention": false,
+        "switch": "omronD2fcF7n20m",
         "weight": 35
       },
       "firstSeenAt": null,
@@ -23506,7 +24261,7 @@
         "ko": "ATK",
         "en": "ATK"
       },
-      "priceKrw": 25900,
+      "priceKrw": 25500,
       "status": "reviewed",
       "saleStatus": "FOR_SALE",
       "aliUrl": null,
@@ -23520,6 +24275,7 @@
         "detachStddevWired": 0.6915583426870542,
         "detachStddevWireless": 1.2805478439825508,
         "dpiMax": 18000,
+        "encoder": "ttcSilver",
         "eyejokerRating": "NO_RECOMMENDATION",
         "height": 38.2,
         "housingMouse": [
@@ -23527,18 +24283,22 @@
         ],
         "ips": 400,
         "length": 116.6,
+        "maxPollingRate": "1000",
         "maxWidth": 62.15,
-        "optimalResponseSpeed": 14.647599999999985,
-        "optimalStddev": 2.844590516808497,
+        "mouseConnection": "유무선",
+        "mouseMcu": "atkOne",
+        "optimalResponseSpeed": 16.404104950495054,
+        "optimalStddev": 2.9205589188357997,
         "overallRatingMouse": "UNRATED",
-        "pcbAvgOptimal": 20.608741584158455,
-        "pcbAvgOptimalDetach": 8.68645841584159,
+        "pcbAvgOptimal": 21.48696930693071,
+        "pcbAvgOptimalDetach": 11.321240594059395,
         "pcbAvgWired": 20.608741584158455,
         "pcbAvgWireless": 21.48696930693071,
-        "pcbStddevOptimal": 5.68350574975329,
-        "pcbStddevOptimalDetach": 0.6915583426870542,
+        "pcbStddevOptimal": 5.746369919137887,
+        "pcbStddevOptimalDetach": 1.2805478439825508,
         "pcbStddevWired": 5.68350574975329,
         "pcbStddevWireless": 5.746369919137887,
+        "port": "usbTypeC",
         "publicReleaseAt": "2026-06-17T03:13:00.000Z",
         "sensor": "paw3395se",
         "sensorAvg": 3.8946818181818172,
@@ -23573,7 +24333,7 @@
         "ko": "ATK",
         "en": "ATK"
       },
-      "priceKrw": 70800,
+      "priceKrw": 69500,
       "status": "reviewed",
       "saleStatus": "FOR_SALE",
       "aliUrl": "https://s.click.aliexpress.com/e/_c4ewURI5",
@@ -23663,12 +24423,21 @@
         "dpiMax": 60000,
         "dpiStep": 1,
         "encoder": "optical",
+        "height": 42,
+        "housingMouse": [
+          "비대칭"
+        ],
         "ips": 750,
+        "length": 121,
+        "maxPollingRate": "8000",
+        "maxWidth": 66,
+        "mouseConnection": "유무선",
         "mouseMcu": "nordicnrf54lm20",
         "sensor": "paw3955ultimate",
         "sensorLodMode": "range",
         "sensorLodOptions": "0.7~1.7 mm (11 steps)",
-        "switch": "rapooOptical"
+        "switch": "rapooOptical",
+        "weight": 53
       },
       "firstSeenAt": null,
       "testedAt": null
@@ -23694,6 +24463,7 @@
           "비대칭"
         ],
         "length": 108,
+        "maxPollingRate": "125",
         "maxWidth": 70,
         "mouseConnection": "무선",
         "mouseMaterial": [
@@ -23740,17 +24510,21 @@
         "ko": "ProtoArc",
         "en": "ProtoArc"
       },
-      "priceKrw": 120900,
+      "priceKrw": 118700,
       "status": "unreleased",
       "saleStatus": "unreleased",
       "aliUrl": null,
-      "image": null,
+      "image": "/images/cf68b331-aef2-443f-b867-8e8696fdafcd.avif",
       "values": {
         "battery": "930",
         "dpiMax": 1600,
+        "height": 57.8,
         "housingMouse": [
           "대칭"
         ],
+        "length": 173,
+        "maxPollingRate": "125",
+        "maxWidth": 111,
         "mouseConnection": "유무선",
         "mouseMcu": "compxtechCx52850f",
         "port": "usbTypeC"
@@ -23765,7 +24539,7 @@
         "ko": "VGN",
         "en": "VGN"
       },
-      "priceKrw": 33500,
+      "priceKrw": 32900,
       "status": "testing",
       "saleStatus": "FOR_SALE",
       "aliUrl": "https://s.click.aliexpress.com/e/_c309FpP5",
@@ -23867,7 +24641,7 @@
         "ko": "ATK",
         "en": "ATK"
       },
-      "priceKrw": 87300,
+      "priceKrw": 85700,
       "status": "reviewed",
       "saleStatus": "FOR_SALE",
       "aliUrl": null,
@@ -24166,7 +24940,7 @@
         "ko": "파이널마우스",
         "en": "Finalmouse"
       },
-      "priceKrw": 240500,
+      "priceKrw": 236100,
       "status": "proposed",
       "saleStatus": "FOR_SALE",
       "aliUrl": null,
@@ -24187,6 +24961,7 @@
           "COMPOSITE"
         ],
         "mouseMcu": "nordicnrf54lm20",
+        "port": "usbTypeC",
         "sensor": "finalmousef1",
         "switch": "huanoBlueShellPinkDot",
         "weight": 38
@@ -24206,7 +24981,31 @@
       "saleStatus": "FOR_SALE",
       "aliUrl": null,
       "image": "/images/b7e5806c-d02b-4524-9cb6-e4252b60758c.avif",
-      "values": {},
+      "values": {
+        "acceleration": 50,
+        "battery": "300",
+        "dpiMax": 26000,
+        "dpiStep": 50,
+        "height": 40,
+        "holeBody": "yes",
+        "housingMouse": [
+          "대칭"
+        ],
+        "ips": 650,
+        "length": 113,
+        "maxPollingRate": "8000",
+        "maxWidth": 62,
+        "mouseConnection": "유무선",
+        "mouseMaterial": [
+          "MAGNESIUM_ALLOY"
+        ],
+        "port": "usbTypeC",
+        "sensor": "paw3395",
+        "sensorLodMode": "options",
+        "sensorLodOptions": "1.0, 2.0 mm",
+        "switch": "Huano 80M",
+        "weight": 48
+      },
       "firstSeenAt": "2026-11-23T20:50:02.736Z",
       "testedAt": null
     },
@@ -24345,6 +25144,43 @@
       "testedAt": null
     },
     {
+      "id": "8d0e2fe0-6461-4847-bba4-405f719be4f5",
+      "name": "ZEN Mini 4.0",
+      "manufacturer": {
+        "ko": "피엠엠",
+        "en": "PMM"
+      },
+      "priceKrw": 343100,
+      "status": "proposed",
+      "saleStatus": "FOR_SALE",
+      "aliUrl": null,
+      "image": null,
+      "values": {
+        "acceleration": 90,
+        "dpiMax": 50000,
+        "dpiStep": 1,
+        "height": 38.41,
+        "housingMouse": [
+          "대칭"
+        ],
+        "ips": 930,
+        "length": 120.76,
+        "maxPollingRate": "8000",
+        "maxWidth": 60.73,
+        "mouseConnection": "유무선",
+        "mouseMaterial": [
+          "POLYMER"
+        ],
+        "mouseMcu": "airohaab1623mn",
+        "port": "usbTypeC",
+        "sensor": "focuspro50k",
+        "switch": "razer4",
+        "weight": 29
+      },
+      "firstSeenAt": "2026-12-11T16:26:09.676Z",
+      "testedAt": null
+    },
+    {
       "id": "8e9c22f8-55f2-47ae-a869-290aefb88bc0",
       "name": "AE7",
       "manufacturer": {
@@ -24354,16 +25190,27 @@
       "priceKrw": null,
       "status": "proposed",
       "saleStatus": "FOR_SALE",
-      "aliUrl": null,
+      "aliUrl": "https://s.click.aliexpress.com/e/_c31nEGT3",
       "image": "/images/8137db80-2182-4573-bbee-59e6662764e3.avif",
       "values": {
         "acceleration": 50,
+        "battery": "500",
         "dpiMax": 30000,
+        "encoder": "fSwitch",
+        "height": 44.3,
         "housingMouse": [
           "비대칭"
         ],
         "ips": 750,
-        "sensor": "aim750u"
+        "length": 125.6,
+        "maxPollingRate": "8000",
+        "maxWidth": 67.6,
+        "mouseConnection": "유무선",
+        "mouseMcu": "nordicnrf54h20",
+        "port": "usbTypeC",
+        "sensor": "aim750u",
+        "switch": "omron100m",
+        "weight": 70
       },
       "firstSeenAt": null,
       "testedAt": null
@@ -24381,17 +25228,25 @@
       "aliUrl": null,
       "image": null,
       "values": {
+        "acceleration": 50,
+        "battery": "220",
         "dpiMax": 30000,
         "encoder": "ttcDustproofSilver",
         "height": 37,
+        "housingMouse": [
+          "대칭"
+        ],
         "ips": 750,
         "length": 119,
         "maxPollingRate": "8000",
         "maxWidth": 60,
+        "mouseConnection": "유무선",
         "mouseMaterial": [
           "MAGNESIUM_ALLOY"
         ],
         "mouseMcu": "nordicnrf52840",
+        "port": "usbTypeC",
+        "sensor": "paw3950hs",
         "sideSwitch": "omronBlueDot",
         "weight": 47
       },
@@ -24599,7 +25454,7 @@
         "ko": "VGN",
         "en": "VGN"
       },
-      "priceKrw": 46100,
+      "priceKrw": 45200,
       "status": "reviewed",
       "saleStatus": "FOR_SALE",
       "aliUrl": "https://s.click.aliexpress.com/e/_c4UrtAu7",
@@ -24727,7 +25582,7 @@
         "ko": "와이즈아울",
         "en": "WAIZOWL"
       },
-      "priceKrw": 108400,
+      "priceKrw": 106400,
       "status": "reviewed",
       "saleStatus": "FOR_SALE",
       "aliUrl": null,
@@ -24873,17 +25728,21 @@
         "ko": "VGN",
         "en": "VGN"
       },
-      "priceKrw": 94000,
-      "status": "earlyAccess",
+      "priceKrw": 92300,
+      "status": "reviewed",
       "saleStatus": "FOR_SALE",
       "aliUrl": null,
       "image": "/images/c6700edf-34b9-4ce6-b208-37d8f514b378.avif",
       "values": {
         "acceleration": 50,
         "battery": "500",
+        "clickGhosting": false,
+        "detachAvgWireless": 4.4302841584158426,
+        "detachStddevWireless": 0.07049544221300114,
         "dpiMax": 42000,
         "earlyAccessAt": "2026-11-21T00:00:00.000Z",
         "encoder": "ttcDustproofGold",
+        "eyejokerRating": "MILD_RECOMMENDATION",
         "height": 37.8,
         "housingMouse": [
           "대칭"
@@ -24894,14 +25753,48 @@
         "maxWidth": 63.7,
         "mouseConnection": "유무선",
         "mouseMcu": "nordicnrf54lm20",
+        "optimalResponseSpeed": 3.926493069306933,
+        "optimalStddev": 0.049207928720839296,
+        "overallRatingMouse": "TIER_2",
+        "pcbAvgOptimal": 3.422701980198017,
+        "pcbAvgOptimalDetach": 4.4302841584158426,
+        "pcbAvgWireless": 3.422701980198017,
+        "pcbStddevOptimal": 0.055291050750628006,
+        "pcbStddevOptimalDetach": 0.07049544221300114,
+        "pcbStddevWireless": 0.055291050750628006,
         "port": "usbTypeC",
         "publicReleaseAt": "2026-11-28T00:00:00.000Z",
         "sensor": "PAW3950Extreme",
+        "sensorAvg": 0.47706363636363647,
+        "sensorAvgMotionSyncOff": 0.47706363636363647,
+        "sensorAvgMotionSyncOn": 0.7556181818181819,
+        "sensorAvgWired": 0.3848454545454545,
+        "sensorAvgWiredMotionSyncOff": 0.3848454545454545,
+        "sensorAvgWiredMotionSyncOn": 0.7191636363636361,
+        "sensorAvgWireless": 0.47706363636363647,
+        "sensorAvgWirelessMotionSyncOff": 0.47706363636363647,
+        "sensorAvgWirelessMotionSyncOn": 0.7556181818181819,
+        "sensorDeviationMotionSyncOff": 0.07111287791222261,
+        "sensorDeviationMotionSyncOn": 0.11031038703405638,
+        "sensorDeviationOpt": 0.07111287791222261,
+        "sensorDeviationWired": 0.05325652949530505,
+        "sensorDeviationWiredMotionSyncOff": 0.05325652949530505,
+        "sensorDeviationWiredMotionSyncOn": 0.07544516699657107,
+        "sensorDeviationWireless": 0.07111287791222261,
+        "sensorDeviationWirelessMotionSyncOff": 0.07111287791222261,
+        "sensorDeviationWirelessMotionSyncOn": 0.11031038703405638,
+        "slamClick": false,
+        "slamClickPressAvg": 3.401309900990099,
+        "slamClickPressStddev": 0.052283859662216145,
+        "slamClickPrevention": false,
+        "slamClickReleaseAvg": 4.395457425742579,
+        "slamClickReleaseStddev": 0.05171631174304568,
+        "slamClickResponseSpeed": 3.898383663366334,
         "switch": "kailhOptical",
         "weight": 56
       },
       "firstSeenAt": null,
-      "testedAt": null
+      "testedAt": "2026-12-11T16:26:09.676Z"
     },
     {
       "id": "90190f49-89f6-46a4-9dce-a0dec5c609a3",
@@ -25012,7 +25905,7 @@
         "ko": "ATK",
         "en": "ATK"
       },
-      "priceKrw": 100300,
+      "priceKrw": 98500,
       "status": "reviewed",
       "saleStatus": "FOR_SALE",
       "aliUrl": null,
@@ -25150,7 +26043,7 @@
       "priceKrw": 218000,
       "status": "reviewed",
       "saleStatus": "FOR_SALE",
-      "aliUrl": null,
+      "aliUrl": "https://s.click.aliexpress.com/e/_c43Jf3sZ",
       "image": "/images/be46b277-00d7-4ab4-b490-d6b2aaa5fc70.avif",
       "values": {
         "acceleration": 50,
@@ -25211,7 +26104,7 @@
       "priceKrw": 218000,
       "status": "reviewed",
       "saleStatus": "FOR_SALE",
-      "aliUrl": null,
+      "aliUrl": "https://s.click.aliexpress.com/e/_c3PhE2it",
       "image": "/images/5caab8fa-c140-4cdc-ae5b-34d20b12d80d.avif",
       "values": {
         "acceleration": 50,
@@ -25409,6 +26302,7 @@
         "clickRattle": 4,
         "debounce": 22,
         "dpiMax": 12000,
+        "encoder": "ttcSilver",
         "eyejokerRating": "NO_RECOMMENDATION",
         "height": 35.2,
         "holeBody": "yes",
@@ -25433,6 +26327,7 @@
         "sidePostTravel": 5,
         "sidePreTravel": 5,
         "slamClick": false,
+        "switch": "omronD2fcF7n20m",
         "weight": 47,
         "wheelLeeway": 5
       },
@@ -25515,18 +26410,24 @@
       "values": {
         "acceleration": 50,
         "dpiMax": 32000,
-        "dpiStep": 10,
+        "dpiStep": 50,
         "encoder": "ttcDustproofGold",
+        "height": 41,
         "housingMouse": [
           "비대칭"
         ],
         "ips": 750,
+        "length": 119.6,
         "maxPollingRate": "8000",
+        "maxWidth": 67.1,
+        "mouseConnection": "유무선",
         "port": "usbTypeC",
+        "sensor": "xs1",
         "sensorLodMode": "options",
         "sensorLodOptions": "0.7, 1.0, 2.0 mm",
         "sideSwitch": "ttcMicroSwitch",
         "switch": "pulsarOptical",
+        "weight": 43,
         "wheelSwitch": "Kailh Micro Switch"
       },
       "firstSeenAt": null,
@@ -25582,7 +26483,7 @@
         "ko": "엠초스",
         "en": "MCHOSE"
       },
-      "priceKrw": 69900,
+      "priceKrw": 68600,
       "status": "reviewed",
       "saleStatus": "FOR_SALE",
       "aliUrl": null,
@@ -25733,7 +26634,7 @@
       },
       "priceKrw": 230000,
       "status": "reviewed",
-      "saleStatus": "unreleased",
+      "saleStatus": "FOR_SALE",
       "aliUrl": null,
       "image": "/images/82cd821a-5739-4bb8-88a3-839fca399b06.avif",
       "values": {
@@ -25897,7 +26798,7 @@
       "status": "testing",
       "saleStatus": "FOR_SALE",
       "aliUrl": null,
-      "image": null,
+      "image": "/images/c815c258-0603-4cd1-bb15-ef206b75af36.avif",
       "values": {
         "acceleration": 60,
         "battery": "500",
@@ -25921,6 +26822,25 @@
         "weight": 69
       },
       "firstSeenAt": null,
+      "testedAt": null
+    },
+    {
+      "id": "962327ac-abd4-40a1-9abf-073238ea87b2",
+      "name": "Hyperlight N",
+      "manufacturer": {
+        "ko": "히트스캔",
+        "en": "HITSCAN"
+      },
+      "priceKrw": null,
+      "status": "unreleased",
+      "saleStatus": "unreleased",
+      "aliUrl": null,
+      "image": null,
+      "values": {
+        "maxPollingRate": "8000",
+        "weight": 37
+      },
+      "firstSeenAt": "2026-12-11T16:26:09.676Z",
       "testedAt": null
     },
     {
@@ -25981,7 +26901,7 @@
       "status": "proposed",
       "saleStatus": "FOR_SALE",
       "aliUrl": null,
-      "image": null,
+      "image": "/images/39305228-b723-4477-81f0-46524fd3a00d.avif",
       "values": {
         "acceleration": 50,
         "battery": "400",
@@ -26071,7 +26991,7 @@
         "ko": "엠초스",
         "en": "MCHOSE"
       },
-      "priceKrw": 75200,
+      "priceKrw": 73900,
       "status": "proposed",
       "saleStatus": "FOR_SALE",
       "aliUrl": null,
@@ -26160,13 +27080,17 @@
         "dpiMax": 60000,
         "dpiStep": 1,
         "encoder": "optical",
+        "height": 42.4,
         "housingMouse": [
           "비대칭"
         ],
         "ips": 750,
+        "length": 126.2,
         "maxPollingRate": "8000",
+        "maxWidth": 68.2,
         "mouseConnection": "유무선",
         "mouseMcu": "nordicnrf54l15",
+        "port": "usbTypeC",
         "sensor": "paw3955ultimate",
         "sensorLodMode": "range",
         "sensorLodOptions": "0.7~1.7 mm (11 steps)",
@@ -26242,18 +27166,26 @@
         "ko": "인픽",
         "en": "inphic"
       },
-      "priceKrw": 21100,
+      "priceKrw": 20700,
       "status": "proposed",
       "saleStatus": "FOR_SALE",
       "aliUrl": null,
-      "image": null,
+      "image": "/images/279253db-3b13-46fc-ae35-9c425163d8db.avif",
       "values": {
+        "acceleration": 25,
         "battery": "500",
         "dpiMax": 12800,
         "height": 35,
+        "housingMouse": [
+          "대칭"
+        ],
+        "ips": 120,
         "length": 106.5,
+        "maxPollingRate": "1000",
         "maxWidth": 60.5,
         "mouseConnection": "유무선",
+        "port": "usbTypeC",
+        "switch": "huano Silent",
         "weight": 93
       },
       "firstSeenAt": null,
@@ -26362,6 +27294,7 @@
         "sensor": "paw3395",
         "sensorLodMode": "options",
         "sensorLodOptions": "1.0, 2.0 mm",
+        "switch": "zippyDf3P1l160M",
         "weight": 40
       },
       "firstSeenAt": null,
@@ -26374,22 +27307,30 @@
         "ko": "에디파이어",
         "en": "Edifier"
       },
-      "priceKrw": 60100,
+      "priceKrw": 59000,
       "status": "proposed",
       "saleStatus": "FOR_SALE",
       "aliUrl": null,
       "image": null,
       "values": {
         "acceleration": 50,
+        "battery": "600",
         "dpiMax": 30000,
+        "height": 40,
         "housingMouse": [
           "대칭"
         ],
         "ips": 750,
+        "length": 125,
+        "maxPollingRate": "8000",
+        "maxWidth": 63,
+        "mouseConnection": "유무선",
         "mouseMcu": "nordicnrf54l15",
+        "port": "usbTypeC",
         "sensor": "paw3950",
         "sensorLodMode": "options",
-        "sensorLodOptions": "0.7, 1.0, 2.0 mm"
+        "sensorLodOptions": "0.7, 1.0, 2.0 mm",
+        "weight": 66
       },
       "firstSeenAt": null,
       "testedAt": null
@@ -26556,9 +27497,11 @@
       "aliUrl": "https://s.click.aliexpress.com/e/_oEubdYf",
       "image": "/images/669a7de3-68be-4b07-a5d9-ff9160b2d4fd.avif",
       "values": {
+        "battery": "500",
         "clickGhosting": false,
         "detachAvgWireless": 13.18,
         "detachStddevWireless": 2.97,
+        "dpiMax": 8000,
         "eyejokerRating": "RECOMMENDED",
         "height": 51,
         "holeBody": "no",
@@ -26598,7 +27541,7 @@
       "status": "proposed",
       "saleStatus": "FOR_SALE",
       "aliUrl": null,
-      "image": null,
+      "image": "/images/1ff4719f-ba43-4cd8-ad41-5bc1f1cb3bf8.avif",
       "values": {
         "battery": "370",
         "dpiMax": 4200,
@@ -27267,16 +28210,22 @@
       "values": {
         "acceleration": 60,
         "dpiMax": 40000,
+        "encoder": "ttcGold",
+        "height": 38.7,
         "holeBody": "yes",
         "housingMouse": [
           "대칭"
         ],
         "ips": 750,
+        "length": 119.2,
         "maxPollingRate": "8000",
+        "maxWidth": 62.1,
+        "mouseConnection": "유무선",
         "mouseMaterial": [
           "MAGNESIUM_ALLOY"
         ],
         "mouseMcu": "nordicnrf54lm20",
+        "port": "usbTypeC",
         "sensor": "paw3955",
         "weight": 47
       },
@@ -27354,11 +28303,11 @@
         "ko": "XBAB Tech",
         "en": "XBAB Tech"
       },
-      "priceKrw": 227100,
+      "priceKrw": 223000,
       "status": "unreleased",
       "saleStatus": "unreleased",
       "aliUrl": null,
-      "image": null,
+      "image": "/images/4394bc10-14d5-461b-8e2f-ac75bdadf355.avif",
       "values": {
         "acceleration": 50,
         "dpiMax": 30000,
@@ -27405,6 +28354,7 @@
         "battery": "250",
         "dpiMax": 26000,
         "dpiStep": 50,
+        "encoder": "fSwitchE10",
         "height": 39.65,
         "holeBody": "no",
         "housingMouse": [
@@ -27419,6 +28369,7 @@
         "sensor": "paw3395",
         "sensorLodMode": "options",
         "sensorLodOptions": "1.0, 2.0 mm",
+        "switch": "huanoIceBerryPinkDot",
         "weight": 43
       },
       "firstSeenAt": null,
@@ -27499,10 +28450,12 @@
       "image": "/images/f397396d-6889-40fd-90eb-3481bcb0d922.avif",
       "values": {
         "acceleration": 50,
+        "battery": "500",
         "clickGhosting": false,
         "debounce": 50,
         "dpiMax": 26000,
         "dpiStep": 1,
+        "encoder": "ttcBlack",
         "eyejokerRating": "NO_RECOMMENDATION",
         "height": 42.4,
         "holeBody": "no",
@@ -27528,6 +28481,7 @@
         "sensor": "markman26k",
         "slamClick": true,
         "slamClickPrevention": false,
+        "switch": "50mD2fcFK",
         "weight": 79
       },
       "firstSeenAt": null,
@@ -27692,14 +28646,20 @@
       "image": "/images/0ca40569-328c-43e0-b4ad-bd0dd36db09d.avif",
       "values": {
         "acceleration": 30,
+        "battery": "X",
         "dpiMax": 8200,
         "dpiStep": 200,
+        "housingMouse": [
+          "비대칭"
+        ],
         "ips": 150,
         "length": 120,
         "maxPollingRate": "1000",
         "maxWidth": 70,
         "mouseConnection": "유선",
+        "port": "일체형",
         "sensor": "ROCCAT Pro-Aim R3",
+        "switch": "omronMechanical",
         "weight": 90
       },
       "firstSeenAt": null,
@@ -27889,16 +28849,17 @@
         "ko": "벤큐 조위",
         "en": "BenQ Zowie"
       },
-      "priceKrw": 201500,
+      "priceKrw": 197900,
       "status": "proposed",
       "saleStatus": "FOR_SALE",
       "aliUrl": null,
       "image": "/images/722e5626-8577-4e95-ad3d-7b4c4f47cc25.avif",
       "values": {
         "acceleration": 50,
-        "dpiMax": 3200,
+        "dpiMax": 30000,
         "encoder": "optical",
         "height": 37.3,
+        "holeBody": "no",
         "housingMouse": [
           "대칭"
         ],
@@ -27912,6 +28873,9 @@
         ],
         "mouseMcu": "nordicnrf52833",
         "port": "usbTypeC",
+        "sensor": "paw3950",
+        "sensorLodMode": "options",
+        "sensorLodOptions": "0.7, 1.0, 2.0 mm",
         "switch": "huanoTransparentBlueShellPinkDot",
         "weight": 55
       },
@@ -27925,12 +28889,13 @@
         "ko": "인픽",
         "en": "inphic"
       },
-      "priceKrw": 21100,
+      "priceKrw": 20700,
       "status": "proposed",
       "saleStatus": "FOR_SALE",
       "aliUrl": null,
-      "image": null,
+      "image": "/images/f09ca621-5c50-4f03-abcf-4b920ad2583a.avif",
       "values": {
+        "acceleration": 30,
         "battery": "500",
         "dpiMax": 25000,
         "encoder": "ttcSilver",
@@ -27938,10 +28903,12 @@
         "housingMouse": [
           "대칭"
         ],
+        "ips": 220,
         "length": 126,
         "maxPollingRate": "1000",
         "maxWidth": 64,
         "mouseConnection": "유무선",
+        "port": "usbTypeC",
         "switch": "ttc30mGeneric",
         "weight": 60
       },
@@ -27955,7 +28922,7 @@
         "ko": "지울브스",
         "en": "G-Wolves"
       },
-      "priceKrw": 180000,
+      "priceKrw": 176800,
       "status": "unreleased",
       "saleStatus": "unreleased",
       "aliUrl": null,
@@ -27972,10 +28939,12 @@
         "maxPollingRate": "8000",
         "maxWidth": 60.4,
         "mouseConnection": "유무선",
+        "mouseMcu": "nordicNrf54lSeriesUnspecified",
         "port": "usbTypeC",
         "sensor": "paw3955",
         "sensorLodMode": "options",
         "sensorLodOptions": "1.0, 2.0 mm",
+        "switch": "Huano 80M",
         "weight": 25.8
       },
       "firstSeenAt": null,
@@ -27995,10 +28964,12 @@
       "image": "/images/a745158b-45ac-470e-94d2-b4bfad44f55f.avif",
       "values": {
         "acceleration": 50,
+        "battery": "500",
         "clickGhosting": false,
         "debounce": 6,
         "dpiMax": 16000,
         "driverSupportStatus": "notRequired",
+        "encoder": "fSwitch10mm",
         "eyejokerRating": "NO_RECOMMENDATION",
         "height": 38,
         "holeBody": "yes",
@@ -28024,6 +28995,7 @@
         "sensorStabilityWireless": 89,
         "slamClick": false,
         "slamClickPrevention": false,
+        "switch": "kailhGm80",
         "weight": 67
       },
       "firstSeenAt": null,
@@ -28202,11 +29174,15 @@
         "dpiMax": 45000,
         "dpiStep": 1,
         "height": 38,
+        "housingMouse": [
+          "대칭"
+        ],
         "ips": 750,
         "length": 119,
         "maxPollingRate": "8000",
         "maxWidth": 61,
         "mouseConnection": "유무선",
+        "port": "usbTypeC",
         "sensor": "paw3955plus",
         "sensorLodMode": "options",
         "switch": "huanoTransparentBlueShellPinkDot",
@@ -28226,7 +29202,7 @@
       "status": "unreleased",
       "saleStatus": "unreleased",
       "aliUrl": null,
-      "image": null,
+      "image": "/images/dd4447f2-9dfe-49d1-8d66-0f2688b1a52f.avif",
       "values": {
         "acceleration": 75,
         "battery": "300",
@@ -28380,6 +29356,7 @@
       "image": "/images/95c68c33-ba25-40aa-ad0d-f4425e1865c6.avif",
       "values": {
         "acceleration": 40,
+        "battery": "370",
         "clickGhosting": false,
         "debounce": 19,
         "dpiMax": 16000,
@@ -28408,6 +29385,7 @@
         "sensor": "paw3335",
         "slamClick": false,
         "slamClickPrevention": false,
+        "switch": "asus70m",
         "weight": 80
       },
       "firstSeenAt": null,
@@ -28531,7 +29509,18 @@
       "saleStatus": "unreleased",
       "aliUrl": null,
       "image": null,
-      "values": {},
+      "values": {
+        "acceleration": 60,
+        "battery": "500",
+        "dpiMax": 50000,
+        "housingMouse": [
+          "대칭"
+        ],
+        "ips": 750,
+        "maxPollingRate": "8000",
+        "mouseConnection": "유무선",
+        "weight": 61
+      },
       "firstSeenAt": null,
       "testedAt": null
     },
@@ -28733,11 +29722,11 @@
         "ko": "다모샥",
         "en": "Darmoshark"
       },
-      "priceKrw": 80600,
+      "priceKrw": 79200,
       "status": "proposed",
       "saleStatus": "FOR_SALE",
-      "aliUrl": null,
-      "image": null,
+      "aliUrl": "https://s.click.aliexpress.com/e/_c4cWutxf",
+      "image": "/images/5c648587-4230-4029-b931-f8a7807501e4.avif",
       "values": {
         "acceleration": 50,
         "battery": "300",
@@ -29015,7 +30004,7 @@
       "status": "proposed",
       "saleStatus": "FOR_SALE",
       "aliUrl": null,
-      "image": null,
+      "image": "/images/64696850-35cb-4cee-987c-098b8a77fde5.avif",
       "values": {
         "acceleration": 60,
         "battery": "300",
@@ -29046,7 +30035,7 @@
         "ko": "엠초스",
         "en": "MCHOSE"
       },
-      "priceKrw": 60100,
+      "priceKrw": 59000,
       "status": "reviewed",
       "saleStatus": "FOR_SALE",
       "aliUrl": null,
@@ -29681,6 +30670,7 @@
       "image": "/images/a0e3e911-ad89-418e-8640-d3974b5d52a2.avif",
       "values": {
         "acceleration": 50,
+        "battery": "800",
         "dpiMax": 30000,
         "height": 39,
         "housingMouse": [
@@ -29690,10 +30680,13 @@
         "length": 125,
         "maxPollingRate": "8000",
         "maxWidth": 65,
+        "mouseConnection": "유무선",
         "mouseMcu": "nordicnrf54l15",
+        "port": "usbTypeC",
         "sensor": "paw3950",
         "sensorLodMode": "options",
         "sensorLodOptions": "0.7, 1.0, 2.0 mm",
+        "switch": "rapooOptical",
         "weight": 53
       },
       "firstSeenAt": null,
@@ -29882,6 +30875,22 @@
       "testedAt": null
     },
     {
+      "id": "b56aa19a-8973-4103-b240-954d95e309ec",
+      "name": "Kunlun L5",
+      "manufacturer": {
+        "ko": "아우라",
+        "en": "AULA"
+      },
+      "priceKrw": 112100,
+      "status": "proposed",
+      "saleStatus": "FOR_SALE",
+      "aliUrl": null,
+      "image": null,
+      "values": {},
+      "firstSeenAt": "2026-12-11T16:26:09.676Z",
+      "testedAt": null
+    },
+    {
       "id": "b5914347-70aa-46c8-a076-f48f2995f79c",
       "name": "G502 LIGHTSPEED Wireless",
       "manufacturer": {
@@ -29940,7 +30949,7 @@
         "ko": "VGN",
         "en": "VGN"
       },
-      "priceKrw": 100600,
+      "priceKrw": 98800,
       "status": "reviewed",
       "saleStatus": "FOR_SALE",
       "aliUrl": null,
@@ -30077,6 +31086,7 @@
         "acceleration": 50,
         "dpiMax": 26000,
         "dpiStep": 50,
+        "encoder": "ttcGold",
         "height": 38,
         "housingMouse": [
           "대칭"
@@ -30086,9 +31096,12 @@
         "maxPollingRate": "8000",
         "maxWidth": 66,
         "mouseConnection": "유무선",
+        "mouseMcu": "nordicnrf52840",
+        "port": "usbTypeC",
         "sensor": "paw3395",
         "sensorLodMode": "options",
         "sensorLodOptions": "1.0, 2.0 mm",
+        "switch": "huanoTransparentBlueShellPinkDot",
         "weight": 48
       },
       "firstSeenAt": null,
@@ -30111,12 +31124,21 @@
         "dpiMax": 60000,
         "dpiStep": 1,
         "encoder": "optical",
+        "height": 39,
+        "housingMouse": [
+          "대칭"
+        ],
         "ips": 750,
+        "length": 125,
+        "maxPollingRate": "8000",
+        "maxWidth": 65,
+        "mouseConnection": "유무선",
         "mouseMcu": "nordicnrf54lm20",
         "sensor": "paw3955ultimate",
         "sensorLodMode": "range",
         "sensorLodOptions": "0.7~1.7 mm (11 steps)",
-        "switch": "rapooOptical"
+        "switch": "rapooOptical",
+        "weight": 56
       },
       "firstSeenAt": null,
       "testedAt": null
@@ -30128,19 +31150,27 @@
         "ko": "VGN",
         "en": "VGN"
       },
-      "priceKrw": 28000,
+      "priceKrw": 27400,
       "status": "proposed",
       "saleStatus": "FOR_SALE",
       "aliUrl": null,
-      "image": null,
+      "image": "/images/015e6ccf-62ce-44a2-9ebb-8f686443dfae.avif",
       "values": {
+        "acceleration": 50,
         "battery": "800",
-        "dpiMax": 36000,
+        "dpiMax": 26000,
+        "encoder": "ttcSilver",
         "height": 37.8,
+        "housingMouse": [
+          "대칭"
+        ],
+        "ips": 650,
         "length": 121.5,
         "maxPollingRate": "1000",
         "maxWidth": 63.7,
         "mouseConnection": "유무선",
+        "port": "usbTypeC",
+        "sensor": "PAW3395Extreme",
         "switch": "huanoMechanical100m",
         "weight": 56
       },
@@ -30358,7 +31388,7 @@
         "ko": "CRDRAKO",
         "en": "CRDRAKO"
       },
-      "priceKrw": 118400,
+      "priceKrw": 116200,
       "status": "reviewed",
       "saleStatus": "FOR_SALE",
       "aliUrl": null,
@@ -30436,7 +31466,7 @@
       "status": "proposed",
       "saleStatus": "FOR_SALE",
       "aliUrl": null,
-      "image": null,
+      "image": "/images/751414fe-35cb-4d83-a901-6f7f509cb5cc.avif",
       "values": {
         "acceleration": 35,
         "dpiMax": 12000,
@@ -30528,7 +31558,7 @@
       "status": "reviewed",
       "saleStatus": "FOR_SALE",
       "aliUrl": null,
-      "image": "/images/8ba76d88-52ed-40ba-881d-364078325c6d.avif",
+      "image": "/images/0eb11812-7f45-43d1-9a3e-a9307c542217.avif",
       "values": {
         "acceleration": 60,
         "battery": "300",
@@ -30748,6 +31778,7 @@
       "image": "/images/073ebc98-183c-4897-bd33-7a61b8e0e05a.avif",
       "values": {
         "acceleration": 50,
+        "battery": "500",
         "clickGhosting": false,
         "debounce": 3,
         "dpiMax": 26000,
@@ -30784,6 +31815,7 @@
         "sensorStabilityWireless": 77,
         "slamClick": true,
         "slamClickPrevention": false,
+        "switch": "60m",
         "weight": 69
       },
       "firstSeenAt": null,
@@ -30836,11 +31868,11 @@
         "ko": "아우라",
         "en": "AULA"
       },
-      "priceKrw": null,
-      "status": "proposed",
+      "priceKrw": 70900,
+      "status": "purchased",
       "saleStatus": "FOR_SALE",
       "aliUrl": null,
-      "image": null,
+      "image": "/images/83f61f56-bf92-490f-b0b0-d18cb3ccf32c.avif",
       "values": {
         "acceleration": 60,
         "battery": "500",
@@ -30855,6 +31887,7 @@
         "maxPollingRate": "8000",
         "maxWidth": 63.23,
         "mouseConnection": "유무선",
+        "port": "usbTypeC",
         "sensor": "paw3955evo",
         "sensorLodMode": "range",
         "sensorLodOptions": "0.7~1.6 mm (5 steps)",
@@ -30875,8 +31908,23 @@
       "status": "unreleased",
       "saleStatus": "unreleased",
       "aliUrl": null,
-      "image": null,
-      "values": {},
+      "image": "/images/76fbc84a-3c9a-4bd7-986a-bdb23c8a812e.avif",
+      "values": {
+        "battery": "300",
+        "encoder": "ttcGold",
+        "height": 37.4,
+        "holeBody": "yesBottom",
+        "housingMouse": [
+          "대칭"
+        ],
+        "length": 122.8,
+        "maxPollingRate": "8000",
+        "maxWidth": 62.6,
+        "mouseConnection": "유무선",
+        "mouseMcu": "nordicNrf54lSeriesUnspecified",
+        "port": "usbTypeC",
+        "weight": 45
+      },
       "firstSeenAt": null,
       "testedAt": null
     },
@@ -30987,18 +32035,18 @@
         "ko": "람주",
         "en": "LAMZU"
       },
-      "priceKrw": null,
+      "priceKrw": 158300,
       "status": "testing",
       "saleStatus": "FOR_SALE",
       "aliUrl": null,
-      "image": null,
+      "image": "/images/4d0f3470-71cc-44f7-88ae-73cfc68c2209.avif",
       "values": {
         "acceleration": 80,
         "battery": "300",
         "dpiMax": 50000,
         "dpiStep": 1,
         "encoder": "raeshaOpticalDustproofEncoder",
-        "height": 47,
+        "height": 40,
         "holeBody": "yesBottom",
         "housingMouse": [
           "대칭"
@@ -31105,6 +32153,78 @@
       "testedAt": null
     },
     {
+      "id": "bdb1af1d-3802-470c-9ef2-a6efb7b0046e",
+      "name": "SENSEI PRO",
+      "manufacturer": {
+        "ko": "스틸시리즈",
+        "en": "Steelseries"
+      },
+      "priceKrw": 279000,
+      "status": "reviewed",
+      "saleStatus": "FOR_SALE",
+      "aliUrl": null,
+      "image": "/images/20a525c6-201c-4ea0-8888-50ac7ebddd64.avif",
+      "values": {
+        "acceleration": 70,
+        "clickGhosting": false,
+        "detachAvgWireless": 8.214252475247534,
+        "detachStddevWireless": 0.10088270131477556,
+        "dpiMax": 42000,
+        "dpiStep": 1,
+        "eyejokerRating": "RECOMMENDED",
+        "height": 38.6,
+        "holeBody": "no",
+        "housingMouse": [
+          "대칭"
+        ],
+        "ips": 800,
+        "length": 125.6,
+        "maxPollingRate": "8000",
+        "maxWidth": 66.5,
+        "mouseConnection": "유무선",
+        "mouseMaterial": [
+          "POLYMER"
+        ],
+        "optimalResponseSpeed": 4.323057920792081,
+        "optimalStddev": 0.05982834241455245,
+        "overallRatingMouse": "TIER_2",
+        "pcbAvgOptimal": 0.4318633663366342,
+        "pcbAvgOptimalDetach": 8.214252475247534,
+        "pcbAvgWireless": 0.4318633663366342,
+        "pcbStddevOptimal": 0.059098417198774886,
+        "pcbStddevOptimalDetach": 0.10088270131477556,
+        "pcbStddevWireless": 0.059098417198774886,
+        "port": "배터리",
+        "publicReleaseAt": "2026-12-03T11:19:00.000Z",
+        "sensor": "TrueMove42KPro",
+        "sensorAvg": 0.4511,
+        "sensorAvgMotionSyncOff": 0.4511,
+        "sensorAvgMotionSyncOn": 0.6046000000000001,
+        "sensorAvgWireless": 0.4511,
+        "sensorAvgWirelessMotionSyncOff": 0.4511,
+        "sensorAvgWirelessMotionSyncOn": 0.6046000000000001,
+        "sensorDeviationMotionSyncOff": 0.06546504271885735,
+        "sensorDeviationMotionSyncOn": 0.3183968135975781,
+        "sensorDeviationOpt": 0.06546504271885735,
+        "sensorDeviationWireless": 0.06546504271885735,
+        "sensorDeviationWirelessMotionSyncOff": 0.06546504271885735,
+        "sensorDeviationWirelessMotionSyncOn": 0.3183968135975781,
+        "sensorLodMode": "range",
+        "sensorLodOptions": "0.7~1.7 mm (0.1 mm step)",
+        "slamClick": false,
+        "slamClickPressAvg": 6.182228712871287,
+        "slamClickPressStddev": 0.31316588804177975,
+        "slamClickPrevention": false,
+        "slamClickReleaseAvg": 20.032216831683172,
+        "slamClickReleaseStddev": 0.37049088324570084,
+        "slamClickResponseSpeed": 13.10722277227723,
+        "switch": "steelseriesOptical100m",
+        "weight": 53
+      },
+      "firstSeenAt": "2026-12-11T16:26:09.676Z",
+      "testedAt": "2026-12-11T16:26:09.676Z"
+    },
+    {
       "id": "bdc81489-b8e0-41eb-b4f5-a85d97e386bf",
       "name": "X8 Ultimate",
       "manufacturer": {
@@ -31176,13 +32296,14 @@
         "ko": "커세어",
         "en": "CORSAIR"
       },
-      "priceKrw": 92700,
+      "priceKrw": 91000,
       "status": "proposed",
       "saleStatus": "FOR_SALE",
       "aliUrl": null,
       "image": "/images/84bf7d93-a55e-457d-a7ad-51e126f3d9d5.avif",
       "values": {
         "acceleration": 50,
+        "battery": "600",
         "dpiMax": 26000,
         "dpiStep": 1,
         "height": 40.4,
@@ -31208,17 +32329,18 @@
         "ko": "ATK",
         "en": "ATK"
       },
-      "priceKrw": 40300,
+      "priceKrw": 39600,
       "status": "proposed",
       "saleStatus": "FOR_SALE",
       "aliUrl": null,
-      "image": null,
+      "image": "/images/a8c7b35a-506a-4428-8015-cf51d13a9980.avif",
       "values": {
         "acceleration": 35,
         "battery": "300",
-        "dpiMax": 16000,
+        "dpiMax": 12000,
         "encoder": "ttcSilver",
         "height": 40,
+        "holeBody": "no",
         "housingMouse": [
           "대칭"
         ],
@@ -31228,6 +32350,8 @@
         "maxWidth": 64,
         "mouseConnection": "유무선",
         "mouseMcu": "compxtechcx52850se",
+        "port": "usbTypeC",
+        "sensor": "paw3315",
         "switch": "omronMechanical",
         "weight": 51
       },
@@ -31304,8 +32428,10 @@
       "aliUrl": null,
       "image": "/images/c2947a87-df65-49cf-ab81-899844c6d42a.avif",
       "values": {
+        "acceleration": 50,
         "clickGhosting": false,
         "dpiMax": 20000,
+        "encoder": "ttcSilver",
         "eyejokerRating": "NO_RECOMMENDATION",
         "height": 36.7,
         "holeBody": "yes",
@@ -31349,8 +32475,9 @@
       "status": "proposed",
       "saleStatus": "FOR_SALE",
       "aliUrl": null,
-      "image": null,
+      "image": "/images/550890d2-e849-4436-9e34-e3436e425561.avif",
       "values": {
+        "battery": "500",
         "dpiMax": 4800,
         "height": 38.2,
         "housingMouse": [
@@ -31372,7 +32499,7 @@
         "ko": "포니지",
         "en": "PWNAGE"
       },
-      "priceKrw": 213600,
+      "priceKrw": 209800,
       "status": "unreleased",
       "saleStatus": "unreleased",
       "aliUrl": null,
@@ -31419,13 +32546,17 @@
         "dpiMax": 60000,
         "dpiStep": 1,
         "encoder": "optical",
+        "height": 37,
         "housingMouse": [
           "대칭"
         ],
         "ips": 750,
+        "length": 120,
         "maxPollingRate": "8000",
+        "maxWidth": 64,
         "mouseConnection": "유무선",
         "mouseMcu": "nordicnrf54l15",
+        "port": "usbTypeC",
         "sensor": "paw3955ultimate",
         "sensorLodMode": "range",
         "sensorLodOptions": "0.7~1.7 mm (11 steps)",
@@ -31509,8 +32640,10 @@
       "aliUrl": null,
       "image": "/images/a1f71c6a-0c5b-4255-883b-77eb7df5bdee.avif",
       "values": {
+        "acceleration": 50,
         "battery": "300",
         "dpiMax": 26000,
+        "dpiStep": 50,
         "height": 37,
         "holeBody": "yes",
         "housingMouse": [
@@ -31526,10 +32659,29 @@
         ],
         "mouseMcu": "bekenbk3633",
         "port": "usbTypeC",
+        "sensor": "paw3395",
+        "sensorLodMode": "options",
+        "sensorLodOptions": "1.0, 2.0 mm",
         "switch": "omronOptical",
         "weight": 49
       },
       "firstSeenAt": null,
+      "testedAt": null
+    },
+    {
+      "id": "c01c3077-e1b5-4615-8c3a-f05e6eba042e",
+      "name": "X2N Crazy Litght 2 MINI",
+      "manufacturer": {
+        "ko": "펄사",
+        "en": "Pulsar"
+      },
+      "priceKrw": null,
+      "status": "testing",
+      "saleStatus": "FOR_SALE",
+      "aliUrl": null,
+      "image": null,
+      "values": {},
+      "firstSeenAt": "2026-12-11T16:26:09.676Z",
       "testedAt": null
     },
     {
@@ -31609,6 +32761,7 @@
       "image": "/images/9b8a8203-4308-4a20-a89d-cf06efe0e6b4.avif",
       "values": {
         "acceleration": 50,
+        "battery": "400",
         "dpiMax": 26000,
         "dpiStep": 50,
         "holeBody": "yesBottom",
@@ -31687,19 +32840,26 @@
       "status": "proposed",
       "saleStatus": "FOR_SALE",
       "aliUrl": null,
-      "image": null,
+      "image": "/images/0c87d27c-902f-4271-a127-61c95dc64cd0.avif",
       "values": {
         "acceleration": 50,
+        "battery": "500",
         "dpiMax": 26000,
         "dpiStep": 50,
         "height": 38.3,
         "housingMouse": [
           "대칭"
         ],
+        "ips": 650,
         "length": 118,
         "maxPollingRate": "8000",
+        "maxWidth": 62.5,
         "mouseConnection": "유무선",
+        "mouseMcu": "nordicnrf52840",
         "port": "usbTypeC",
+        "sensor": "paw3395",
+        "sensorLodMode": "options",
+        "sensorLodOptions": "1.0, 2.0 mm",
         "switch": "huanoPink",
         "weight": 55
       },
@@ -31857,8 +33017,14 @@
         "battery": "530",
         "dpiMax": 40000,
         "encoder": "ttcGold",
+        "height": 40,
+        "housingMouse": [
+          "대칭"
+        ],
         "ips": 750,
+        "length": 125.5,
         "maxPollingRate": "8000",
+        "maxWidth": 63.5,
         "mouseConnection": "유무선",
         "mouseMcu": "telinkTl3228",
         "port": "usbTypeC",
@@ -31925,6 +33091,7 @@
         "debounce": 5,
         "dpiMax": 19000,
         "driverSupportStatus": "notRequired",
+        "encoder": "optical",
         "eyejokerRating": "MILD_RECOMMENDATION",
         "height": 41,
         "holeBody": "no",
@@ -31975,6 +33142,7 @@
       "image": "/images/8b345201-426c-4683-8947-c81295fa3fc1.avif",
       "values": {
         "acceleration": 50,
+        "battery": "300",
         "dpiMax": 30000,
         "height": 32.2,
         "housingMouse": [
@@ -31984,9 +33152,13 @@
         "length": 117.6,
         "maxPollingRate": "8000",
         "maxWidth": 61.6,
+        "mouseConnection": "유무선",
+        "mouseMcu": "nordicnrf52840",
+        "port": "usbTypeC",
         "sensor": "paw3950",
         "sensorLodMode": "options",
         "sensorLodOptions": "0.7, 1.0, 2.0 mm",
+        "switch": "omronOpticalD2fpFn2",
         "weight": 46
       },
       "firstSeenAt": null,
@@ -32006,7 +33178,9 @@
       "image": "/images/d25c0c5a-c5f9-4af0-83a9-78691e923608.avif",
       "values": {
         "acceleration": 50,
+        "battery": "500",
         "dpiMax": 40000,
+        "encoder": "ttcGold",
         "height": 40,
         "housingMouse": [
           "대칭"
@@ -32019,6 +33193,7 @@
         "mouseMcu": "nordicnrf54l15",
         "port": "usbTypeC",
         "sensor": "paw3950ace",
+        "switch": "omronMechanical",
         "weight": 55
       },
       "firstSeenAt": null,
@@ -32031,7 +33206,7 @@
         "ko": "GXTrust",
         "en": "GXTrust"
       },
-      "priceKrw": 44200,
+      "priceKrw": 43000,
       "status": "proposed",
       "saleStatus": "FOR_SALE",
       "aliUrl": null,
@@ -32123,13 +33298,14 @@
         "ko": "다모샥",
         "en": "Darmoshark"
       },
-      "priceKrw": 162100,
+      "priceKrw": 157800,
       "status": "proposed",
       "saleStatus": "FOR_SALE",
       "aliUrl": null,
-      "image": null,
+      "image": "/images/c3a2b42b-49bd-406c-a962-278ea4debfb9.avif",
       "values": {
         "acceleration": 50,
+        "battery": "200",
         "dpiMax": 30000,
         "encoder": "ttcGold",
         "height": 38.35,
@@ -32145,6 +33321,8 @@
         "mouseMaterial": [
           "CARBON_FIBER"
         ],
+        "mouseMcu": "nordicnrf54l15",
+        "port": "usbTypeC",
         "sensor": "paw3950",
         "sensorLodMode": "options",
         "sensorLodOptions": "0.7, 1.0, 2.0 mm",
@@ -32167,7 +33345,30 @@
       "saleStatus": "FOR_SALE",
       "aliUrl": null,
       "image": "/images/b5053d5d-7f54-44b1-a68f-6bdb0fd4e217.avif",
-      "values": {},
+      "values": {
+        "acceleration": 50,
+        "battery": "300",
+        "dpiMax": 30000,
+        "height": 39.6,
+        "housingMouse": [
+          "대칭"
+        ],
+        "ips": 750,
+        "length": 118,
+        "maxPollingRate": "8000",
+        "maxWidth": 62.2,
+        "mouseConnection": "유무선",
+        "mouseMaterial": [
+          "CARBON_FIBER"
+        ],
+        "mouseMcu": "nordicnrf52840",
+        "port": "usbTypeC",
+        "sensor": "paw3950",
+        "sensorLodMode": "options",
+        "sensorLodOptions": "0.7, 1.0, 2.0 mm",
+        "switch": "omronOptical",
+        "weight": 50
+      },
       "firstSeenAt": "2026-11-23T20:50:02.736Z",
       "testedAt": null
     },
@@ -32178,7 +33379,7 @@
         "ko": "제임스동키",
         "en": "jamesdonkey"
       },
-      "priceKrw": 80200,
+      "priceKrw": 78700,
       "status": "reviewed",
       "saleStatus": "FOR_SALE",
       "aliUrl": null,
@@ -32252,7 +33453,7 @@
         "ko": "람주",
         "en": "LAMZU"
       },
-      "priceKrw": 160700,
+      "priceKrw": 157700,
       "status": "reviewed",
       "saleStatus": "FOR_SALE",
       "aliUrl": null,
@@ -32344,11 +33545,13 @@
       "image": "/images/e48422fa-0867-45f5-8b64-5a3492bfb71f.avif",
       "values": {
         "acceleration": 50,
+        "battery": "300",
         "clickGhosting": false,
         "detachAvgWireless": 10.52,
         "detachStddevWireless": 0.12,
         "dpiMax": 32000,
         "dpiStep": 50,
+        "encoder": "pulsarBlue",
         "eyejokerRating": "MILD_RECOMMENDATION",
         "height": 41.4,
         "holeBody": "yesBottom",
@@ -32373,33 +33576,8 @@
         "sensorDeviationWireless": 0.12,
         "slamClick": false,
         "slamClickPrevention": false,
+        "switch": "kailhOptical",
         "weight": 55
-      },
-      "firstSeenAt": null,
-      "testedAt": null
-    },
-    {
-      "id": "cb959c1b-974e-42cc-bedd-45bbd5fe4227",
-      "name": "V2",
-      "manufacturer": {
-        "ko": "바로",
-        "en": "VARO"
-      },
-      "priceKrw": null,
-      "status": "arrived",
-      "saleStatus": "unreleased",
-      "aliUrl": null,
-      "image": null,
-      "values": {
-        "encoder": "optical",
-        "housingMouse": [
-          "대칭"
-        ],
-        "maxPollingRate": "8000",
-        "mouseConnection": "유무선",
-        "mouseMcu": "nordicnrf54l15",
-        "port": "usbTypeC",
-        "switch": "genericOptical"
       },
       "firstSeenAt": null,
       "testedAt": null
@@ -32418,6 +33596,7 @@
       "image": "/images/e1e1ec4f-c07f-4c3e-bc62-276911c2347e.avif",
       "values": {
         "acceleration": 50,
+        "battery": "210",
         "clickGhosting": false,
         "detachAvgWireless": 1.47,
         "detachStddevWireless": 0.12,
@@ -32433,6 +33612,7 @@
         "maxPollingRate": "8000",
         "maxWidth": 63,
         "mouseConnection": "유무선",
+        "mouseMcu": "nordicnrf52840",
         "optimalResponseSpeed": 1.48,
         "optimalStddev": 0.14,
         "overallRatingMouse": "TIER_1",
@@ -32453,6 +33633,7 @@
         "sensorLodOptions": "0.7, 1.0, 2.0 mm",
         "slamClick": false,
         "slamClickPrevention": false,
+        "switch": "Huano 80M",
         "weight": 55
       },
       "firstSeenAt": null,
@@ -32597,6 +33778,7 @@
       "image": "/images/9d8199c6-55cd-4cf7-a1b6-5d556d3b8dd5.avif",
       "values": {
         "acceleration": 50,
+        "battery": "250",
         "clickGhosting": false,
         "detachAvgWireless": 20.5,
         "detachStddevWireless": 0.08,
@@ -32628,10 +33810,83 @@
         "sensorLodOptions": "1.0, 2.0 mm",
         "slamClick": false,
         "slamClickPrevention": false,
+        "switch": "omronD2fcF7n20m",
         "weight": 37
       },
       "firstSeenAt": null,
       "testedAt": null
+    },
+    {
+      "id": "cd7a6ad4-5de5-411b-a307-6f0a3e3cc1b9",
+      "name": "Rival PRO",
+      "manufacturer": {
+        "ko": "스틸시리즈",
+        "en": "Steelseries"
+      },
+      "priceKrw": 279000,
+      "status": "reviewed",
+      "saleStatus": "FOR_SALE",
+      "aliUrl": null,
+      "image": "/images/17ce1271-69b1-4e5f-90ab-691d7db12c74.avif",
+      "values": {
+        "acceleration": 70,
+        "clickGhosting": false,
+        "detachAvgWireless": 8.214252475247534,
+        "detachStddevWireless": 0.10088270131477556,
+        "dpiMax": 42000,
+        "dpiStep": 1,
+        "eyejokerRating": "RECOMMENDED",
+        "height": 42.2,
+        "holeBody": "no",
+        "housingMouse": [
+          "비대칭"
+        ],
+        "ips": 800,
+        "length": 125.7,
+        "maxPollingRate": "8000",
+        "maxWidth": 68.2,
+        "mouseConnection": "유무선",
+        "mouseMaterial": [
+          "POLYMER"
+        ],
+        "optimalResponseSpeed": 4.323057920792081,
+        "optimalStddev": 0.05982834241455245,
+        "overallRatingMouse": "TIER_2",
+        "pcbAvgOptimal": 0.4318633663366342,
+        "pcbAvgOptimalDetach": 8.214252475247534,
+        "pcbAvgWireless": 0.4318633663366342,
+        "pcbStddevOptimal": 0.059098417198774886,
+        "pcbStddevOptimalDetach": 0.10088270131477556,
+        "pcbStddevWireless": 0.059098417198774886,
+        "port": "배터리",
+        "publicReleaseAt": "2026-12-03T11:19:00.000Z",
+        "sensor": "TrueMove42KPro",
+        "sensorAvg": 0.4511,
+        "sensorAvgMotionSyncOff": 0.4511,
+        "sensorAvgMotionSyncOn": 0.6046000000000001,
+        "sensorAvgWireless": 0.4511,
+        "sensorAvgWirelessMotionSyncOff": 0.4511,
+        "sensorAvgWirelessMotionSyncOn": 0.6046000000000001,
+        "sensorDeviationMotionSyncOff": 0.06546504271885735,
+        "sensorDeviationMotionSyncOn": 0.3183968135975781,
+        "sensorDeviationOpt": 0.06546504271885735,
+        "sensorDeviationWireless": 0.06546504271885735,
+        "sensorDeviationWirelessMotionSyncOff": 0.06546504271885735,
+        "sensorDeviationWirelessMotionSyncOn": 0.3183968135975781,
+        "sensorLodMode": "range",
+        "sensorLodOptions": "0.7~1.7 mm (0.1 mm step)",
+        "slamClick": false,
+        "slamClickPressAvg": 6.182228712871287,
+        "slamClickPressStddev": 0.31316588804177975,
+        "slamClickPrevention": false,
+        "slamClickReleaseAvg": 20.032216831683172,
+        "slamClickReleaseStddev": 0.37049088324570084,
+        "slamClickResponseSpeed": 13.10722277227723,
+        "switch": "steelseriesOptical100m",
+        "weight": 53
+      },
+      "firstSeenAt": "2026-12-11T16:26:09.676Z",
+      "testedAt": "2026-12-11T16:26:09.676Z"
     },
     {
       "id": "cdecc955-ce95-4466-bccc-d803995df4f4",
@@ -32640,11 +33895,11 @@
         "ko": "펄사",
         "en": "Pulsar"
       },
-      "priceKrw": null,
+      "priceKrw": 189000,
       "status": "testing",
       "saleStatus": "FOR_SALE",
       "aliUrl": null,
-      "image": null,
+      "image": "/images/44a88308-f460-4ec6-a38d-232366976c30.avif",
       "values": {
         "acceleration": 70,
         "battery": "300",
@@ -32843,20 +34098,26 @@
       "priceKrw": null,
       "status": "proposed",
       "saleStatus": "FOR_SALE",
-      "aliUrl": null,
+      "aliUrl": "https://s.click.aliexpress.com/e/_c36oefA9",
       "image": "/images/a3857f3b-387c-4c14-87b1-745ac263c235.avif",
       "values": {
         "acceleration": 60,
+        "battery": "600",
         "dpiMax": 40000,
+        "height": 42,
         "housingMouse": [
           "비대칭"
         ],
         "ips": 750,
+        "length": 125,
         "maxPollingRate": "8000",
+        "maxWidth": 68,
         "mouseConnection": "유무선",
         "mouseMcu": "nordicnrf54l15",
         "port": "usbTypeC",
-        "sensor": "paw3955"
+        "sensor": "paw3955",
+        "switch": "ttcOptical",
+        "weight": 58
       },
       "firstSeenAt": null,
       "testedAt": null
@@ -32875,9 +34136,15 @@
       "image": "/images/31c1a2e9-dcd9-432e-9aa8-98d5da8995ea.avif",
       "values": {
         "acceleration": 50,
+        "battery": "800",
         "dpiMax": 26000,
         "ips": 650,
-        "sensor": "paw3398"
+        "maxPollingRate": "8000",
+        "mouseConnection": "유무선",
+        "mouseMcu": "nordicnrf54l15",
+        "sensor": "paw3398",
+        "switch": "omron100m",
+        "weight": 53
       },
       "firstSeenAt": null,
       "testedAt": null
@@ -32893,9 +34160,10 @@
       "status": "proposed",
       "saleStatus": "FOR_SALE",
       "aliUrl": null,
-      "image": null,
+      "image": "/images/22fd6376-99d2-4020-9218-3e17b1fd2eb8.avif",
       "values": {
         "acceleration": 50,
+        "battery": "300",
         "dpiMax": 33000,
         "height": 38.86,
         "housingMouse": [
@@ -32935,6 +34203,7 @@
         "dpiMax": 26000,
         "dpiStep": 50,
         "height": 39,
+        "holeBody": "no",
         "housingMouse": [
           "대칭"
         ],
@@ -32950,6 +34219,7 @@
         "sensor": "paw3395",
         "sensorLodMode": "options",
         "sensorLodOptions": "1.0, 2.0 mm",
+        "switch": "huanoBlueShellPinkDot",
         "weight": 48
       },
       "firstSeenAt": null,
@@ -32962,12 +34232,13 @@
         "ko": "VGN",
         "en": "VGN"
       },
-      "priceKrw": 60100,
+      "priceKrw": 59000,
       "status": "proposed",
       "saleStatus": "FOR_SALE",
       "aliUrl": null,
-      "image": null,
+      "image": "/images/386a8f46-f64e-41b3-a460-a74f8149e191.avif",
       "values": {
+        "acceleration": 60,
         "battery": "500",
         "dpiMax": 50000,
         "encoder": "ttcDustproofGold",
@@ -32975,11 +34246,13 @@
         "housingMouse": [
           "대칭"
         ],
+        "ips": 750,
         "length": 125,
         "maxPollingRate": "8000",
         "maxWidth": 63.3,
         "mouseConnection": "유무선",
         "mouseMcu": "nordicnrf54lm20",
+        "sensor": "PAW3955Extreme",
         "switch": "kailhOptical",
         "weight": 56
       },
@@ -33057,9 +34330,20 @@
       "image": "/images/2337818e-585c-4bfb-9b8e-d315fbb1b738.avif",
       "values": {
         "acceleration": 60,
+        "battery": "300",
         "dpiMax": 40000,
+        "height": 39.51,
+        "housingMouse": [
+          "대칭"
+        ],
         "ips": 750,
-        "sensor": "paw3955prime"
+        "length": 127.18,
+        "maxPollingRate": "8000",
+        "maxWidth": 64,
+        "mouseConnection": "유무선",
+        "sensor": "paw3955prime",
+        "switch": "kailhOptical",
+        "weight": 71
       },
       "firstSeenAt": null,
       "testedAt": null
@@ -33071,18 +34355,24 @@
         "ko": "엠초스",
         "en": "MCHOSE"
       },
-      "priceKrw": 69900,
-      "status": "earlyAccess",
+      "priceKrw": 68600,
+      "status": "reviewed",
       "saleStatus": "FOR_SALE",
       "aliUrl": null,
       "image": "/images/16c87db4-cfff-4bf7-9d24-c6ef28d058dc.avif",
       "values": {
         "acceleration": 50,
         "battery": "500",
+        "clickGhosting": false,
+        "detachAvgWired": 3.8537603960396014,
+        "detachAvgWireless": 3.9735316831683187,
+        "detachStddevWired": 0.04116234480136094,
+        "detachStddevWireless": 0.06033774155189091,
         "dpiMax": 26000,
         "dpiStep": 50,
         "earlyAccessAt": "2026-11-20T00:00:00.000Z",
         "encoder": "ttcDustproofGold",
+        "eyejokerRating": "MILD_RECOMMENDATION",
         "firmwareVersion": "5.42.1.0",
         "height": 39.8,
         "holeBody": "no",
@@ -33091,6 +34381,7 @@
         ],
         "ips": 650,
         "length": 125.8,
+        "lodMin": 0.7,
         "maxPollingRate": "8000",
         "maxWidth": 63.2,
         "mouseConnection": "유무선",
@@ -33098,18 +34389,49 @@
           "POLYMER"
         ],
         "mouseMcu": "realtekrtl8762gkh",
+        "optimalResponseSpeed": 2.9679193069306953,
+        "optimalStddev": 0.04148832203001453,
+        "overallRatingMouse": "TIER_1",
+        "pcbAvgOptimal": 1.9712742574257438,
+        "pcbAvgOptimalDetach": 3.9645643564356408,
+        "pcbAvgWired": 0.12687128712871293,
+        "pcbAvgWireless": 0.6070277227722775,
+        "pcbStddevOptimal": 0.05027925020011945,
+        "pcbStddevOptimalDetach": 0.05195689680471618,
+        "pcbStddevWired": 0.037837736772775854,
+        "pcbStddevWireless": 0.05149725767727422,
         "port": "usbTypeC",
         "publicReleaseAt": "2026-11-27T00:00:00.000Z",
         "sensor": "paw3395",
+        "sensorAvg": 0.2758818181818182,
+        "sensorAvgMotionSyncOff": 0.2758818181818182,
+        "sensorAvgMotionSyncOn": 0.37494545454545447,
+        "sensorAvgWired": 0.12426363636363644,
+        "sensorAvgWiredMotionSyncOff": 0.12426363636363644,
+        "sensorAvgWiredMotionSyncOn": 0.21091818181818173,
+        "sensorAvgWireless": 0.2758818181818182,
+        "sensorAvgWirelessMotionSyncOff": 0.2758818181818182,
+        "sensorAvgWirelessMotionSyncOn": 0.37494545454545447,
+        "sensorDeviationMotionSyncOff": 0.03482912360711463,
+        "sensorDeviationMotionSyncOn": 0.03704857655556268,
+        "sensorDeviationOpt": 0.03482912360711463,
+        "sensorDeviationWired": 0.03339425025978608,
+        "sensorDeviationWiredMotionSyncOff": 0.03339425025978608,
+        "sensorDeviationWiredMotionSyncOn": 0.0340777538254082,
+        "sensorDeviationWireless": 0.03482912360711463,
+        "sensorDeviationWirelessMotionSyncOff": 0.03482912360711463,
+        "sensorDeviationWirelessMotionSyncOn": 0.03704857655556268,
         "sensorLodMode": "options",
         "sensorLodOptions": "1.0, 2.0 mm",
         "sideSwitch": "huanoMicroSwitch",
+        "slamClick": true,
+        "slamClickPrevention": false,
         "switch": "omronD2fcF7n100m",
         "weight": 59,
         "wheelSwitch": "후아노 백축"
       },
       "firstSeenAt": null,
-      "testedAt": null
+      "testedAt": "2026-12-11T16:26:09.676Z"
     },
     {
       "id": "d3350bf9-8ce5-4e26-8f41-f56429346499",
@@ -33386,7 +34708,21 @@
       "saleStatus": "FOR_SALE",
       "aliUrl": null,
       "image": "/images/4ffa04c3-55d3-4ce4-8fe0-eb1fcf20122f.avif",
-      "values": {},
+      "values": {
+        "battery": "300",
+        "dpiMax": 12500,
+        "encoder": "fSwitch",
+        "height": 38,
+        "housingMouse": [
+          "대칭"
+        ],
+        "length": 120,
+        "maxPollingRate": "8000",
+        "maxWidth": 62,
+        "mouseConnection": "유무선",
+        "port": "usbTypeC",
+        "weight": 48
+      },
       "firstSeenAt": null,
       "testedAt": null
     },
@@ -33483,18 +34819,20 @@
         "ko": "이와든",
         "en": "EWEADN"
       },
-      "priceKrw": 64300,
+      "priceKrw": 63100,
       "status": "proposed",
       "saleStatus": "FOR_SALE",
       "aliUrl": null,
       "image": null,
       "values": {
+        "acceleration": 60,
         "battery": "500",
         "encoder": "ttcDustproofGold",
         "height": 40.5,
         "housingMouse": [
           "대칭"
         ],
+        "ips": 750,
         "length": 127,
         "maxPollingRate": "8000",
         "maxWidth": 64.8,
@@ -33515,7 +34853,7 @@
         "ko": "ATK",
         "en": "ATK"
       },
-      "priceKrw": 87300,
+      "priceKrw": 85700,
       "status": "reviewed",
       "saleStatus": "FOR_SALE",
       "aliUrl": "https://s.click.aliexpress.com/e/_c3J876Cj",
@@ -33608,7 +34946,7 @@
       "status": "proposed",
       "saleStatus": "FOR_SALE",
       "aliUrl": null,
-      "image": null,
+      "image": "/images/dff64e31-7dbd-4616-9885-33367302a92f.avif",
       "values": {
         "acceleration": 50,
         "dpiMax": 26000,
@@ -33631,11 +34969,11 @@
         "ko": "ATK",
         "en": "ATK"
       },
-      "priceKrw": 134300,
+      "priceKrw": 131900,
       "status": "testing",
       "saleStatus": "FOR_SALE",
       "aliUrl": null,
-      "image": null,
+      "image": "/images/491831fd-e7c0-4fff-a5e7-8834b7256a4e.avif",
       "values": {
         "acceleration": 75,
         "battery": "300",
@@ -33704,7 +35042,7 @@
         "ko": "KYSONA",
         "en": "KYSONA"
       },
-      "priceKrw": 61800,
+      "priceKrw": 60700,
       "status": "proposed",
       "saleStatus": "FOR_SALE",
       "aliUrl": null,
@@ -33808,7 +35146,7 @@
         "ko": "ATK",
         "en": "ATK"
       },
-      "priceKrw": 120500,
+      "priceKrw": 118200,
       "status": "reviewed",
       "saleStatus": "FOR_SALE",
       "aliUrl": null,
@@ -34005,7 +35343,7 @@
         "ko": "엠초스",
         "en": "MCHOSE"
       },
-      "priceKrw": 106100,
+      "priceKrw": 104200,
       "status": "proposed",
       "saleStatus": "FOR_SALE",
       "aliUrl": null,
@@ -34293,6 +35631,43 @@
       "testedAt": null
     },
     {
+      "id": "db569433-ea2a-44dd-b0c6-127d37c1723f",
+      "name": "Hyperlight X",
+      "manufacturer": {
+        "ko": "히트스캔",
+        "en": "HITSCAN"
+      },
+      "priceKrw": 145100,
+      "status": "proposed",
+      "saleStatus": "FOR_SALE",
+      "aliUrl": null,
+      "image": null,
+      "values": {
+        "acceleration": 50,
+        "battery": "200",
+        "dpiMax": 30000,
+        "encoder": "ttcDustproofGold",
+        "height": 38,
+        "housingMouse": [
+          "대칭"
+        ],
+        "ips": 750,
+        "length": 118,
+        "maxPollingRate": "8000",
+        "maxWidth": 61,
+        "mouseConnection": "유무선",
+        "mouseMcu": "nordicnrf54l15",
+        "port": "usbTypeC",
+        "sensor": "paw3950",
+        "sensorLodMode": "options",
+        "sensorLodOptions": "0.7, 1.0, 2.0 mm",
+        "switch": "spdt",
+        "weight": 38
+      },
+      "firstSeenAt": "2026-12-11T16:26:09.676Z",
+      "testedAt": null
+    },
+    {
       "id": "dbab71c1-25b6-4686-96ff-d07064ff7c0e",
       "name": "A950 WING",
       "manufacturer": {
@@ -34306,10 +35681,12 @@
       "image": "/images/973db09a-1279-4cbc-a2d9-e9ac40046fa0.avif",
       "values": {
         "acceleration": 50,
+        "battery": "210",
         "clickGhosting": false,
         "detachAvgWireless": 1.29,
         "detachStddevWireless": 0.05,
         "dpiMax": 30000,
+        "encoder": "fSwitchBrownGreen11mm",
         "eyejokerRating": "HIGHLY_RECOMMENDED",
         "height": 38,
         "holeBody": "no",
@@ -34340,6 +35717,7 @@
         "sensorDeviationWireless": 0.12,
         "slamClick": false,
         "slamClickPrevention": false,
+        "switch": "omronD2fcF7n100m",
         "weight": 35
       },
       "firstSeenAt": null,
@@ -34395,20 +35773,30 @@
         "ko": "VGN",
         "en": "VGN"
       },
-      "priceKrw": 84300,
+      "priceKrw": 82700,
       "status": "proposed",
       "saleStatus": "FOR_SALE",
       "aliUrl": null,
       "image": "/images/bf4f3270-87b6-449c-a324-92342305aed9.avif",
       "values": {
+        "acceleration": 60,
         "battery": "500",
         "dpiMax": 50000,
         "dpiStep": 1,
         "encoder": "ttcGold",
+        "height": 38.3,
+        "holeBody": "no",
+        "housingMouse": [
+          "대칭"
+        ],
+        "ips": 750,
+        "length": 122.4,
         "maxPollingRate": "8000",
+        "maxWidth": 65.1,
         "mouseConnection": "유무선",
         "mouseMcu": "nordicnrf54lm20",
         "port": "usbTypeC",
+        "sensor": "PAW3955Extreme",
         "sensorLodMode": "options",
         "switch": "vgnXKailh",
         "weight": 51
@@ -34423,10 +35811,10 @@
         "ko": "다모샥",
         "en": "Darmoshark"
       },
-      "priceKrw": 140600,
+      "priceKrw": 137900,
       "status": "proposed",
       "saleStatus": "FOR_SALE",
-      "aliUrl": null,
+      "aliUrl": "https://s.click.aliexpress.com/e/_c4bbn393",
       "image": "/images/d8826a12-c938-4fb5-a41e-b107f783dd4f.avif",
       "values": {
         "acceleration": 50,
@@ -34543,10 +35931,20 @@
       "aliUrl": null,
       "image": "/images/e7fe7c3e-e681-4fbe-9571-0e2ec23a1556.avif",
       "values": {
+        "acceleration": 50,
         "battery": "300",
         "dpiMax": 26000,
+        "dpiStep": 50,
+        "height": 38,
+        "ips": 650,
+        "length": 120,
         "maxPollingRate": "8000",
+        "maxWidth": 62,
         "mouseConnection": "유무선",
+        "port": "usbTypeC",
+        "sensor": "paw3395",
+        "sensorLodMode": "options",
+        "sensorLodOptions": "1.0, 2.0 mm",
         "weight": 39
       },
       "firstSeenAt": null,
@@ -34612,7 +36010,7 @@
         "ko": "싸이록스",
         "en": "ScyRox"
       },
-      "priceKrw": 52100,
+      "priceKrw": 51100,
       "status": "proposed",
       "saleStatus": "FOR_SALE",
       "aliUrl": null,
@@ -34716,7 +36114,7 @@
       "status": "proposed",
       "saleStatus": "FOR_SALE",
       "aliUrl": null,
-      "image": null,
+      "image": "/images/3474af30-2b87-4a66-8bdd-c96f64e28e39.avif",
       "values": {
         "acceleration": 10,
         "battery": "500",
@@ -34845,7 +36243,7 @@
         "ko": "KYSONA",
         "en": "KYSONA"
       },
-      "priceKrw": 61800,
+      "priceKrw": 60700,
       "status": "testing",
       "saleStatus": "FOR_SALE",
       "aliUrl": null,
@@ -34886,20 +36284,26 @@
         "ko": "아자즈",
         "en": "AJAZZ"
       },
-      "priceKrw": 75200,
+      "priceKrw": 73900,
       "status": "proposed",
       "saleStatus": "FOR_SALE",
       "aliUrl": null,
       "image": null,
       "values": {
+        "acceleration": 35,
         "battery": "300",
-        "dpiMax": 12800,
+        "dpiMax": 12000,
+        "height": 40,
         "housingMouse": [
           "대칭"
         ],
+        "ips": 300,
+        "length": 117.5,
         "maxPollingRate": "1000",
+        "maxWidth": 64.5,
         "mouseConnection": "유무선",
         "port": "usbTypeC",
+        "sensor": "paw3311",
         "weight": 61
       },
       "firstSeenAt": null,
@@ -34966,11 +36370,11 @@
         "ko": "아자즈",
         "en": "AJAZZ"
       },
-      "priceKrw": 61800,
+      "priceKrw": 60700,
       "status": "proposed",
       "saleStatus": "FOR_SALE",
       "aliUrl": null,
-      "image": null,
+      "image": "/images/7978c57b-c428-4be6-b807-23533e615086.avif",
       "values": {
         "acceleration": 50,
         "battery": "800",
@@ -34989,6 +36393,7 @@
         "sensor": "paw3395",
         "sensorLodMode": "options",
         "sensorLodOptions": "1.0, 2.0 mm",
+        "switch": "huanoTransparentBlueShellPinkDot",
         "weight": 69
       },
       "firstSeenAt": null,
@@ -35001,7 +36406,7 @@
         "ko": "VGN",
         "en": "VGN"
       },
-      "priceKrw": 80500,
+      "priceKrw": 79000,
       "status": "reviewed",
       "saleStatus": "FOR_SALE",
       "aliUrl": null,
@@ -35016,12 +36421,16 @@
         "detachStddevWireless": 0.2873532796604802,
         "dpiMax": 42000,
         "earlyAccessAt": "2026-11-14T00:00:00.000Z",
+        "encoder": "ttcDustproofGold",
         "eyejokerRating": "RECOMMENDED",
+        "height": 40,
         "housingMouse": [
           "대칭"
         ],
         "ips": 750,
+        "length": 125,
         "maxPollingRate": "8000",
+        "maxWidth": 63.3,
         "mouseConnection": "유무선",
         "mouseMaterial": [
           "POLYMER"
@@ -35060,7 +36469,9 @@
         "sensorDeviationWirelessMotionSyncOff": 0.07662559829488827,
         "sensorDeviationWirelessMotionSyncOn": 0.07620698434402137,
         "slamClick": false,
-        "slamClickPrevention": false
+        "slamClickPrevention": false,
+        "switch": "huanoMechanical100m",
+        "weight": 56
       },
       "firstSeenAt": null,
       "testedAt": "2026-11-23T20:50:02.736Z"
@@ -35133,7 +36544,7 @@
         "ko": "ATK",
         "en": "ATK"
       },
-      "priceKrw": 60400,
+      "priceKrw": 59300,
       "status": "proposed",
       "saleStatus": "FOR_SALE",
       "aliUrl": null,
@@ -35175,7 +36586,7 @@
         "ko": "엠초스",
         "en": "MCHOSE"
       },
-      "priceKrw": 64300,
+      "priceKrw": 63100,
       "status": "proposed",
       "saleStatus": "FOR_SALE",
       "aliUrl": null,
@@ -35405,8 +36816,22 @@
       "status": "testing",
       "saleStatus": "FOR_SALE",
       "aliUrl": null,
-      "image": null,
-      "values": {},
+      "image": "/images/3239285a-7c6a-4302-91d0-03bf6694c0fb.avif",
+      "values": {
+        "acceleration": 70,
+        "dpiMax": 42000,
+        "dpiStep": 1,
+        "housingMouse": [
+          "대칭"
+        ],
+        "ips": 800,
+        "maxPollingRate": "8000",
+        "mouseConnection": "유무선",
+        "sensor": "XS-2",
+        "sensorLodMode": "range",
+        "sensorLodOptions": "0.7~1.7 mm (0.1 mm step)",
+        "switch": "pulsarOptical"
+      },
       "firstSeenAt": "2026-11-23T20:50:02.736Z",
       "testedAt": null
     },
@@ -35466,7 +36891,7 @@
         "ko": "VGN",
         "en": "VGN"
       },
-      "priceKrw": 60100,
+      "priceKrw": 59000,
       "status": "reviewed",
       "saleStatus": "FOR_SALE",
       "aliUrl": "https://s.click.aliexpress.com/e/_c4UrtAu7",
@@ -35539,7 +36964,7 @@
         "ko": "엔드게임기어",
         "en": "EndGame Gear"
       },
-      "priceKrw": 174700,
+      "priceKrw": 171500,
       "status": "proposed",
       "saleStatus": "FOR_SALE",
       "aliUrl": null,
@@ -35627,7 +37052,7 @@
         "ko": "GamaKay",
         "en": "GamaKay"
       },
-      "priceKrw": 32200,
+      "priceKrw": 31600,
       "status": "proposed",
       "saleStatus": "FOR_SALE",
       "aliUrl": null,
@@ -35697,7 +37122,7 @@
       "status": "reviewed",
       "saleStatus": "FOR_SALE",
       "aliUrl": null,
-      "image": "/images/c2b8a2a7-c3e6-49ff-b284-82acf36faec4.avif",
+      "image": "/images/cbc3a048-8bf1-46ff-a1c5-9969993418de.avif",
       "values": {
         "acceleration": 35,
         "battery": "800",
@@ -35875,16 +37300,25 @@
       "status": "proposed",
       "saleStatus": "FOR_SALE",
       "aliUrl": null,
-      "image": null,
+      "image": "/images/7f73a706-69eb-42a7-bef2-b2bd588650fa.avif",
       "values": {
         "acceleration": 60,
+        "battery": "500",
         "dpiMax": 40000,
+        "encoder": "ttcDustproofGold",
+        "height": 38.3,
         "housingMouse": [
           "대칭"
         ],
         "ips": 750,
+        "length": 118.2,
+        "maxPollingRate": "8000",
+        "maxWidth": 61.6,
+        "mouseConnection": "유무선",
         "mouseMcu": "nordicnrf54l15",
+        "port": "usbTypeC",
         "sensor": "paw3955",
+        "switch": "kailhOptical",
         "weight": 52
       },
       "firstSeenAt": null,
@@ -36007,12 +37441,15 @@
       "aliUrl": null,
       "image": "/images/a9f6d03d-6a08-4bd3-b96a-4cb41c3d02fc.avif",
       "values": {
+        "acceleration": 50,
+        "battery": "300",
         "dpiMax": 30000,
         "height": 36.1,
         "holeBody": "yes",
         "housingMouse": [
           "대칭"
         ],
+        "ips": 750,
         "length": 115.8,
         "maxPollingRate": "8000",
         "maxWidth": 60.4,
@@ -36021,6 +37458,10 @@
           "MAGNESIUM_ALLOY"
         ],
         "mouseMcu": "nordicnrf52840",
+        "port": "usbTypeC",
+        "sensor": "paw3950",
+        "sensorLodMode": "options",
+        "sensorLodOptions": "0.7, 1.0, 2.0 mm",
         "switch": "TTC Green Dragon Dustproof",
         "weight": 39
       },
@@ -36038,7 +37479,7 @@
       "status": "proposed",
       "saleStatus": "FOR_SALE",
       "aliUrl": null,
-      "image": null,
+      "image": "/images/24119b8e-9b79-49c4-a311-a4eeddbb48af.avif",
       "values": {
         "acceleration": 70,
         "dpiMax": 35000,
@@ -36067,10 +37508,10 @@
         "ko": "라푸",
         "en": "RAPOO"
       },
-      "priceKrw": 76600,
+      "priceKrw": 75200,
       "status": "proposed",
       "saleStatus": "FOR_SALE",
-      "aliUrl": null,
+      "aliUrl": "https://s.click.aliexpress.com/e/_c4SH3gJ3",
       "image": "/images/5e091c74-9262-48ed-8af1-0c6f1bc6a614.avif",
       "values": {
         "acceleration": 50,
@@ -36091,6 +37532,7 @@
         "sensor": "paw3950ultimate",
         "sensorLodMode": "range",
         "sensorLodOptions": "0.7~1.7 mm (11 steps)",
+        "switch": "rapooOptical",
         "weight": 55
       },
       "firstSeenAt": null,
@@ -36421,7 +37863,7 @@
       "status": "proposed",
       "saleStatus": "FOR_SALE",
       "aliUrl": null,
-      "image": null,
+      "image": "/images/575035de-0652-4bed-a6b1-1838d1571436.avif",
       "values": {
         "acceleration": 50,
         "battery": "500",
@@ -36515,6 +37957,7 @@
       "values": {
         "acceleration": 50,
         "dpiMax": 30000,
+        "encoder": "optical",
         "height": 38.1,
         "holeBody": "no",
         "housingMouse": [
@@ -36547,10 +37990,12 @@
       "aliUrl": "https://s.click.aliexpress.com/e/_ophlgDt",
       "image": "/images/a9c91a15-da57-4b04-b8f9-c5613a44f3c4.avif",
       "values": {
+        "battery": "500",
         "clickGhosting": false,
         "debounce": 46,
         "detachAvgWireless": 13.19,
         "detachStddevWireless": 2.76,
+        "dpiMax": 2048,
         "eyejokerRating": "RECOMMENDED",
         "height": 51,
         "holeBody": "no",
@@ -36745,15 +38190,17 @@
       "status": "reviewed",
       "saleStatus": "FOR_SALE",
       "aliUrl": null,
-      "image": null,
+      "image": "/images/94d43bee-edd5-4117-874e-dc9d764c14e6.avif",
       "values": {
         "acceleration": 90,
+        "battery": "290",
         "clickGhosting": false,
         "detachAvgWireless": 0.36952376237623785,
         "detachStddevWireless": 0.045745853349957497,
         "dpiMax": 48000,
         "eyejokerRating": "HIGHLY_RECOMMENDED",
         "height": 40,
+        "holeBody": "no",
         "housingMouse": [
           "대칭"
         ],
@@ -36803,22 +38250,28 @@
         "ko": "ATK",
         "en": "ATK"
       },
-      "priceKrw": 40300,
+      "priceKrw": 39600,
       "status": "proposed",
       "saleStatus": "FOR_SALE",
       "aliUrl": null,
-      "image": null,
+      "image": "/images/e4145884-6b6c-4eb8-bb63-d93e926f796d.avif",
       "values": {
         "acceleration": 35,
         "battery": "300",
-        "dpiMax": 16000,
+        "dpiMax": 12000,
         "encoder": "ttcSilver",
         "height": 40,
+        "holeBody": "no",
+        "housingMouse": [
+          "대칭"
+        ],
         "ips": 300,
         "length": 127,
         "maxPollingRate": "1000",
         "maxWidth": 64,
         "mouseConnection": "유무선",
+        "mouseMcu": "compxtechcx52850se",
+        "sensor": "paw3315",
         "switch": "omronMechanical",
         "weight": 51
       },
@@ -36832,11 +38285,11 @@
         "ko": "지울브스",
         "en": "G-Wolves"
       },
-      "priceKrw": 213600,
+      "priceKrw": 209800,
       "status": "proposed",
       "saleStatus": "FOR_SALE",
       "aliUrl": null,
-      "image": null,
+      "image": "/images/64c2b82b-2eaa-4436-bddf-4b6ce43bd1a8.avif",
       "values": {
         "acceleration": 50,
         "dpiMax": 26000,
@@ -36855,6 +38308,7 @@
         "sensor": "paw3395",
         "sensorLodMode": "options",
         "sensorLodOptions": "1.0, 2.0 mm",
+        "switch": "Huano 80M",
         "weight": 46
       },
       "firstSeenAt": null,
@@ -36916,11 +38370,11 @@
         "ko": "인픽",
         "en": "inphic"
       },
-      "priceKrw": 94300,
+      "priceKrw": 92500,
       "status": "proposed",
       "saleStatus": "FOR_SALE",
       "aliUrl": null,
-      "image": null,
+      "image": "/images/14243c0c-75e9-4caf-9b29-23ac414b1fb1.avif",
       "values": {
         "acceleration": 50,
         "battery": "800",
@@ -36962,10 +38416,16 @@
         "acceleration": 35,
         "battery": "300",
         "dpiMax": 12000,
+        "encoder": "ttc",
+        "height": 40,
+        "holeBody": "no",
         "ips": 300,
+        "length": 128,
         "maxPollingRate": "1000",
+        "maxWidth": 64,
         "mouseConnection": "유무선",
         "mouseMcu": "bekenbk3633",
+        "port": "usbTypeC",
         "sensor": "paw3311",
         "weight": 63
       },
@@ -36989,12 +38449,21 @@
         "dpiMax": 60000,
         "dpiStep": 1,
         "encoder": "optical",
+        "height": 37,
+        "housingMouse": [
+          "대칭"
+        ],
         "ips": 750,
+        "length": 120,
+        "maxPollingRate": "8000",
+        "maxWidth": 64,
+        "mouseConnection": "유무선",
         "mouseMcu": "nordicnrf54lm20",
         "sensor": "paw3955ultimate",
         "sensorLodMode": "range",
         "sensorLodOptions": "0.7~1.7 mm (11 steps)",
-        "switch": "rapooOptical"
+        "switch": "rapooOptical",
+        "weight": 52
       },
       "firstSeenAt": null,
       "testedAt": null
@@ -37120,6 +38589,7 @@
       "image": "/images/4feace2f-b8f9-484a-90de-e60a4b338935.avif",
       "values": {
         "acceleration": 35,
+        "battery": "X",
         "clickGhosting": false,
         "detachAvgWired": 10.736173267326741,
         "detachStddevWired": 0.29054845828552733,
@@ -37131,6 +38601,7 @@
         ],
         "ips": 300,
         "length": 116.6,
+        "maxPollingRate": "1000",
         "maxWidth": 62.15,
         "mouseConnection": "유선",
         "optimalResponseSpeed": 6.645060396039607,
@@ -37142,6 +38613,7 @@
         "pcbStddevOptimal": 0.28942773208148764,
         "pcbStddevOptimalDetach": 0.29054845828552733,
         "pcbStddevWired": 0.28942773208148764,
+        "port": "일체형",
         "publicReleaseAt": "2026-06-11T02:01:00.000Z",
         "sensor": "paw3333",
         "slamClick": false,
@@ -37158,7 +38630,7 @@
         "ko": "지울브스",
         "en": "G-Wolves"
       },
-      "priceKrw": 177400,
+      "priceKrw": 174100,
       "status": "reviewed",
       "saleStatus": "FOR_SALE",
       "aliUrl": null,
@@ -37243,7 +38715,7 @@
       },
       "priceKrw": 99000,
       "status": "reviewed",
-      "saleStatus": "unreleased",
+      "saleStatus": "FOR_SALE",
       "aliUrl": "https://s.click.aliexpress.com/e/_c3wTAdHl",
       "image": "/images/5e72c20e-8fd6-49fa-a46b-7c76720f0f9c.avif",
       "values": {
@@ -37539,6 +39011,7 @@
       "image": "/images/3a49674d-4331-4840-a289-ff2eb6f93b75.avif",
       "values": {
         "acceleration": 50,
+        "battery": "500",
         "clickGhosting": false,
         "debounce": 4,
         "dpiMax": 16000,
@@ -37565,6 +39038,7 @@
         "sensor": "paw3389",
         "slamClick": false,
         "slamClickPrevention": false,
+        "switch": "kailhGm80",
         "weight": 62
       },
       "firstSeenAt": null,
@@ -37651,11 +39125,13 @@
       "status": "proposed",
       "saleStatus": "FOR_SALE",
       "aliUrl": null,
-      "image": null,
+      "image": "/images/da136d2b-250b-4984-95bf-555b94c58697.avif",
       "values": {
         "acceleration": 50,
         "dpiMax": 30000,
+        "encoder": "ttcGold",
         "height": 37,
+        "holeBody": "yes",
         "housingMouse": [
           "대칭"
         ],
@@ -37664,9 +39140,12 @@
         "maxPollingRate": "8000",
         "maxWidth": 61,
         "mouseConnection": "유무선",
+        "mouseMcu": "nordicnrf52840",
         "port": "usbTypeC",
+        "sensor": "paw3950",
         "sensorLodMode": "options",
-        "sensorLodOptions": "1.0, 2.0 mm",
+        "sensorLodOptions": "0.7, 1.0, 2.0 mm",
+        "switch": "huanoTransparentBlueShellPinkDot",
         "weight": 28.4
       },
       "firstSeenAt": null,
@@ -37685,6 +39164,8 @@
       "aliUrl": "https://s.click.aliexpress.com/e/_oEPD2UK",
       "image": "/images/2978ec2b-3484-45ff-9e7e-865dacc5b500.avif",
       "values": {
+        "acceleration": 50,
+        "battery": "450",
         "clickGhosting": false,
         "debounce": 10,
         "dpiMax": 19000,
@@ -37722,20 +39203,30 @@
         "ko": "펄사",
         "en": "Pulsar"
       },
-      "priceKrw": 174600,
+      "priceKrw": 171400,
       "status": "proposed",
       "saleStatus": "FOR_SALE",
       "aliUrl": null,
-      "image": null,
+      "image": "/images/d47039c6-a75d-4b55-89ef-8fc95e7b7f36.avif",
       "values": {
         "acceleration": 50,
+        "battery": "500",
         "dpiMax": 32000,
         "dpiStep": 50,
+        "encoder": "pulsarBlue",
+        "height": 43,
         "housingMouse": [
           "비대칭"
         ],
         "ips": 750,
-        "sensor": "xs1"
+        "length": 122,
+        "maxPollingRate": "8000",
+        "maxWidth": 66,
+        "mouseConnection": "유무선",
+        "port": "usbTypeC",
+        "sensor": "xs1",
+        "switch": "pulsarOptical",
+        "weight": 65
       },
       "firstSeenAt": null,
       "testedAt": null
@@ -37747,11 +39238,11 @@
         "ko": "VGN",
         "en": "VGN"
       },
-      "priceKrw": 58100,
+      "priceKrw": 57000,
       "status": "proposed",
       "saleStatus": "FOR_SALE",
       "aliUrl": null,
-      "image": null,
+      "image": "/images/b5ce7b32-aa79-444b-92b4-760d09fad0b9.avif",
       "values": {
         "acceleration": 50,
         "battery": "500",
@@ -37791,10 +39282,13 @@
           "대칭"
         ],
         "ips": 750,
+        "maxPollingRate": "8000",
+        "mouseConnection": "유무선",
         "mouseMcu": "nordicnrf54l15",
         "sensor": "paw3950",
         "sensorLodMode": "options",
-        "sensorLodOptions": "0.7, 1.0, 2.0 mm"
+        "sensorLodOptions": "0.7, 1.0, 2.0 mm",
+        "weight": 55
       },
       "firstSeenAt": null,
       "testedAt": null
@@ -38052,42 +39546,6 @@
       "testedAt": null
     },
     {
-      "id": "f90ac39a-d094-41e9-907f-2e97bfe9f596",
-      "name": "VT2 RT V3",
-      "manufacturer": {
-        "ko": "라푸",
-        "en": "RAPOO"
-      },
-      "priceKrw": null,
-      "status": "testing",
-      "saleStatus": "unreleased",
-      "aliUrl": null,
-      "image": null,
-      "values": {
-        "acceleration": 60,
-        "battery": "800",
-        "dpiMax": 60000,
-        "dpiStep": 1,
-        "encoder": "raeshaOpticalDustproofEncoder",
-        "holeBody": "no",
-        "housingMouse": [
-          "대칭"
-        ],
-        "ips": 750,
-        "maxPollingRate": "8000",
-        "mouseConnection": "유무선",
-        "mouseMcu": "Nordic nRF54LM20A",
-        "port": "usbTypeC",
-        "sensor": "paw3955ultimate",
-        "sensorLodMode": "range",
-        "sensorLodOptions": "0.7~1.7 mm (11 steps)",
-        "sideSwitch": "huanoMicroSwitch",
-        "wheelSwitch": "2핀택트"
-      },
-      "firstSeenAt": "2026-11-16T19:13:21.419Z",
-      "testedAt": null
-    },
-    {
       "id": "f94277b7-3c85-438b-a4b4-66a9d75a9c30",
       "name": "Basilisk X Hyperspeed",
       "manufacturer": {
@@ -38150,7 +39608,9 @@
       "image": "/images/d872139c-637e-46d9-bdf2-5b695056fed2.avif",
       "values": {
         "acceleration": 50,
+        "battery": "500",
         "dpiMax": 30000,
+        "encoder": "fSwitchE10",
         "height": 39.1,
         "housingMouse": [
           "대칭"
@@ -38159,10 +39619,13 @@
         "length": 123.7,
         "maxPollingRate": "8000",
         "maxWidth": 64.6,
+        "mouseConnection": "유무선",
         "mouseMcu": "nordicnrf52840",
+        "port": "usbTypeC",
         "sensor": "paw3395ultra",
         "sensorLodMode": "options",
         "sensorLodOptions": "1.0, 2.0 mm",
+        "switch": "huanoIceBerryPinkDot",
         "weight": 44
       },
       "firstSeenAt": null,
@@ -38243,8 +39706,28 @@
       "status": "proposed",
       "saleStatus": "FOR_SALE",
       "aliUrl": null,
-      "image": null,
-      "values": {},
+      "image": "/images/547b058d-772d-441f-8e2c-412630e637af.avif",
+      "values": {
+        "acceleration": 50,
+        "dpiMax": 30000,
+        "height": 31,
+        "holeBody": "no",
+        "housingMouse": [
+          "대칭"
+        ],
+        "ips": 750,
+        "length": 75,
+        "maxPollingRate": "8000",
+        "maxWidth": 61,
+        "mouseConnection": "유무선",
+        "mouseMcu": "nordicnrf52840",
+        "port": "usbTypeC",
+        "sensor": "paw3950",
+        "sensorLodMode": "options",
+        "sensorLodOptions": "0.7, 1.0, 2.0 mm",
+        "switch": "spdt",
+        "weight": 22.4
+      },
       "firstSeenAt": null,
       "testedAt": null
     },
@@ -38262,6 +39745,7 @@
       "image": "/images/015f8de6-7eec-439f-b8ef-a8fb460533dd.avif",
       "values": {
         "acceleration": 50,
+        "battery": "250",
         "clickGhosting": false,
         "detachAvgWireless": 20.5,
         "detachStddevWireless": 0.08,
@@ -38293,6 +39777,7 @@
         "sensorLodOptions": "1.0, 2.0 mm",
         "slamClick": false,
         "slamClickPrevention": false,
+        "switch": "omronD2fcF7n20m",
         "weight": 31
       },
       "firstSeenAt": null,
@@ -38373,7 +39858,7 @@
       },
       "priceKrw": 249000,
       "status": "reviewed",
-      "saleStatus": "unreleased",
+      "saleStatus": "FOR_SALE",
       "aliUrl": null,
       "image": "/images/34397d98-63dd-4054-9a4c-3d2769d91e5d.avif",
       "values": {
@@ -38448,12 +39933,21 @@
         "dpiMax": 60000,
         "dpiStep": 1,
         "encoder": "optical",
+        "height": 40,
+        "housingMouse": [
+          "대칭"
+        ],
         "ips": 750,
+        "length": 127,
+        "maxPollingRate": "8000",
+        "maxWidth": 64,
+        "mouseConnection": "유무선",
         "mouseMcu": "nordicnrf54lm20",
         "sensor": "paw3955ultimate",
         "sensorLodMode": "range",
         "sensorLodOptions": "0.7~1.7 mm (11 steps)",
-        "switch": "rapooOptical"
+        "switch": "rapooOptical",
+        "weight": 55
       },
       "firstSeenAt": null,
       "testedAt": null
@@ -38469,7 +39963,7 @@
       "status": "proposed",
       "saleStatus": "FOR_SALE",
       "aliUrl": null,
-      "image": null,
+      "image": "/images/4c77891a-b7c5-4995-8dd5-cd2175361203.avif",
       "values": {
         "acceleration": 50,
         "battery": "800",
@@ -38591,18 +40085,24 @@
         "ko": "어택샤크",
         "en": "AttackShark"
       },
-      "priceKrw": 125600,
+      "priceKrw": 123300,
       "status": "proposed",
       "saleStatus": "FOR_SALE",
       "aliUrl": null,
-      "image": null,
+      "image": "/images/338bede0-3aac-4d5f-a108-3cb3a55496f1.avif",
       "values": {
         "acceleration": 50,
         "battery": "500",
         "dpiMax": 42000,
         "dpiStep": 50,
+        "height": 40,
+        "housingMouse": [
+          "대칭"
+        ],
         "ips": 750,
+        "length": 128,
         "maxPollingRate": "8000",
+        "maxWidth": 64,
         "mouseConnection": "유무선",
         "mouseMaterial": [
           "COMPOSITE"
@@ -38618,13 +40118,13 @@
     },
     {
       "id": "fef1bc1d-94d1-421a-b26e-80b100bb58e1",
-      "name": "blade",
+      "name": "Blade II",
       "manufacturer": {
         "ko": "제로마우스",
         "en": "zeromouse"
       },
       "priceKrw": null,
-      "status": "purchased",
+      "status": "arrived",
       "saleStatus": "FOR_SALE",
       "aliUrl": null,
       "image": "/images/f27c1935-d579-4430-8490-5e1844470575.avif",
@@ -38661,15 +40161,21 @@
         "ko": "레오보그",
         "en": "LEOBOG"
       },
-      "priceKrw": 15900,
+      "priceKrw": 15600,
       "status": "proposed",
       "saleStatus": "FOR_SALE",
       "aliUrl": null,
-      "image": null,
+      "image": "/images/151cd7ec-6d5e-491a-b352-6d076e328afa.avif",
       "values": {
         "battery": "500",
         "dpiMax": 32000,
+        "height": 42.2,
+        "housingMouse": [
+          "대칭"
+        ],
+        "length": 122.5,
         "maxPollingRate": "1000",
+        "maxWidth": 65.9,
         "mouseConnection": "유무선",
         "port": "usbTypeC",
         "switch": "omron100m",
@@ -38787,12 +40293,16 @@
       "status": "unreleased",
       "saleStatus": "unreleased",
       "aliUrl": null,
-      "image": null,
+      "image": "/images/3ea33f41-03fc-421c-be61-43c8f7595ae3.avif",
       "values": {
-        "acceleration": 70,
+        "acceleration": 60,
+        "battery": "300",
         "dpiMax": 50000,
         "dpiStep": 1,
         "encoder": "raeshaOptical",
+        "housingMouse": [
+          "대칭"
+        ],
         "ips": 800,
         "maxPollingRate": "8000",
         "mouseConnection": "유무선",
@@ -38800,7 +40310,10 @@
           "MAGNESIUM_ALLOY"
         ],
         "mouseMcu": "nordicnrf54lm20",
-        "sensorLodMode": "options",
+        "port": "usbTypeC",
+        "sensor": "paw3955hs",
+        "sensorLodMode": "range",
+        "sensorLodOptions": "0.7~1.7 mm (0.1 mm step)",
         "switch": "omronOptical"
       },
       "firstSeenAt": null,

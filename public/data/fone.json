@@ -789,10 +789,10 @@
         "ko": "NiceHCK",
         "en": "NiceHCK"
       },
-      "priceKrw": 17500,
+      "priceKrw": 17100,
       "status": "proposed",
       "saleStatus": "FOR_SALE",
-      "aliUrl": null,
+      "aliUrl": "https://s.click.aliexpress.com/e/_c4Nz6ZU1",
       "image": "/images/32cbfe42-d95e-4042-8d54-7742263eb899.avif",
       "values": {
         "earphoneAnc": false,
@@ -807,6 +807,10 @@
         "earphoneMicrophone": [
           "WITH_MIC",
           "WITHOUT_MIC"
+        ],
+        "earphoneSensitivityDbSplMw": 119,
+        "earphoneShellMaterial": [
+          "POLYMER"
         ],
         "earphoneSourceConnector": [
           "PLUG_35MM",
@@ -824,7 +828,7 @@
         "ko": "Jabra",
         "en": "Jabra"
       },
-      "priceKrw": 376200,
+      "priceKrw": 369400,
       "status": "proposed",
       "saleStatus": "FOR_SALE",
       "aliUrl": null,
@@ -836,6 +840,9 @@
         "earphoneDriverDiameter": "10mm",
         "earphoneMicrophone": [
           "WITH_MIC"
+        ],
+        "earphoneShellMaterial": [
+          "POLYMER"
         ],
         "earphoneWearType": "UNDER_EAR",
         "earphoneWeightG": 5.7
@@ -850,16 +857,17 @@
         "ko": "Final Audio",
         "en": "Final Audio"
       },
-      "priceKrw": 173300,
+      "priceKrw": 170200,
       "status": "reviewed",
       "saleStatus": "FOR_SALE",
       "aliUrl": null,
       "image": "/images/73d4361f-8e14-46f3-9554-38ad04501fc2.avif",
       "values": {
         "earphoneAnc": true,
-        "earphoneChannelBalance": 87.325,
+        "earphoneChannelBalance": 88.93,
         "earphoneConnection": "WIRELESS",
         "earphoneDriverConfiguration": "1DD",
+        "earphoneDriverDiameter": "10mm",
         "earphoneFrSignature": "차분한 저음형",
         "earphoneFrTrebleRisk": "보통",
         "earphoneMicrophone": [
@@ -891,13 +899,16 @@
         "en": "ooopusX"
       },
       "priceKrw": 37700,
-      "status": "arrived",
+      "status": "testing",
       "saleStatus": "FOR_SALE",
       "aliUrl": null,
-      "image": null,
+      "image": "/images/77b1420e-22d6-48df-b9b8-1245d297d0ab.avif",
       "values": {
         "earphoneAnc": false,
         "earphoneCable": "2-pin 분리형, 3.5mm",
+        "earphoneCableConnector": [
+          "TWO_PIN_078"
+        ],
         "earphoneConnection": "WIRED",
         "earphoneDriverConfiguration": "2DD+4BA",
         "earphoneDriverDiameter": "10mm+8mm DD + 4BA",
@@ -919,7 +930,7 @@
         "ko": "아즈라",
         "en": "AZLA"
       },
-      "priceKrw": 26700,
+      "priceKrw": 26300,
       "status": "reviewed",
       "saleStatus": "FOR_SALE",
       "aliUrl": null,
@@ -930,7 +941,7 @@
         "earphoneCableConnector": [
           "FIXED_CABLE"
         ],
-        "earphoneChannelBalance": 54.202,
+        "earphoneChannelBalance": 59.13,
         "earphoneConnection": "WIRED",
         "earphoneDriverConfiguration": "1DD",
         "earphoneDriverDiameter": "8mm",
@@ -964,6 +975,22 @@
       "testedAt": null
     },
     {
+      "id": "05d3c14b-b5a2-47b8-81c0-e47b492a5412",
+      "name": "ZS10 Pro",
+      "manufacturer": {
+        "ko": "KZ",
+        "en": "KZ"
+      },
+      "priceKrw": 34300,
+      "status": "proposed",
+      "saleStatus": "FOR_SALE",
+      "aliUrl": null,
+      "image": null,
+      "values": {},
+      "firstSeenAt": "2026-12-11T16:26:09.676Z",
+      "testedAt": null
+    },
+    {
       "id": "06b50fbf-e317-4e2a-9d75-22a5d98577c2",
       "name": "CHU III",
       "manufacturer": {
@@ -974,7 +1001,7 @@
       "status": "testing",
       "saleStatus": "FOR_SALE",
       "aliUrl": null,
-      "image": null,
+      "image": "/images/f2c9cc5e-6a0f-4321-8c35-74165fa7f73f.avif",
       "values": {
         "earphoneAnc": false,
         "earphoneCable": "0.78mm 2-pin 분리형, 3.5mm 싱글엔드",
@@ -1012,7 +1039,28 @@
       "saleStatus": "FOR_SALE",
       "aliUrl": null,
       "image": "/images/e60ba766-434b-449a-8713-b3bcb102f41c.avif",
-      "values": {},
+      "values": {
+        "earphoneAnc": false,
+        "earphoneCable": "1.2m silver-plated OFC, qdc 2-pin (0.78mm), 3-in-1 multi-plug (3.5/2.5/4.4mm); extra inline-mic 3.5mm cable and USB-C DAC cable included",
+        "earphoneCableConnector": [
+          "TWO_PIN_078"
+        ],
+        "earphoneConnection": "WIRED",
+        "earphoneDriverConfiguration": "1DD+1BA",
+        "earphoneImpedanceOhm": 18,
+        "earphoneMicrophone": [
+          "WITH_MIC"
+        ],
+        "earphoneSensitivityDbSplMw": 100,
+        "earphoneShellMaterial": [
+          "POLYMER"
+        ],
+        "earphoneSourceConnector": [
+          "PLUG_25MM",
+          "PLUG_35MM",
+          "PLUG_44MM"
+        ]
+      },
       "firstSeenAt": "2026-11-23T20:50:02.736Z",
       "testedAt": null
     },
@@ -1037,6 +1085,7 @@
         "earphoneChannelBalance": 97.282,
         "earphoneConnection": "WIRED",
         "earphoneDriverConfiguration": "2DD+4BA",
+        "earphoneDriverDiameter": "2x10mm+4BA",
         "earphoneFrSignature": "균형형",
         "earphoneFrTrebleRisk": "주의",
         "earphoneImpedanceOhm": 14.8,
@@ -1166,21 +1215,25 @@
         "ko": "RAPTGO",
         "en": "RAPTGO"
       },
-      "priceKrw": 213600,
+      "priceKrw": 209800,
       "status": "proposed",
       "saleStatus": "FOR_SALE",
       "aliUrl": null,
       "image": "/images/8be67c25-e3f2-4567-b705-e96725f2d567.avif",
       "values": {
+        "earphoneAnc": false,
         "earphoneCable": "1.2m pure-copper detachable cable, 0.78mm 2-pin to right-angle 3.5mm",
         "earphoneCableConnector": [
           "TWO_PIN_078"
         ],
         "earphoneConnection": "WIRED",
         "earphoneDriverConfiguration": "2DD+2BA+1PZT",
+        "earphoneDriverDiameter": "2x10mm+2BA+PZT",
+        "earphoneImpedanceOhm": 17,
         "earphoneMicrophone": [
           "WITHOUT_MIC"
         ],
+        "earphoneSensitivityDbSplMw": 105,
         "earphoneShellMaterial": [
           "METAL"
         ],
@@ -1216,6 +1269,7 @@
         "earphoneDriverDiameter": "10mm LCP+PU dynamic driver",
         "earphoneFrSignature": "균형형",
         "earphoneFrTrebleRisk": "높음",
+        "earphoneImpedanceOhm": 32,
         "earphoneMicrophone": [
           "WITH_MIC"
         ],
@@ -1244,7 +1298,7 @@
         "ko": "CrinEar",
         "en": "CrinEar"
       },
-      "priceKrw": 470200,
+      "priceKrw": 461700,
       "status": "reviewed",
       "saleStatus": "FOR_SALE",
       "aliUrl": "https://s.click.aliexpress.com/e/_c3EeN12B",
@@ -1331,12 +1385,13 @@
         "earphoneCableConnector": [
           "TWO_PIN_078"
         ],
-        "earphoneChannelBalance": 76.55,
+        "earphoneChannelBalance": 83.93,
         "earphoneConnection": "WIRED",
         "earphoneDriverConfiguration": "1DD",
         "earphoneDriverDiameter": "10mm",
         "earphoneFrSignature": "보컬 강조형",
         "earphoneFrTrebleRisk": "주의",
+        "earphoneImpedanceOhm": 32,
         "earphoneMicrophone": [
           "WITH_MIC"
         ],
@@ -1351,8 +1406,9 @@
         "earphoneValorantFrMatch": 91.927,
         "earphoneValorantPostAutoeqScore": 94.959,
         "earphoneWearType": "OVER_EAR",
+        "earphoneWeightG": 3.9,
         "eyejokerRating": "MILD_RECOMMENDATION",
-        "overallRatingEarphone": "TIER_2",
+        "overallRatingEarphone": "TIER_1",
         "publicReleaseAt": "2026-07-17T15:00:00.000Z"
       },
       "firstSeenAt": null,
@@ -1375,9 +1431,11 @@
         "earphoneConnection": "WIRELESS",
         "earphoneDriverConfiguration": "1DD",
         "earphoneDriverDiameter": "9mm",
+        "earphoneImpedanceOhm": 16,
         "earphoneMicrophone": [
           "WITH_MIC"
         ],
+        "earphoneSensitivityDbSplMw": 107,
         "earphoneWearType": "UNDER_EAR"
       },
       "firstSeenAt": null,
@@ -1401,7 +1459,7 @@
         "earphoneCableConnector": [
           "TWO_PIN_078"
         ],
-        "earphoneChannelBalance": 68.153,
+        "earphoneChannelBalance": 78.153,
         "earphoneComfort": "A",
         "earphoneConnection": "WIRED",
         "earphoneDriverConfiguration": "1DD",
@@ -1427,7 +1485,7 @@
         "earphoneValorantPostAutoeqScore": 78.551,
         "earphoneWearType": "OVER_EAR",
         "eyejokerRating": "NO_RECOMMENDATION",
-        "overallRatingEarphone": "TIER_3",
+        "overallRatingEarphone": "TIER_2",
         "publicReleaseAt": "2026-07-01T15:00:00.000Z"
       },
       "firstSeenAt": null,
@@ -1466,7 +1524,8 @@
           "PLUG_44MM",
           "PLUG_25MM"
         ],
-        "earphoneWearType": "OVER_EAR"
+        "earphoneWearType": "OVER_EAR",
+        "earphoneWeightG": 5
       },
       "firstSeenAt": null,
       "testedAt": null
@@ -1489,7 +1548,7 @@
         "earphoneCableConnector": [
           "FIXED_CABLE"
         ],
-        "earphoneChannelBalance": 64.225,
+        "earphoneChannelBalance": 74.225,
         "earphoneComfort": "S",
         "earphoneConnection": "WIRED",
         "earphoneDriverConfiguration": "1BA",
@@ -1513,7 +1572,7 @@
         "earphoneWearType": "UNDER_EAR",
         "earphoneWeightG": 2.5,
         "eyejokerRating": "MILD_RECOMMENDATION",
-        "overallRatingEarphone": "TIER_3",
+        "overallRatingEarphone": "TIER_2",
         "publicReleaseAt": "2026-06-22T19:21:11.000Z"
       },
       "firstSeenAt": null,
@@ -1551,6 +1610,10 @@
         "earphoneOverwatchFrTags": "저역 비중 높음",
         "earphoneOverwatchPostAutoeqScore": 100,
         "earphoneSensitivityDbSplMw": 102,
+        "earphoneShellMaterial": [
+          "POLYMER",
+          "METAL"
+        ],
         "earphoneSourceConnector": [
           "USB_C_DAC"
         ],
@@ -1571,7 +1634,7 @@
         "ko": "Bose",
         "en": "Bose"
       },
-      "priceKrw": 401700,
+      "priceKrw": 394500,
       "status": "proposed",
       "saleStatus": "FOR_SALE",
       "aliUrl": null,
@@ -1598,7 +1661,7 @@
         "ko": "BLON",
         "en": "BLON"
       },
-      "priceKrw": 53700,
+      "priceKrw": 52800,
       "status": "proposed",
       "saleStatus": "FOR_SALE",
       "aliUrl": null,
@@ -1635,7 +1698,7 @@
         "ko": "에이수스",
         "en": "ASUS"
       },
-      "priceKrw": 147800,
+      "priceKrw": 145100,
       "status": "arrived",
       "saleStatus": "FOR_SALE",
       "aliUrl": null,
@@ -1649,7 +1712,8 @@
         "earphoneMicrophone": [
           "WITH_MIC"
         ],
-        "earphoneWearType": "UNDER_EAR"
+        "earphoneWearType": "UNDER_EAR",
+        "earphoneWeightG": 5.5
       },
       "firstSeenAt": null,
       "testedAt": null
@@ -1686,6 +1750,7 @@
         "earphoneOverwatchFrMatch": 78.955,
         "earphoneOverwatchFrTags": "저역 마스킹 주의",
         "earphoneOverwatchPostAutoeqScore": 100,
+        "earphoneSensitivityDbSplMw": 113.5,
         "earphoneShellMaterial": [
           "POLYMER"
         ],
@@ -1710,10 +1775,10 @@
         "ko": "Yincrow",
         "en": "Yincrow"
       },
-      "priceKrw": 13400,
+      "priceKrw": 13200,
       "status": "proposed",
       "saleStatus": "FOR_SALE",
-      "aliUrl": null,
+      "aliUrl": "https://s.click.aliexpress.com/e/_c4spCqq1",
       "image": "/images/8266c6cd-c55c-400d-9b80-4b67f942293d.avif",
       "values": {
         "earphoneAnc": false,
@@ -1728,6 +1793,9 @@
         "earphoneMicrophone": [
           "WITH_MIC",
           "WITHOUT_MIC"
+        ],
+        "earphoneShellMaterial": [
+          "POLYMER"
         ],
         "earphoneSourceConnector": [
           "PLUG_35MM"
@@ -1744,7 +1812,7 @@
         "ko": "ZiiGaat",
         "en": "ZiiGaat"
       },
-      "priceKrw": 374900,
+      "priceKrw": 368100,
       "status": "proposed",
       "saleStatus": "FOR_SALE",
       "aliUrl": "https://s.click.aliexpress.com/e/_c4KfANBp",
@@ -1758,6 +1826,7 @@
         "earphoneConnection": "WIRED",
         "earphoneDriverConfiguration": "2DD+2BA",
         "earphoneDriverDiameter": "2DD + 2BA",
+        "earphoneImpedanceOhm": 12,
         "earphoneMicrophone": [
           "WITHOUT_MIC"
         ],
@@ -1783,9 +1852,14 @@
       "priceKrw": null,
       "status": "proposed",
       "saleStatus": "FOR_SALE",
-      "aliUrl": null,
-      "image": null,
-      "values": {},
+      "aliUrl": "https://s.click.aliexpress.com/e/_c3TznCZr",
+      "image": "/images/f9d5a7d8-d432-41df-b1b4-d5257c283f84.avif",
+      "values": {
+        "earphoneCable": "OFC 2-strand twisted cable, clear PVC jacket, angled 3.5mm plug",
+        "earphoneMicrophone": [
+          "WITHOUT_MIC"
+        ]
+      },
       "firstSeenAt": "2026-11-16T19:13:21.419Z",
       "testedAt": null
     },
@@ -1807,7 +1881,7 @@
         "earphoneCableConnector": [
           "TWO_PIN_078"
         ],
-        "earphoneChannelBalance": 32.105,
+        "earphoneChannelBalance": 35.024,
         "earphoneComfort": "B",
         "earphoneConnection": "WIRED",
         "earphoneDriverConfiguration": "1DD+1BA",
@@ -1821,6 +1895,7 @@
         "earphoneOverwatchFrMatch": 72.932,
         "earphoneOverwatchFrTags": "저역 비중 높음 · 좌우 밸런스 주의",
         "earphoneOverwatchPostAutoeqScore": 79.682,
+        "earphoneSensitivityDbSplMw": 106,
         "earphoneShellMaterial": [
           "POLYMER"
         ],
@@ -1831,6 +1906,7 @@
         "earphoneValorantFrTags": "좌우 밸런스 주의",
         "earphoneValorantPostAutoeqScore": 48,
         "earphoneWearType": "OVER_EAR",
+        "earphoneWeightG": 4.3,
         "eyejokerRating": "NO_RECOMMENDATION",
         "overallRatingEarphone": "TIER_4",
         "publicReleaseAt": "2026-06-22T19:21:11.000Z"
@@ -1863,12 +1939,16 @@
         "earphoneDriverDiameter": "10mm DD",
         "earphoneFrSignature": "저음 강조형",
         "earphoneFrTrebleRisk": "보통",
+        "earphoneImpedanceOhm": 29,
         "earphoneMicrophone": [
           "WITH_MIC"
         ],
         "earphoneOverwatchFrMatch": 75.15,
         "earphoneOverwatchFrTags": "저역 마스킹 주의",
         "earphoneOverwatchPostAutoeqScore": 100,
+        "earphoneShellMaterial": [
+          "METAL"
+        ],
         "earphoneSourceConnector": [
           "USB_C_DAC"
         ],
@@ -1896,16 +1976,19 @@
       "aliUrl": null,
       "image": "/images/2ee33fde-09d5-416b-960a-c519dd772af2.avif",
       "values": {
+        "earphoneAnc": false,
         "earphoneCable": "1.2m 4-strand high-purity OFC detachable cable, 0.78mm 2-pin to 3.5mm SE",
         "earphoneCableConnector": [
           "TWO_PIN_078"
         ],
-        "earphoneChannelBalance": 43.369,
+        "earphoneChannelBalance": 47.312,
         "earphoneComfort": "A",
         "earphoneConnection": "WIRED",
         "earphoneDriverConfiguration": "1DD",
+        "earphoneDriverDiameter": "10mm",
         "earphoneFrSignature": "선명한 저음형",
         "earphoneFrTrebleRisk": "높음",
+        "earphoneImpedanceOhm": 16,
         "earphoneMicrophone": [
           "WITHOUT_MIC"
         ],
@@ -1914,6 +1997,7 @@
         "earphoneOverwatchFrMatch": 64.198,
         "earphoneOverwatchFrTags": "저역 마스킹 주의",
         "earphoneOverwatchPostAutoeqScore": 94.525,
+        "earphoneSensitivityDbSplMw": 106,
         "earphoneShellMaterial": [
           "METAL"
         ],
@@ -1944,7 +2028,17 @@
       "aliUrl": null,
       "image": "/images/b2778550-5c61-4547-a4a5-b4c83af58196.avif",
       "values": {
-        "earphoneAnc": false
+        "earphoneAnc": false,
+        "earphoneCable": "1.2m, 3.5mm 3-pole jack plug, MMCX (Sennheiser recessed) connectors",
+        "earphoneCableConnector": [
+          "MMCX"
+        ],
+        "earphoneMicrophone": [
+          "WITHOUT_MIC"
+        ],
+        "earphoneSourceConnector": [
+          "PLUG_35MM"
+        ]
       },
       "firstSeenAt": "2026-11-16T19:13:21.419Z",
       "testedAt": null
@@ -1956,7 +2050,7 @@
         "ko": "TANCHJIM",
         "en": "TANCHJIM"
       },
-      "priceKrw": 47000,
+      "priceKrw": 46200,
       "status": "proposed",
       "saleStatus": "DISCONTINUED",
       "aliUrl": "https://s.click.aliexpress.com/e/_c4akkTBr",
@@ -1993,7 +2087,7 @@
         "ko": "레이저",
         "en": "RAZER"
       },
-      "priceKrw": 268700,
+      "priceKrw": 263800,
       "status": "proposed",
       "saleStatus": "FOR_SALE",
       "aliUrl": null,
@@ -2010,7 +2104,8 @@
         "earphoneShellMaterial": [
           "POLYMER"
         ],
-        "earphoneWearType": "UNDER_EAR"
+        "earphoneWearType": "UNDER_EAR",
+        "earphoneWeightG": 6
       },
       "firstSeenAt": null,
       "testedAt": null
@@ -2037,6 +2132,7 @@
         "earphoneComfort": "B",
         "earphoneConnection": "WIRED",
         "earphoneDriverConfiguration": "1DD",
+        "earphoneDriverDiameter": "10mm",
         "earphoneFrSignature": "따뜻한 균형형",
         "earphoneFrTrebleRisk": "보통",
         "earphoneImpedanceOhm": 16,
@@ -2074,11 +2170,14 @@
       "status": "reviewed",
       "saleStatus": "FOR_SALE",
       "aliUrl": null,
-      "image": null,
+      "image": "/images/fdae8fde-2075-4a3c-afcf-248b63e192df.avif",
       "values": {
         "earphoneAnc": false,
         "earphoneCable": "플랫 케이블, 3.5mm Silver Plated Plug",
-        "earphoneChannelBalance": 13.854,
+        "earphoneCableConnector": [
+          "FIXED_CABLE"
+        ],
+        "earphoneChannelBalance": 15.114,
         "earphoneConnection": "WIRED",
         "earphoneFrSignature": "강한 V자형",
         "earphoneFrTrebleRisk": "높음",
@@ -2112,7 +2211,7 @@
         "ko": "JBL",
         "en": "JBL"
       },
-      "priceKrw": 403000,
+      "priceKrw": 395700,
       "status": "arrived",
       "saleStatus": "FOR_SALE",
       "aliUrl": null,
@@ -2122,13 +2221,16 @@
         "earphoneConnection": "WIRELESS",
         "earphoneDriverConfiguration": "Hybrid dual-driver",
         "earphoneDriverDiameter": "10.2mm DD + BA",
+        "earphoneImpedanceOhm": 32,
         "earphoneMicrophone": [
           "WITH_MIC"
         ],
+        "earphoneSensitivityDbSplMw": 104,
         "earphoneShellMaterial": [
           "POLYMER"
         ],
-        "earphoneWearType": "UNDER_EAR"
+        "earphoneWearType": "UNDER_EAR",
+        "earphoneWeightG": 5.6
       },
       "firstSeenAt": null,
       "testedAt": null
@@ -2189,7 +2291,7 @@
         "ko": "탕주",
         "en": "TANGZU"
       },
-      "priceKrw": 106100,
+      "priceKrw": 104200,
       "status": "proposed",
       "saleStatus": "FOR_SALE",
       "aliUrl": null,
@@ -2225,8 +2327,8 @@
         "ko": "TANCHJIM",
         "en": "TANCHJIM"
       },
-      "priceKrw": 15900,
-      "status": "arrived",
+      "priceKrw": 15600,
+      "status": "testing",
       "saleStatus": "FOR_SALE",
       "aliUrl": null,
       "image": "/images/b789db84-35b8-43a3-a98f-3135440ce1db.avif",
@@ -2280,6 +2382,7 @@
         "earphoneDriverDiameter": "10mm",
         "earphoneFrSignature": "차분형",
         "earphoneFrTrebleRisk": "낮음",
+        "earphoneImpedanceOhm": 16,
         "earphoneMicrophone": [
           "WITH_MIC",
           "WITHOUT_MIC"
@@ -2297,6 +2400,7 @@
         "earphoneValorantFrMatch": 88.034,
         "earphoneValorantPostAutoeqScore": 92.414,
         "earphoneWearType": "OVER_EAR",
+        "earphoneWeightG": 3.9,
         "eyejokerRating": "RECOMMENDED",
         "overallRatingEarphone": "TIER_0",
         "publicReleaseAt": "2026-07-07T11:30:00.000Z"
@@ -2312,20 +2416,29 @@
         "en": "KZ"
       },
       "priceKrw": 18500,
-      "status": "arrived",
+      "status": "testing",
       "saleStatus": "FOR_SALE",
       "aliUrl": null,
       "image": "/images/000d84a7-69fd-4b57-ad00-2baccacb04da.avif",
       "values": {
         "earphoneAnc": false,
+        "earphoneCable": "silver-plated OFC flat cable, 1.2m, 3.5mm",
+        "earphoneCableConnector": [
+          "FIXED_CABLE"
+        ],
         "earphoneConnection": "WIRED",
         "earphoneDriverConfiguration": "1DD",
+        "earphoneDriverDiameter": "6mm",
+        "earphoneImpedanceOhm": 25,
         "earphoneMicrophone": [
           "WITH_MIC",
           "WITHOUT_MIC"
         ],
         "earphoneShellMaterial": [
           "METAL"
+        ],
+        "earphoneSourceConnector": [
+          "PLUG_35MM"
         ],
         "earphoneWearType": "UNDER_EAR"
       },
@@ -2346,6 +2459,7 @@
       "image": "/images/d32efd1b-d455-4c6e-b1bf-0f889ea0989e.avif",
       "values": {
         "earphoneAnc": false,
+        "earphoneCable": "1.7m twisted cable, detachable 2-pin, 3.5mm with Y mic split",
         "earphoneChannelBalance": 96.881,
         "earphoneConnection": "WIRED",
         "earphoneDriverConfiguration": "2DD",
@@ -2362,6 +2476,9 @@
         "earphoneSensitivityDbSplMw": 108,
         "earphoneShellMaterial": [
           "POLYMER"
+        ],
+        "earphoneSourceConnector": [
+          "PLUG_35MM"
         ],
         "earphoneValorantFrMatch": 27.059,
         "earphoneValorantFrTags": "상단 대역 급감 주의 · 단서 대역 평탄화 주의",
@@ -2381,7 +2498,7 @@
         "ko": "SIVGA",
         "en": "SIVGA"
       },
-      "priceKrw": 220400,
+      "priceKrw": 216400,
       "status": "proposed",
       "saleStatus": "FOR_SALE",
       "aliUrl": null,
@@ -2472,6 +2589,7 @@
       "aliUrl": "https://s.click.aliexpress.com/e/_c42PRLkZ",
       "image": "/images/e28ae7e6-fa65-4693-a7c2-54642e006df4.avif",
       "values": {
+        "earphoneAnc": false,
         "earphoneCable": "High-purity single-crystal OFC silver-plated cable, 0.78mm 2-pin, 3.5mm or 4.4mm versions",
         "earphoneCableConnector": [
           "TWO_PIN_078"
@@ -2479,6 +2597,7 @@
         "earphoneConnection": "WIRED",
         "earphoneDriverConfiguration": "1Planar",
         "earphoneDriverDiameter": "14.5mm",
+        "earphoneImpedanceOhm": 30,
         "earphoneMicrophone": [
           "WITHOUT_MIC"
         ],
@@ -2490,7 +2609,8 @@
           "PLUG_35MM",
           "PLUG_44MM"
         ],
-        "earphoneWearType": "OVER_EAR"
+        "earphoneWearType": "OVER_EAR",
+        "earphoneWeightG": 9.5
       },
       "firstSeenAt": null,
       "testedAt": null
@@ -2502,7 +2622,7 @@
         "ko": "키위이어스",
         "en": "KiwiEars"
       },
-      "priceKrw": 159900,
+      "priceKrw": 157000,
       "status": "proposed",
       "saleStatus": "FOR_SALE",
       "aliUrl": null,
@@ -2519,6 +2639,10 @@
         "earphoneImpedanceOhm": 5,
         "earphoneMicrophone": [
           "WITHOUT_MIC"
+        ],
+        "earphoneSensitivityDbSplMw": 104,
+        "earphoneShellMaterial": [
+          "POLYMER"
         ],
         "earphoneSourceConnector": [
           "PLUG_35MM"
@@ -2549,6 +2673,7 @@
         "earphoneChannelBalance": 97.162,
         "earphoneConnection": "WIRED",
         "earphoneDriverConfiguration": "1DD",
+        "earphoneDriverDiameter": "10mm",
         "earphoneFrSignature": "균형형",
         "earphoneFrTrebleRisk": "주의",
         "earphoneImpedanceOhm": 33,
@@ -2625,12 +2750,15 @@
       "aliUrl": null,
       "image": "/images/c9366d90-2320-46df-9504-bed1b98951f0.avif",
       "values": {
+        "earphoneAnc": false,
         "earphoneCable": "3-in-1 modular cable: single-crystal copper + silver-plated single-crystal copper core with silver foil outer layer; 0.78mm 2-pin; 3.5/4.4/2.5mm plugs",
         "earphoneCableConnector": [
           "TWO_PIN_078"
         ],
         "earphoneConnection": "WIRED",
         "earphoneDriverConfiguration": "1Planar",
+        "earphoneDriverDiameter": "14.2mm",
+        "earphoneImpedanceOhm": 14.8,
         "earphoneMicrophone": [
           "WITHOUT_MIC"
         ],
@@ -2654,7 +2782,7 @@
         "ko": "Huawei",
         "en": "Huawei"
       },
-      "priceKrw": 291400,
+      "priceKrw": 285900,
       "status": "proposed",
       "saleStatus": "FOR_SALE",
       "aliUrl": null,
@@ -2666,6 +2794,9 @@
         "earphoneDriverDiameter": "11mm DD + micro planar",
         "earphoneMicrophone": [
           "WITH_MIC"
+        ],
+        "earphoneShellMaterial": [
+          "POLYMER"
         ],
         "earphoneWearType": "UNDER_EAR",
         "earphoneWeightG": 5.5
@@ -2680,10 +2811,10 @@
         "ko": "Pula Audio",
         "en": "Pula Audio"
       },
-      "priceKrw": 26900,
+      "priceKrw": 26400,
       "status": "proposed",
       "saleStatus": "FOR_SALE",
-      "aliUrl": null,
+      "aliUrl": "https://s.click.aliexpress.com/e/_c3sive5r",
       "image": "/images/46c7865a-8093-4c91-8a78-89d007756a15.avif",
       "values": {
         "earphoneAnc": false,
@@ -2717,7 +2848,7 @@
         "ko": "소니",
         "en": "Sony"
       },
-      "priceKrw": 443400,
+      "priceKrw": 435300,
       "status": "proposed",
       "saleStatus": "FOR_SALE",
       "aliUrl": null,
@@ -2751,7 +2882,22 @@
       "saleStatus": "FOR_SALE",
       "aliUrl": null,
       "image": null,
-      "values": {},
+      "values": {
+        "earphoneAnc": false,
+        "earphoneCableConnector": [
+          "TWO_PIN_078"
+        ],
+        "earphoneConnection": "WIRED",
+        "earphoneDriverConfiguration": "3DD+1Planar",
+        "earphoneImpedanceOhm": 11.5,
+        "earphoneShellMaterial": [
+          "POLYMER"
+        ],
+        "earphoneSourceConnector": [
+          "PLUG_35MM",
+          "PLUG_44MM"
+        ]
+      },
       "firstSeenAt": null,
       "testedAt": null
     },
@@ -2811,7 +2957,7 @@
         "ko": "TANCHJIM",
         "en": "TANCHJIM"
       },
-      "priceKrw": 268700,
+      "priceKrw": 263800,
       "status": "proposed",
       "saleStatus": "FOR_SALE",
       "aliUrl": null,
@@ -2819,8 +2965,12 @@
       "values": {
         "earphoneAnc": false,
         "earphoneCable": "Silver-plated oxygen-free copper Litz; interchangeable 3.5mm/4.4mm/DSP-S plugs",
+        "earphoneCableConnector": [
+          "TWO_PIN_078"
+        ],
         "earphoneConnection": "WIRED",
         "earphoneDriverConfiguration": "1DD",
+        "earphoneDriverDiameter": "10mm",
         "earphoneImpedanceOhm": 16,
         "earphoneMicrophone": [
           "WITHOUT_MIC"
@@ -2845,7 +2995,7 @@
         "ko": "수월우",
         "en": "Moondrop"
       },
-      "priceKrw": 13400,
+      "priceKrw": 13200,
       "status": "arrived",
       "saleStatus": "FOR_SALE",
       "aliUrl": null,
@@ -2863,6 +3013,9 @@
         "earphoneMicrophone": [
           "WITHOUT_MIC"
         ],
+        "earphoneShellMaterial": [
+          "POLYMER"
+        ],
         "earphoneSourceConnector": [
           "PLUG_35MM"
         ],
@@ -2878,20 +3031,30 @@
         "ko": "QKZ",
         "en": "QKZ"
       },
-      "priceKrw": 52400,
+      "priceKrw": 51500,
       "status": "proposed",
       "saleStatus": "FOR_SALE",
       "aliUrl": null,
       "image": "/images/a9690e0e-ed2b-4ba1-aae0-e9dba63ecf0d.avif",
       "values": {
+        "earphoneAnc": false,
+        "earphoneCable": "4-strand OFC, 0.75mm 2-pin recessed, 3.5mm",
+        "earphoneCableConnector": [
+          "TWO_PIN_075"
+        ],
         "earphoneConnection": "WIRED",
         "earphoneDriverConfiguration": "2DD",
+        "earphoneDriverDiameter": "10mm+7.8mm",
+        "earphoneImpedanceOhm": 10,
         "earphoneMicrophone": [
           "WITH_MIC",
           "WITHOUT_MIC"
         ],
         "earphoneShellMaterial": [
           "POLYMER"
+        ],
+        "earphoneSourceConnector": [
+          "PLUG_35MM"
         ],
         "earphoneWearType": "OVER_EAR"
       },
@@ -2955,7 +3118,7 @@
         "ko": "ZiiGaat",
         "en": "ZiiGaat"
       },
-      "priceKrw": 47000,
+      "priceKrw": 46200,
       "status": "reviewed",
       "saleStatus": "FOR_SALE",
       "aliUrl": "https://s.click.aliexpress.com/e/_c3ZCdvKH",
@@ -2972,6 +3135,7 @@
         "earphoneDriverDiameter": "10mm",
         "earphoneFrSignature": "따뜻한 균형형",
         "earphoneFrTrebleRisk": "보통",
+        "earphoneImpedanceOhm": 32,
         "earphoneMicrophone": [
           "WITH_MIC",
           "WITHOUT_MIC"
@@ -2979,6 +3143,7 @@
         "earphoneOverwatchFrMatch": 76.927,
         "earphoneOverwatchFrTags": "저역 마스킹 주의",
         "earphoneOverwatchPostAutoeqScore": 100,
+        "earphoneSensitivityDbSplMw": 109,
         "earphoneShellMaterial": [
           "POLYMER"
         ],
@@ -3003,13 +3168,16 @@
         "en": "Sony"
       },
       "priceKrw": 39900,
-      "status": "arrived",
+      "status": "testing",
       "saleStatus": "FOR_SALE",
       "aliUrl": null,
       "image": "/images/14102e9a-92ae-4277-9e99-768edc1f0306.avif",
       "values": {
         "earphoneAnc": false,
         "earphoneCable": "약 1.2m Y형, 3.5mm 4극, 리모컨/마이크",
+        "earphoneCableConnector": [
+          "FIXED_CABLE"
+        ],
         "earphoneConnection": "WIRED",
         "earphoneDriverConfiguration": "1DD",
         "earphoneDriverDiameter": "12mm",
@@ -3018,6 +3186,9 @@
           "WITH_MIC"
         ],
         "earphoneSensitivityDbSplMw": 106,
+        "earphoneSourceConnector": [
+          "PLUG_35MM"
+        ],
         "earphoneWearType": "UNDER_EAR"
       },
       "firstSeenAt": null,
@@ -3030,7 +3201,7 @@
         "ko": "SIVGA",
         "en": "SIVGA"
       },
-      "priceKrw": 119600,
+      "priceKrw": 117400,
       "status": "proposed",
       "saleStatus": "FOR_SALE",
       "aliUrl": null,
@@ -3055,7 +3226,8 @@
           "PLUG_35MM",
           "PLUG_44MM"
         ],
-        "earphoneWearType": "OVER_EAR"
+        "earphoneWearType": "OVER_EAR",
+        "earphoneWeightG": 10
       },
       "firstSeenAt": null,
       "testedAt": null
@@ -3067,7 +3239,7 @@
         "ko": "Binary Acoustics",
         "en": "Binary Acoustics"
       },
-      "priceKrw": 315700,
+      "priceKrw": 310000,
       "status": "proposed",
       "saleStatus": "FOR_SALE",
       "aliUrl": null,
@@ -3081,6 +3253,7 @@
         "earphoneConnection": "WIRED",
         "earphoneDriverConfiguration": "1DD+1Passive+4BA",
         "earphoneDriverDiameter": "10mm DD + 6mm passive radiator + 4BA",
+        "earphoneImpedanceOhm": 10,
         "earphoneMicrophone": [
           "WITHOUT_MIC"
         ],
@@ -3140,24 +3313,44 @@
         "en": "COZOY"
       },
       "priceKrw": null,
-      "status": "testing",
+      "status": "reviewed",
       "saleStatus": "FOR_SALE",
       "aliUrl": null,
       "image": "/images/e978a973-b42e-4363-b557-5c17d94e8cb4.avif",
       "values": {
+        "earlyAccessAt": "2026-11-27T00:00:00.000Z",
         "earphoneAnc": false,
         "earphoneCable": "1.2m 은도금 OCC 단결정 구리",
         "earphoneCableConnector": [
           "TWO_PIN_078"
         ],
+        "earphoneChannelBalance": 95.606,
         "earphoneConnection": "WIRED",
         "earphoneDriverConfiguration": "2DD",
         "earphoneDriverDiameter": "6mm + 10mm",
+        "earphoneFrSignature": "차분형",
+        "earphoneFrTrebleRisk": "보통",
         "earphoneImpedanceOhm": 20,
-        "eyejokerRating": "ANTICIPATING"
+        "earphoneMicrophone": [
+          "WITHOUT_MIC"
+        ],
+        "earphoneOverwatchFrMatch": 94.122,
+        "earphoneOverwatchPostAutoeqScore": 100,
+        "earphoneShellMaterial": [
+          "POLYMER"
+        ],
+        "earphoneSourceConnector": [
+          "PLUG_35MM",
+          "PLUG_44MM"
+        ],
+        "earphoneValorantFrMatch": 89.388,
+        "earphoneValorantPostAutoeqScore": 81.422,
+        "eyejokerRating": "RECOMMENDED",
+        "overallRatingEarphone": "TIER_1",
+        "publicReleaseAt": "2026-12-04T00:00:00.000Z"
       },
       "firstSeenAt": null,
-      "testedAt": null
+      "testedAt": "2026-12-11T16:26:09.676Z"
     },
     {
       "id": "2f334c78-0395-45a0-9260-049bedf13aeb",
@@ -3166,8 +3359,8 @@
         "ko": "Juzear",
         "en": "Juzear"
       },
-      "priceKrw": 145100,
-      "status": "arrived",
+      "priceKrw": 142500,
+      "status": "testing",
       "saleStatus": "FOR_SALE",
       "aliUrl": null,
       "image": "/images/f734ca09-f1de-48a5-aaaa-6a01b3b8776a.avif",
@@ -3203,7 +3396,7 @@
         "ko": "7Hz",
         "en": "7Hz"
       },
-      "priceKrw": 200200,
+      "priceKrw": 196600,
       "status": "proposed",
       "saleStatus": "FOR_SALE",
       "aliUrl": null,
@@ -3227,7 +3420,8 @@
         "earphoneSourceConnector": [
           "PLUG_35MM"
         ],
-        "earphoneWearType": "OVER_EAR"
+        "earphoneWearType": "OVER_EAR",
+        "earphoneWeightG": 7.8
       },
       "firstSeenAt": null,
       "testedAt": null
@@ -3239,7 +3433,7 @@
         "ko": "DUNU",
         "en": "DUNU"
       },
-      "priceKrw": 335900,
+      "priceKrw": 329800,
       "status": "proposed",
       "saleStatus": "FOR_SALE",
       "aliUrl": null,
@@ -3258,11 +3452,15 @@
           "WITHOUT_MIC"
         ],
         "earphoneSensitivityDbSplMw": 107,
+        "earphoneShellMaterial": [
+          "POLYMER"
+        ],
         "earphoneSourceConnector": [
           "PLUG_35MM",
           "PLUG_44MM"
         ],
-        "earphoneWearType": "OVER_EAR"
+        "earphoneWearType": "OVER_EAR",
+        "earphoneWeightG": 5.6
       },
       "firstSeenAt": null,
       "testedAt": null
@@ -3274,7 +3472,7 @@
         "ko": "Nothing",
         "en": "Nothing"
       },
-      "priceKrw": 240500,
+      "priceKrw": 236100,
       "status": "proposed",
       "saleStatus": "FOR_SALE",
       "aliUrl": null,
@@ -3284,13 +3482,15 @@
         "earphoneConnection": "WIRELESS",
         "earphoneDriverConfiguration": "1DD",
         "earphoneDriverDiameter": "12mm",
+        "earphoneImpedanceOhm": 32,
         "earphoneMicrophone": [
           "WITH_MIC"
         ],
         "earphoneShellMaterial": [
           "POLYMER"
         ],
-        "earphoneWearType": "UNDER_EAR"
+        "earphoneWearType": "UNDER_EAR",
+        "earphoneWeightG": 5.2
       },
       "firstSeenAt": null,
       "testedAt": null
@@ -3302,7 +3502,7 @@
         "ko": "Denon",
         "en": "Denon"
       },
-      "priceKrw": 468900,
+      "priceKrw": 460400,
       "status": "proposed",
       "saleStatus": "FOR_SALE",
       "aliUrl": null,
@@ -3315,7 +3515,8 @@
         "earphoneMicrophone": [
           "WITH_MIC"
         ],
-        "earphoneWearType": "UNDER_EAR"
+        "earphoneWearType": "UNDER_EAR",
+        "earphoneWeightG": 8.6
       },
       "firstSeenAt": null,
       "testedAt": null
@@ -3363,6 +3564,7 @@
         "earphoneValorantFrMatch": 90.82,
         "earphoneValorantPostAutoeqScore": 98.675,
         "earphoneWearType": "OVER_EAR",
+        "earphoneWeightG": 5.99,
         "eyejokerRating": "RECOMMENDED",
         "overallRatingEarphone": "FLAWLESS",
         "publicReleaseAt": "2026-08-11T18:31:00.000Z"
@@ -3476,7 +3678,7 @@
         "ko": "DUNU",
         "en": "DUNU"
       },
-      "priceKrw": 106100,
+      "priceKrw": 104200,
       "status": "proposed",
       "saleStatus": "FOR_SALE",
       "aliUrl": "https://s.click.aliexpress.com/e/_c3ZoswOZ",
@@ -3489,6 +3691,7 @@
         ],
         "earphoneConnection": "WIRED",
         "earphoneDriverConfiguration": "1DD",
+        "earphoneDriverDiameter": "10mm",
         "earphoneImpedanceOhm": 16,
         "earphoneMicrophone": [
           "WITHOUT_MIC"
@@ -3611,7 +3814,7 @@
         "ko": "ARTTI",
         "en": "ARTTI"
       },
-      "priceKrw": 89700,
+      "priceKrw": 88100,
       "status": "proposed",
       "saleStatus": "FOR_SALE",
       "aliUrl": null,
@@ -3637,7 +3840,8 @@
           "PLUG_35MM",
           "PLUG_44MM"
         ],
-        "earphoneWearType": "OVER_EAR"
+        "earphoneWearType": "OVER_EAR",
+        "earphoneWeightG": 5
       },
       "firstSeenAt": null,
       "testedAt": null
@@ -3689,16 +3893,18 @@
       "aliUrl": null,
       "image": "/images/d8194acd-ad0e-4d5c-9637-5226e040bdb9.avif",
       "values": {
+        "earphoneAnc": false,
         "earphoneCable": "4-strand silver-plated 6N OFC, 0.78mm 2-pin, 3.5mm",
         "earphoneCableConnector": [
           "TWO_PIN_078"
         ],
-        "earphoneChannelBalance": 69.147,
+        "earphoneChannelBalance": 79.147,
         "earphoneComfort": "C",
         "earphoneConnection": "WIRED",
         "earphoneDriverConfiguration": "1DD+1Planar",
         "earphoneFrSignature": "차분한 저음형",
         "earphoneFrTrebleRisk": "주의",
+        "earphoneImpedanceOhm": 30,
         "earphoneMicrophone": [
           "WITHOUT_MIC"
         ],
@@ -3729,14 +3935,33 @@
         "ko": "Juzear",
         "en": "Juzear"
       },
-      "priceKrw": 248600,
-      "status": "arrived",
+      "priceKrw": 244100,
+      "status": "testing",
       "saleStatus": "FOR_SALE",
       "aliUrl": null,
-      "image": null,
+      "image": "/images/b0ec9c8e-7aaf-4796-8111-b85820eca541.avif",
       "values": {
+        "earphoneAnc": false,
+        "earphoneCable": "4-core 400-strand 6N OCC silver-plated copper, ballistic-fiber reinforced, dual-layer PVC jacket; 0.78mm 2-pin; modular 3.5mm/4.4mm plugs",
+        "earphoneCableConnector": [
+          "TWO_PIN_078"
+        ],
         "earphoneConnection": "WIRED",
-        "earphoneDriverConfiguration": "1DD+4BA+2 Micro Planar"
+        "earphoneDriverConfiguration": "1DD+4BA+2 Micro Planar",
+        "earphoneDriverDiameter": "10mm",
+        "earphoneImpedanceOhm": 32,
+        "earphoneMicrophone": [
+          "WITHOUT_MIC"
+        ],
+        "earphoneSensitivityDbSplMw": 113,
+        "earphoneShellMaterial": [
+          "POLYMER"
+        ],
+        "earphoneSourceConnector": [
+          "PLUG_35MM",
+          "PLUG_44MM"
+        ],
+        "earphoneWeightG": 6.4
       },
       "firstSeenAt": null,
       "testedAt": null
@@ -3755,6 +3980,10 @@
       "image": "/images/b9a92c7e-a05f-4149-ad81-034662e535c9.avif",
       "values": {
         "earphoneAnc": false,
+        "earphoneCable": "Dual-parallel silver-plated OFC cable, 0.78mm 2-pin detachable; 3.5mm or USB-C plug",
+        "earphoneCableConnector": [
+          "TWO_PIN_078"
+        ],
         "earphoneChannelBalance": 97.642,
         "earphoneComfort": "A",
         "earphoneConnection": "WIRED",
@@ -3762,6 +3991,7 @@
         "earphoneDriverDiameter": "10mm",
         "earphoneFrSignature": "차분형",
         "earphoneFrTrebleRisk": "낮음",
+        "earphoneImpedanceOhm": 43,
         "earphoneMicrophone": [
           "WITH_MIC",
           "WITHOUT_MIC"
@@ -3769,9 +3999,14 @@
         "earphoneOverwatchFrMatch": 81.165,
         "earphoneOverwatchFrTags": "저역 비중 높음",
         "earphoneOverwatchPostAutoeqScore": 100,
+        "earphoneSensitivityDbSplMw": 109,
         "earphoneShellMaterial": [
           "POLYMER",
           "METAL"
+        ],
+        "earphoneSourceConnector": [
+          "PLUG_35MM",
+          "USB_C_DAC"
         ],
         "earphoneValorantFrMatch": 88.859,
         "earphoneValorantFrTags": "상단 단서 부족",
@@ -3840,19 +4075,31 @@
         "ko": "LETSHUOER",
         "en": "LETSHUOER"
       },
-      "priceKrw": 253900,
+      "priceKrw": 249300,
       "status": "proposed",
       "saleStatus": "FOR_SALE",
       "aliUrl": null,
       "image": "/images/ccdd8453-7402-4aba-a4c0-c79e088d6e26.avif",
       "values": {
+        "earphoneAnc": false,
+        "earphoneCable": "392-strand silver-plated single-crystal copper, 0.78mm 2-pin, 2.5/3.5/4.4mm interchangeable plugs",
+        "earphoneCableConnector": [
+          "TWO_PIN_078"
+        ],
         "earphoneConnection": "WIRED",
         "earphoneDriverConfiguration": "1Planar",
+        "earphoneDriverDiameter": "14.8mm",
+        "earphoneImpedanceOhm": 16,
         "earphoneMicrophone": [
           "WITHOUT_MIC"
         ],
         "earphoneShellMaterial": [
           "METAL"
+        ],
+        "earphoneSourceConnector": [
+          "PLUG_25MM",
+          "PLUG_35MM",
+          "PLUG_44MM"
         ],
         "earphoneWearType": "OVER_EAR"
       },
@@ -3866,12 +4113,31 @@
         "ko": "7Hz",
         "en": "7Hz"
       },
-      "priceKrw": 146500,
+      "priceKrw": 143800,
       "status": "proposed",
       "saleStatus": "FOR_SALE",
       "aliUrl": null,
       "image": "/images/186faf83-ff52-4242-9695-ee3413a2a830.avif",
-      "values": {},
+      "values": {
+        "earphoneAnc": false,
+        "earphoneCable": "OCC + silver-plated OCC detachable 4-strand cable, 0.78mm 2-pin, 3.5mm plug",
+        "earphoneCableConnector": [
+          "TWO_PIN_078"
+        ],
+        "earphoneConnection": "WIRED",
+        "earphoneDriverConfiguration": "2DD",
+        "earphoneDriverDiameter": "12mm+6mm",
+        "earphoneImpedanceOhm": 26,
+        "earphoneMicrophone": [
+          "WITHOUT_MIC"
+        ],
+        "earphoneShellMaterial": [
+          "METAL"
+        ],
+        "earphoneSourceConnector": [
+          "PLUG_35MM"
+        ]
+      },
       "firstSeenAt": "2026-11-23T20:50:02.736Z",
       "testedAt": null
     },
@@ -3907,6 +4173,7 @@
         "earphoneOverwatchFrMatch": 88.92,
         "earphoneOverwatchFrTags": "저역 비중 높음",
         "earphoneOverwatchPostAutoeqScore": 100,
+        "earphoneSensitivityDbSplMw": 113.5,
         "earphoneShellMaterial": [
           "POLYMER"
         ],
@@ -3938,14 +4205,20 @@
       "aliUrl": null,
       "image": "/images/c3a29d24-c32d-4299-8889-20c122d965a2.avif",
       "values": {
+        "earphoneAnc": false,
         "earphoneCable": "Non-detachable quad-strand Litz OFC braided cable, 4.4mm balanced",
         "earphoneCableConnector": [
           "FIXED_CABLE"
         ],
         "earphoneConnection": "WIRED",
         "earphoneDriverConfiguration": "1DD",
+        "earphoneDriverDiameter": "14.2mm",
+        "earphoneImpedanceOhm": 44,
         "earphoneMicrophone": [
           "WITHOUT_MIC"
+        ],
+        "earphoneShellMaterial": [
+          "METAL"
         ],
         "earphoneSourceConnector": [
           "PLUG_44MM"
@@ -3962,18 +4235,20 @@
         "ko": "7Hz",
         "en": "7Hz"
       },
-      "priceKrw": 79300,
+      "priceKrw": 77800,
       "status": "proposed",
       "saleStatus": "FOR_SALE",
       "aliUrl": "https://s.click.aliexpress.com/e/_c4LqIE6p",
       "image": "/images/6dff713e-9baf-42fb-a36f-e4345dba997e.avif",
       "values": {
+        "earphoneAnc": false,
         "earphoneCable": "은도금 OCC 4코어, 0.78mm 2-pin",
         "earphoneCableConnector": [
           "TWO_PIN_078"
         ],
         "earphoneConnection": "WIRED",
         "earphoneDriverConfiguration": "1DD+1BA",
+        "earphoneDriverDiameter": "11.3mm+BA",
         "earphoneImpedanceOhm": 30,
         "earphoneMicrophone": [
           "WITHOUT_MIC"
@@ -3999,7 +4274,7 @@
         "en": "Audio-Technica"
       },
       "priceKrw": 64000,
-      "status": "arrived",
+      "status": "testing",
       "saleStatus": "FOR_SALE",
       "aliUrl": null,
       "image": "/images/50169f60-632d-492b-b7ca-1a456998c16a.avif",
@@ -4043,7 +4318,7 @@
         "earphoneCableConnector": [
           "FIXED_CABLE"
         ],
-        "earphoneChannelBalance": 72.867,
+        "earphoneChannelBalance": 81.72,
         "earphoneComfort": "A",
         "earphoneConnection": "WIRED",
         "earphoneDriverConfiguration": "1DD",
@@ -4069,7 +4344,7 @@
         "earphoneWearType": "OVER_EAR",
         "earphoneWeightG": 3.4,
         "eyejokerRating": "RECOMMENDED",
-        "overallRatingEarphone": "TIER_2",
+        "overallRatingEarphone": "TIER_1",
         "publicReleaseAt": "2026-06-22T19:21:11.000Z"
       },
       "firstSeenAt": null,
@@ -4133,8 +4408,10 @@
         "earphoneChannelBalance": 96.226,
         "earphoneConnection": "WIRED",
         "earphoneDriverConfiguration": "1DD",
+        "earphoneDriverDiameter": "10mm",
         "earphoneFrSignature": "따뜻한 균형형",
         "earphoneFrTrebleRisk": "보통",
+        "earphoneImpedanceOhm": 16,
         "earphoneMicrophone": [
           "WITH_MIC"
         ],
@@ -4152,6 +4429,7 @@
         "earphoneValorantFrTags": "고역 피크 주의 · 단서 대역 평탄화 주의",
         "earphoneValorantPostAutoeqScore": 100,
         "earphoneWearType": "OVER_EAR",
+        "earphoneWeightG": 13,
         "eyejokerRating": "RECOMMENDED",
         "overallRatingEarphone": "FLAWLESS",
         "publicReleaseAt": "2026-06-25T12:47:05Z"
@@ -4166,7 +4444,7 @@
         "ko": "NiceHCK",
         "en": "NiceHCK"
       },
-      "priceKrw": 39000,
+      "priceKrw": 38200,
       "status": "arrived",
       "saleStatus": "FOR_SALE",
       "aliUrl": null,
@@ -4184,6 +4462,10 @@
         "earphoneMicrophone": [
           "WITH_MIC"
         ],
+        "earphoneSensitivityDbSplMw": 112,
+        "earphoneShellMaterial": [
+          "METAL"
+        ],
         "earphoneSourceConnector": [
           "PLUG_35MM"
         ],
@@ -4199,7 +4481,7 @@
         "ko": "beyerdynamic",
         "en": "beyerdynamic"
       },
-      "priceKrw": 201500,
+      "priceKrw": 197900,
       "status": "proposed",
       "saleStatus": "FOR_SALE",
       "aliUrl": null,
@@ -4218,6 +4500,9 @@
           "WITHOUT_MIC"
         ],
         "earphoneSensitivityDbSplMw": 111,
+        "earphoneShellMaterial": [
+          "POLYMER"
+        ],
         "earphoneSourceConnector": [
           "PLUG_35MM"
         ],
@@ -4249,8 +4534,10 @@
         "earphoneComfort": "A",
         "earphoneConnection": "WIRED",
         "earphoneDriverConfiguration": "1DD",
+        "earphoneDriverDiameter": "10mm",
         "earphoneFrSignature": "차분형",
         "earphoneFrTrebleRisk": "낮음",
+        "earphoneImpedanceOhm": 32,
         "earphoneMicrophone": [
           "WITH_MIC"
         ],
@@ -4280,7 +4567,7 @@
         "ko": "심갓",
         "en": "SIMGOT"
       },
-      "priceKrw": 294200,
+      "priceKrw": 288900,
       "status": "proposed",
       "saleStatus": "FOR_SALE",
       "aliUrl": "https://s.click.aliexpress.com/e/_c36hJqbF",
@@ -4378,7 +4665,7 @@
         "earphoneCableConnector": [
           "TWO_PIN_078"
         ],
-        "earphoneChannelBalance": 56.155,
+        "earphoneChannelBalance": 62.31,
         "earphoneComfort": "S",
         "earphoneConnection": "WIRED",
         "earphoneDriverConfiguration": "1DD+1Planar+1PZT",
@@ -4396,12 +4683,15 @@
         "earphoneShellMaterial": [
           "METAL"
         ],
+        "earphoneSourceConnector": [
+          "PLUG_35MM"
+        ],
         "earphoneValorantFrMatch": 64.282,
         "earphoneValorantFrTags": "좌우 밸런스 주의",
         "earphoneValorantPostAutoeqScore": 77.97,
         "earphoneWearType": "OVER_EAR",
         "eyejokerRating": "MILD_RECOMMENDATION",
-        "overallRatingEarphone": "TIER_4",
+        "overallRatingEarphone": "TIER_3",
         "publicReleaseAt": "2026-06-22T19:21:11.000Z"
       },
       "firstSeenAt": null,
@@ -4479,6 +4769,7 @@
         "earphoneDriverConfiguration": "12BA",
         "earphoneFrSignature": "저음 균형형",
         "earphoneFrTrebleRisk": "주의",
+        "earphoneImpedanceOhm": 29,
         "earphoneMicrophone": [
           "WITH_MIC",
           "WITHOUT_MIC"
@@ -4516,6 +4807,7 @@
       "aliUrl": null,
       "image": "/images/e872547c-934e-4235-9d1c-fa2046352bf3.avif",
       "values": {
+        "earphoneAnc": false,
         "earphoneCable": "단결정동+은도금 단결정동 MMCX 케이블",
         "earphoneCableConnector": [
           "MMCX"
@@ -4562,7 +4854,7 @@
         "ko": "앤커",
         "en": "ANKER"
       },
-      "priceKrw": 134300,
+      "priceKrw": 131900,
       "status": "proposed",
       "saleStatus": "FOR_SALE",
       "aliUrl": null,
@@ -4575,7 +4867,8 @@
         "earphoneMicrophone": [
           "WITH_MIC"
         ],
-        "earphoneWearType": "UNDER_EAR"
+        "earphoneWearType": "UNDER_EAR",
+        "earphoneWeightG": 5
       },
       "firstSeenAt": null,
       "testedAt": null
@@ -4623,7 +4916,7 @@
         "ko": "키위이어스",
         "en": "KiwiEars"
       },
-      "priceKrw": 361400,
+      "priceKrw": 354900,
       "status": "proposed",
       "saleStatus": "FOR_SALE",
       "aliUrl": null,
@@ -4642,6 +4935,9 @@
           "WITHOUT_MIC"
         ],
         "earphoneSensitivityDbSplMw": 95,
+        "earphoneShellMaterial": [
+          "METAL"
+        ],
         "earphoneSourceConnector": [
           "PLUG_35MM",
           "PLUG_44MM"
@@ -4658,7 +4954,7 @@
         "ko": "KZ",
         "en": "KZ"
       },
-      "priceKrw": 22800,
+      "priceKrw": 22400,
       "status": "reviewed",
       "saleStatus": "FOR_SALE",
       "aliUrl": "https://s.click.aliexpress.com/e/_c2IIgPF9",
@@ -4669,11 +4965,13 @@
         "earphoneCableConnector": [
           "OTHER_DETACHABLE"
         ],
-        "earphoneChannelBalance": 73.94,
+        "earphoneChannelBalance": 82.364,
         "earphoneConnection": "WIRED",
         "earphoneDriverConfiguration": "1DD+1Planar",
+        "earphoneDriverDiameter": "8mm",
         "earphoneFrSignature": "저음 균형형",
         "earphoneFrTrebleRisk": "보통",
+        "earphoneImpedanceOhm": 24,
         "earphoneMicrophone": [
           "WITH_MIC"
         ],
@@ -4683,12 +4981,16 @@
         "earphoneShellMaterial": [
           "POLYMER"
         ],
+        "earphoneSourceConnector": [
+          "PLUG_35MM",
+          "USB_C_DAC"
+        ],
         "earphoneValorantFrMatch": 57.472,
         "earphoneValorantFrTags": "단서 대역 대비 약함",
         "earphoneValorantPostAutoeqScore": 86.314,
         "earphoneWearType": "OVER_EAR",
         "eyejokerRating": "RECOMMENDED",
-        "overallRatingEarphone": "TIER_2",
+        "overallRatingEarphone": "TIER_1",
         "publicReleaseAt": "2026-08-11T18:33:00.000Z"
       },
       "firstSeenAt": null,
@@ -4708,6 +5010,10 @@
       "image": "/images/06199c44-286b-4266-9a1e-6130d078305e.avif",
       "values": {
         "earphoneAnc": false,
+        "earphoneCable": "1.2m 일체형 케이블, 3.5mm 싱글엔디드",
+        "earphoneCableConnector": [
+          "FIXED_CABLE"
+        ],
         "earphoneChannelBalance": 95.116,
         "earphoneComfort": "B",
         "earphoneConnection": "WIRED",
@@ -4725,6 +5031,9 @@
         "earphoneOverwatchPostAutoeqScore": 100,
         "earphoneShellMaterial": [
           "POLYMER"
+        ],
+        "earphoneSourceConnector": [
+          "PLUG_35MM"
         ],
         "earphoneValorantFrMatch": 48.301,
         "earphoneValorantFrTags": "고역 피크 주의 · 단서 대역 평탄화 주의",
@@ -4750,14 +5059,25 @@
       "aliUrl": null,
       "image": "/images/66dd2b71-b209-417d-8004-77369bdf0ddc.avif",
       "values": {
+        "earphoneAnc": false,
+        "earphoneCable": "1.2m OFC, 0.78mm 2-pin, 3.5mm/Type-C L형 플러그",
+        "earphoneCableConnector": [
+          "TWO_PIN_078"
+        ],
         "earphoneConnection": "WIRED",
         "earphoneDriverConfiguration": "1DD",
+        "earphoneDriverDiameter": "10mm",
+        "earphoneImpedanceOhm": 20,
         "earphoneMicrophone": [
           "WITH_MIC",
           "WITHOUT_MIC"
         ],
         "earphoneShellMaterial": [
           "POLYMER"
+        ],
+        "earphoneSourceConnector": [
+          "PLUG_35MM",
+          "USB_C_DAC"
         ],
         "earphoneWearType": "OVER_EAR"
       },
@@ -4771,7 +5091,7 @@
         "ko": "FATfreq",
         "en": "FATfreq"
       },
-      "priceKrw": 321100,
+      "priceKrw": 315300,
       "status": "proposed",
       "saleStatus": "FOR_SALE",
       "aliUrl": null,
@@ -4832,7 +5152,8 @@
           "PLUG_35MM",
           "PLUG_44MM"
         ],
-        "earphoneWearType": "OVER_EAR"
+        "earphoneWearType": "OVER_EAR",
+        "earphoneWeightG": 6
       },
       "firstSeenAt": null,
       "testedAt": null
@@ -4880,6 +5201,7 @@
         "earphoneValorantFrTags": "초고역 강조 주의 · 단서 대역 대비 약함",
         "earphoneValorantPostAutoeqScore": 81.065,
         "earphoneWearType": "OVER_EAR",
+        "earphoneWeightG": 4,
         "eyejokerRating": "MILD_RECOMMENDATION",
         "overallRatingEarphone": "TIER_1",
         "publicReleaseAt": "2026-06-26T17:32:15Z"
@@ -4905,7 +5227,7 @@
         "earphoneCableConnector": [
           "MMCX"
         ],
-        "earphoneChannelBalance": 86.728,
+        "earphoneChannelBalance": 88.691,
         "earphoneComfort": "A",
         "earphoneConnection": "WIRED",
         "earphoneDriverConfiguration": "4BA",
@@ -4951,7 +5273,7 @@
       "image": null,
       "values": {
         "earphoneAnc": false,
-        "earphoneChannelBalance": 14.468,
+        "earphoneChannelBalance": 15.784,
         "earphoneConnection": "WIRED",
         "earphoneFrSignature": "차분형",
         "earphoneFrTrebleRisk": "낮음",
@@ -4980,12 +5302,18 @@
       "aliUrl": "https://s.click.aliexpress.com/e/_c316ylgp",
       "image": "/images/709bc696-769a-4331-b9ba-65ee0634db15.avif",
       "values": {
+        "earphoneAnc": false,
+        "earphoneCable": "일체형 은박 편조 구리 케이블, 3.5mm",
+        "earphoneCableConnector": [
+          "FIXED_CABLE"
+        ],
         "earphoneChannelBalance": 96.285,
         "earphoneConnection": "WIRED",
         "earphoneDriverConfiguration": "1DD",
         "earphoneDriverDiameter": "10mm",
         "earphoneFrSignature": "차분형",
         "earphoneFrTrebleRisk": "낮음",
+        "earphoneImpedanceOhm": 32,
         "earphoneMicrophone": [
           "WITHOUT_MIC"
         ],
@@ -4994,6 +5322,9 @@
         "earphoneOverwatchPostAutoeqScore": 100,
         "earphoneShellMaterial": [
           "POLYMER"
+        ],
+        "earphoneSourceConnector": [
+          "PLUG_35MM"
         ],
         "earphoneValorantFrMatch": 59.634,
         "earphoneValorantFrTags": "단서 대역 대비 약함",
@@ -5013,7 +5344,7 @@
         "ko": "수월우",
         "en": "Moondrop"
       },
-      "priceKrw": 146500,
+      "priceKrw": 143800,
       "status": "proposed",
       "saleStatus": "FOR_SALE",
       "aliUrl": null,
@@ -5049,7 +5380,7 @@
         "ko": "KZ",
         "en": "KZ"
       },
-      "priceKrw": 24200,
+      "priceKrw": 23700,
       "status": "reviewed",
       "saleStatus": "FOR_SALE",
       "aliUrl": "https://s.click.aliexpress.com/e/_c3I96SuP",
@@ -5109,7 +5440,7 @@
         "earphoneCableConnector": [
           "MMCX"
         ],
-        "earphoneChannelBalance": 55.094,
+        "earphoneChannelBalance": 60.188,
         "earphoneComfort": "A",
         "earphoneConnection": "WIRED",
         "earphoneDriverConfiguration": "1DD",
@@ -5136,7 +5467,7 @@
         "earphoneWearType": "OVER_EAR",
         "earphoneWeightG": 4,
         "eyejokerRating": "RECOMMENDED",
-        "overallRatingEarphone": "TIER_4",
+        "overallRatingEarphone": "TIER_3",
         "publicReleaseAt": "2026-06-22T19:21:11.000Z"
       },
       "firstSeenAt": null,
@@ -5180,6 +5511,9 @@
         "earphoneShellMaterial": [
           "METAL"
         ],
+        "earphoneSourceConnector": [
+          "PLUG_35MM"
+        ],
         "earphoneValorantFrMatch": 75.353,
         "earphoneValorantPostAutoeqScore": 78.984,
         "earphoneWearType": "OVER_EAR",
@@ -5198,7 +5532,7 @@
         "ko": "ZiiGaat",
         "en": "ZiiGaat"
       },
-      "priceKrw": 334600,
+      "priceKrw": 328500,
       "status": "proposed",
       "saleStatus": "FOR_SALE",
       "aliUrl": "https://s.click.aliexpress.com/e/_c3ShBeRd",
@@ -5212,6 +5546,7 @@
         "earphoneConnection": "WIRED",
         "earphoneDriverConfiguration": "1DD+3BA",
         "earphoneDriverDiameter": "10mm DD + 3BA",
+        "earphoneImpedanceOhm": 20,
         "earphoneMicrophone": [
           "WITHOUT_MIC"
         ],
@@ -5270,7 +5605,7 @@
         "ko": "FIIO",
         "en": "FIIO"
       },
-      "priceKrw": 26900,
+      "priceKrw": 26400,
       "status": "proposed",
       "saleStatus": "DISCONTINUED",
       "aliUrl": null,
@@ -5284,6 +5619,7 @@
         "earphoneConnection": "WIRED",
         "earphoneDriverConfiguration": "1DD",
         "earphoneDriverDiameter": "9.2mm",
+        "earphoneImpedanceOhm": 16,
         "earphoneMicrophone": [
           "WITH_MIC"
         ],
@@ -5306,7 +5642,7 @@
         "ko": "DUNU",
         "en": "DUNU"
       },
-      "priceKrw": 159900,
+      "priceKrw": 157000,
       "status": "proposed",
       "saleStatus": "FOR_SALE",
       "aliUrl": "https://s.click.aliexpress.com/e/_c3rP36nj",
@@ -5344,14 +5680,34 @@
         "ko": "Juzear",
         "en": "Juzear"
       },
-      "priceKrw": 73900,
-      "status": "arrived",
+      "priceKrw": 72500,
+      "status": "testing",
       "saleStatus": "FOR_SALE",
       "aliUrl": null,
-      "image": null,
+      "image": "/images/487b8f3a-a1e7-47a3-b3f6-eb420b5cb5f1.avif",
       "values": {
+        "earphoneAnc": false,
+        "earphoneCable": "Four-strand single-crystal copper silver-plated cable, 0.78mm 2-pin; modular 3.5mm/4.4mm (USB-C edition: 3.5mm inline-mic cable + USB-C DAC dongle)",
+        "earphoneCableConnector": [
+          "TWO_PIN_078"
+        ],
         "earphoneConnection": "WIRED",
-        "earphoneDriverConfiguration": "1DD"
+        "earphoneDriverConfiguration": "1DD",
+        "earphoneDriverDiameter": "10mm",
+        "earphoneImpedanceOhm": 32,
+        "earphoneMicrophone": [
+          "WITHOUT_MIC",
+          "WITH_MIC"
+        ],
+        "earphoneSensitivityDbSplMw": 108,
+        "earphoneShellMaterial": [
+          "METAL"
+        ],
+        "earphoneSourceConnector": [
+          "PLUG_35MM",
+          "PLUG_44MM"
+        ],
+        "earphoneWeightG": 9.2
       },
       "firstSeenAt": null,
       "testedAt": null
@@ -5374,19 +5730,21 @@
         "earphoneCableConnector": [
           "FIXED_CABLE"
         ],
-        "earphoneChannelBalance": 86.83,
+        "earphoneChannelBalance": 88.732,
         "earphoneComfort": "A",
         "earphoneConnection": "WIRED",
         "earphoneDriverConfiguration": "1DD",
         "earphoneDriverDiameter": "8mm DD",
         "earphoneFrSignature": "차분한 저음형",
         "earphoneFrTrebleRisk": "보통",
+        "earphoneImpedanceOhm": 24,
         "earphoneMicrophone": [
           "WITH_MIC"
         ],
         "earphoneOverwatchFrMatch": 72.838,
         "earphoneOverwatchFrTags": "저역 마스킹 주의",
         "earphoneOverwatchPostAutoeqScore": 100,
+        "earphoneSensitivityDbSplMw": 97,
         "earphoneShellMaterial": [
           "METAL"
         ],
@@ -5417,6 +5775,7 @@
       "aliUrl": null,
       "image": "/images/01c80bcc-9c65-47fa-8c75-387b79f379d4.avif",
       "values": {
+        "earphoneAnc": false,
         "earphoneCable": "3.5 mm / 2.5 mm / 4.4 mm (variant)",
         "earphoneCableConnector": [
           "FIXED_CABLE"
@@ -5427,6 +5786,9 @@
         "earphoneImpedanceOhm": 150,
         "earphoneMicrophone": [
           "WITHOUT_MIC"
+        ],
+        "earphoneShellMaterial": [
+          "POLYMER"
         ],
         "earphoneSourceConnector": [
           "PLUG_35MM",
@@ -5449,7 +5811,7 @@
       "status": "proposed",
       "saleStatus": "FOR_SALE",
       "aliUrl": null,
-      "image": null,
+      "image": "/images/b59be0b4-d221-4f84-99b0-0d26586904e1.avif",
       "values": {
         "earphoneAnc": false,
         "earphoneCable": "1.2m 일체형, 3.5mm TRRS 4극 CTIA",
@@ -5473,13 +5835,29 @@
       "testedAt": null
     },
     {
+      "id": "53839f74-5b82-4bb7-b3f4-a4c2cf733b97",
+      "name": "KB03",
+      "manufacturer": {
+        "ko": "케이베어",
+        "en": "KBEAR"
+      },
+      "priceKrw": 49500,
+      "status": "proposed",
+      "saleStatus": "FOR_SALE",
+      "aliUrl": null,
+      "image": null,
+      "values": {},
+      "firstSeenAt": "2026-12-11T16:26:09.676Z",
+      "testedAt": null
+    },
+    {
       "id": "5542113e-b132-4da3-8aa9-5d7a9f5fd1ec",
       "name": "Monk Plus",
       "manufacturer": {
         "ko": "Venture Electronics",
         "en": "Venture Electronics"
       },
-      "priceKrw": 6700,
+      "priceKrw": 6600,
       "status": "proposed",
       "saleStatus": "FOR_SALE",
       "aliUrl": null,
@@ -5493,9 +5871,13 @@
         "earphoneConnection": "WIRED",
         "earphoneDriverConfiguration": "1DD",
         "earphoneDriverDiameter": "15.4mm",
+        "earphoneImpedanceOhm": 64,
         "earphoneMicrophone": [
           "WITH_MIC",
           "WITHOUT_MIC"
+        ],
+        "earphoneShellMaterial": [
+          "POLYMER"
         ],
         "earphoneSourceConnector": [
           "PLUG_35MM"
@@ -5512,16 +5894,17 @@
         "ko": "스틸시리즈",
         "en": "Steelseries"
       },
-      "priceKrw": 215000,
+      "priceKrw": 211100,
       "status": "reviewed",
       "saleStatus": "FOR_SALE",
       "aliUrl": null,
       "image": "/images/6e3df616-6394-49b9-b5db-5fa28e49baa5.avif",
       "values": {
         "earphoneAnc": true,
-        "earphoneChannelBalance": 55.178,
+        "earphoneChannelBalance": 60.357,
         "earphoneConnection": "WIRELESS",
         "earphoneDriverConfiguration": "1DD",
+        "earphoneDriverDiameter": "6mm",
         "earphoneFrSignature": "균형형",
         "earphoneFrTrebleRisk": "주의",
         "earphoneMicrophone": [
@@ -5534,6 +5917,7 @@
         "earphoneValorantFrTags": "좌우 밸런스 주의 · 발소리 대역 약함",
         "earphoneValorantPostAutoeqScore": 54.864,
         "earphoneWearType": "UNDER_EAR",
+        "earphoneWeightG": 5.3,
         "eyejokerRating": "RECOMMENDED",
         "overallRatingEarphone": "TIER_4",
         "publicReleaseAt": "2026-07-03T15:00:00.000Z"
@@ -5548,7 +5932,7 @@
         "ko": "ZiiGaat",
         "en": "ZiiGaat"
       },
-      "priceKrw": 240500,
+      "priceKrw": 236100,
       "status": "proposed",
       "saleStatus": "FOR_SALE",
       "aliUrl": "https://s.click.aliexpress.com/e/_c2yUzClt",
@@ -5584,10 +5968,10 @@
         "ko": "TINHIFI",
         "en": "TINHIFI"
       },
-      "priceKrw": 18700,
+      "priceKrw": 18300,
       "status": "testing",
       "saleStatus": "FOR_SALE",
-      "aliUrl": null,
+      "aliUrl": "https://s.click.aliexpress.com/e/_c40yePRV",
       "image": "/images/f574d803-8feb-44e8-99f8-1e4f0dd2badc.avif",
       "values": {
         "earphoneAnc": false,
@@ -5599,6 +5983,7 @@
         "earphoneConnection": "WIRED",
         "earphoneDriverConfiguration": "1DD",
         "earphoneDriverDiameter": "10mm DD",
+        "earphoneImpedanceOhm": 32,
         "earphoneMicrophone": [
           "WITH_MIC",
           "WITHOUT_MIC"
@@ -5684,7 +6069,7 @@
         "earphoneCableConnector": [
           "TWO_PIN_078"
         ],
-        "earphoneChannelBalance": 73.832,
+        "earphoneChannelBalance": 82.299,
         "earphoneConnection": "WIRED",
         "earphoneDriverConfiguration": "2DD",
         "earphoneDriverDiameter": "10mm+8mm",
@@ -5708,7 +6093,7 @@
         "earphoneValorantPostAutoeqScore": 91.486,
         "earphoneWearType": "OVER_EAR",
         "eyejokerRating": "MILD_RECOMMENDATION",
-        "overallRatingEarphone": "TIER_2",
+        "overallRatingEarphone": "TIER_1",
         "publicReleaseAt": "2026-09-23T15:47:00.000Z"
       },
       "firstSeenAt": null,
@@ -5728,11 +6113,17 @@
       "image": "/images/81ca0909-ae51-4947-8bc7-68e210a3cdd3.avif",
       "values": {
         "earphoneAnc": false,
-        "earphoneChannelBalance": 89.86,
+        "earphoneCable": "silver-plated, 2.0m, 0.75mm 2-pin, swappable 3.5mm/Type-C/USB plugs",
+        "earphoneCableConnector": [
+          "TWO_PIN_075"
+        ],
+        "earphoneChannelBalance": 89.944,
         "earphoneConnection": "WIRED",
         "earphoneDriverConfiguration": "1DD+1BA+1Vibration",
+        "earphoneDriverDiameter": "10mm+BA+vibration",
         "earphoneFrSignature": "차분형",
         "earphoneFrTrebleRisk": "낮음",
+        "earphoneImpedanceOhm": 28,
         "earphoneMicrophone": [
           "WITH_MIC"
         ],
@@ -5740,6 +6131,10 @@
         "earphoneOverwatchPostAutoeqScore": 100,
         "earphoneShellMaterial": [
           "METAL"
+        ],
+        "earphoneSourceConnector": [
+          "PLUG_35MM",
+          "USB_C_DAC"
         ],
         "earphoneValorantFrMatch": 47.065,
         "earphoneValorantFrTags": "상단 대역 급감 주의 · 단서 대역 평탄화 주의",
@@ -5772,6 +6167,7 @@
         ],
         "earphoneConnection": "WIRED",
         "earphoneDriverConfiguration": "2DD+2BA+2Planar",
+        "earphoneDriverDiameter": "2x10mm+2BA+2Planar",
         "earphoneImpedanceOhm": 14.5,
         "earphoneMicrophone": [
           "WITH_MIC"
@@ -5809,8 +6205,10 @@
         "earphoneChannelBalance": 96.851,
         "earphoneConnection": "WIRED",
         "earphoneDriverConfiguration": "1DD",
+        "earphoneDriverDiameter": "10mm",
         "earphoneFrSignature": "차분형",
         "earphoneFrTrebleRisk": "보통",
+        "earphoneImpedanceOhm": 32,
         "earphoneMicrophone": [
           "WITH_MIC",
           "WITHOUT_MIC"
@@ -5842,7 +6240,7 @@
         "ko": "젠하이저",
         "en": "Sennheiser"
       },
-      "priceKrw": 403000,
+      "priceKrw": 395700,
       "status": "proposed",
       "saleStatus": "FOR_SALE",
       "aliUrl": null,
@@ -5855,10 +6253,12 @@
         "earphoneMicrophone": [
           "WITH_MIC"
         ],
+        "earphoneSensitivityDbSplMw": 107,
         "earphoneShellMaterial": [
           "POLYMER"
         ],
-        "earphoneWearType": "UNDER_EAR"
+        "earphoneWearType": "UNDER_EAR",
+        "earphoneWeightG": 6.2
       },
       "firstSeenAt": null,
       "testedAt": null
@@ -5874,7 +6274,7 @@
       "status": "testing",
       "saleStatus": "FOR_SALE",
       "aliUrl": null,
-      "image": "/images/d2ad16da-a6ca-4aa8-ad4e-c95889a20b65.avif",
+      "image": "/images/7c5fe727-a5a7-42a0-8ac3-4b93a7586db9.avif",
       "values": {
         "earphoneAnc": false,
         "earphoneCable": "1.2m OFC 일체형",
@@ -6007,7 +6407,7 @@
         "ko": "Final Audio",
         "en": "Final Audio"
       },
-      "priceKrw": 16800,
+      "priceKrw": 16200,
       "status": "testing",
       "saleStatus": "FOR_SALE",
       "aliUrl": null,
@@ -6015,6 +6415,9 @@
       "values": {
         "earphoneAnc": false,
         "earphoneCable": "1.2m OFC 일체형",
+        "earphoneCableConnector": [
+          "FIXED_CABLE"
+        ],
         "earphoneConnection": "WIRED",
         "earphoneDriverConfiguration": "1DD",
         "earphoneDriverDiameter": "6.4mm",
@@ -6025,6 +6428,9 @@
         "earphoneSensitivityDbSplMw": 98,
         "earphoneShellMaterial": [
           "POLYMER"
+        ],
+        "earphoneSourceConnector": [
+          "PLUG_35MM"
         ],
         "earphoneWearType": "UNDER_EAR",
         "earphoneWeightG": 15
@@ -6045,6 +6451,7 @@
       "aliUrl": null,
       "image": "/images/774b2270-b452-4f6e-942d-43804e62e993.avif",
       "values": {
+        "earphoneAnc": false,
         "earphoneCable": "7-core silver-plated copper + OFC hybrid, 0.78mm 2-pin, 3.5mm/4.4mm/USB-C",
         "earphoneCableConnector": [
           "TWO_PIN_078"
@@ -6073,7 +6480,7 @@
         "ko": "삼성전자",
         "en": "Samsung"
       },
-      "priceKrw": 335900,
+      "priceKrw": 329800,
       "status": "arrived",
       "saleStatus": "FOR_SALE",
       "aliUrl": null,
@@ -6082,6 +6489,7 @@
         "earphoneAnc": true,
         "earphoneConnection": "WIRELESS",
         "earphoneDriverConfiguration": "1DD+1Planar",
+        "earphoneDriverDiameter": "10.5mm+6.1mm planar",
         "earphoneMicrophone": [
           "WITH_MIC"
         ],
@@ -6115,6 +6523,7 @@
         "earphoneChannelBalance": 95.213,
         "earphoneConnection": "WIRED",
         "earphoneDriverConfiguration": "2DD+1Planar+1PZT",
+        "earphoneDriverDiameter": "9mm+7mm+micro planar+PZT",
         "earphoneFrSignature": "밝은 균형형",
         "earphoneFrTrebleRisk": "보통",
         "earphoneImpedanceOhm": 14,
@@ -6123,6 +6532,7 @@
         ],
         "earphoneOverwatchFrMatch": 99.283,
         "earphoneOverwatchPostAutoeqScore": 100,
+        "earphoneSensitivityDbSplMw": 100,
         "earphoneShellMaterial": [
           "POLYMER"
         ],
@@ -6148,19 +6558,29 @@
         "ko": "TRZK",
         "en": "TRZK"
       },
-      "priceKrw": 73900,
+      "priceKrw": 72600,
       "status": "proposed",
       "saleStatus": "FOR_SALE",
       "aliUrl": null,
       "image": "/images/27214589-27be-47c7-b14c-cea563761a69.avif",
       "values": {
+        "earphoneAnc": false,
+        "earphoneCable": "silver-plated copper, 1.2m, 0.78mm 2-pin, 3.5mm",
+        "earphoneCableConnector": [
+          "TWO_PIN_078"
+        ],
         "earphoneConnection": "WIRED",
         "earphoneDriverConfiguration": "1DD",
+        "earphoneDriverDiameter": "10mm",
+        "earphoneImpedanceOhm": 32,
         "earphoneMicrophone": [
           "WITHOUT_MIC"
         ],
         "earphoneShellMaterial": [
           "POLYMER"
+        ],
+        "earphoneSourceConnector": [
+          "PLUG_35MM"
         ],
         "earphoneWearType": "OVER_EAR"
       },
@@ -6180,8 +6600,11 @@
       "aliUrl": null,
       "image": "/images/52c0eda8-9040-4059-9f7b-3b3da4f2e797.avif",
       "values": {
+        "earphoneAnc": false,
         "earphoneConnection": "WIRED",
         "earphoneDriverConfiguration": "1DD",
+        "earphoneDriverDiameter": "10mm",
+        "earphoneImpedanceOhm": 31,
         "earphoneMicrophone": [
           "WITHOUT_MIC"
         ],
@@ -6198,12 +6621,26 @@
         "en": "TRN"
       },
       "priceKrw": 31000,
-      "status": "proposed",
+      "status": "testing",
       "saleStatus": "FOR_SALE",
       "aliUrl": null,
       "image": "/images/c68f0632-0430-40ca-9882-cb598bc3f785.avif",
       "values": {
-        "earphoneAnc": false
+        "earphoneAnc": false,
+        "earphoneCable": "1.25m +/-5cm detachable 2-pin cable, 3.5mm plug",
+        "earphoneConnection": "WIRED",
+        "earphoneDriverConfiguration": "1DD",
+        "earphoneDriverDiameter": "10mm",
+        "earphoneImpedanceOhm": 22,
+        "earphoneShellMaterial": [
+          "POLYMER",
+          "METAL"
+        ],
+        "earphoneSourceConnector": [
+          "PLUG_35MM"
+        ],
+        "earphoneWearType": "OVER_EAR",
+        "earphoneWeightG": 4.5
       },
       "firstSeenAt": "2026-11-16T19:13:21.419Z",
       "testedAt": null
@@ -6215,7 +6652,7 @@
         "ko": "TINHIFI",
         "en": "TINHIFI"
       },
-      "priceKrw": 65800,
+      "priceKrw": 64600,
       "status": "proposed",
       "saleStatus": "FOR_SALE",
       "aliUrl": null,
@@ -6239,7 +6676,8 @@
         "earphoneSourceConnector": [
           "PLUG_35MM"
         ],
-        "earphoneWearType": "OVER_EAR"
+        "earphoneWearType": "OVER_EAR",
+        "earphoneWeightG": 4.1
       },
       "firstSeenAt": null,
       "testedAt": null
@@ -6251,7 +6689,7 @@
         "ko": "TANCHJIM",
         "en": "TANCHJIM"
       },
-      "priceKrw": 376200,
+      "priceKrw": 369400,
       "status": "proposed",
       "saleStatus": "FOR_SALE",
       "aliUrl": null,
@@ -6341,7 +6779,7 @@
         "ko": "Kefine",
         "en": "Kefine"
       },
-      "priceKrw": 65800,
+      "priceKrw": 64600,
       "status": "proposed",
       "saleStatus": "FOR_SALE",
       "aliUrl": "https://s.click.aliexpress.com/e/_c391aA0P",
@@ -6360,6 +6798,7 @@
           "WITH_MIC",
           "WITHOUT_MIC"
         ],
+        "earphoneSensitivityDbSplMw": 107,
         "earphoneShellMaterial": [
           "METAL"
         ],
@@ -6384,10 +6823,13 @@
       "status": "testing",
       "saleStatus": "FOR_SALE",
       "aliUrl": null,
-      "image": "/images/65a81738-6ab8-4444-ae3e-763338b9992d.avif",
+      "image": "/images/bd7b2bcd-24d2-4bb9-98eb-b223da062375.avif",
       "values": {
         "earphoneAnc": false,
         "earphoneCable": "1.2m OFC 일체형",
+        "earphoneCableConnector": [
+          "FIXED_CABLE"
+        ],
         "earphoneConnection": "WIRED",
         "earphoneDriverConfiguration": "1DD",
         "earphoneDriverDiameter": "6.4mm",
@@ -6398,6 +6840,9 @@
         "earphoneSensitivityDbSplMw": 102,
         "earphoneShellMaterial": [
           "METAL"
+        ],
+        "earphoneSourceConnector": [
+          "PLUG_35MM"
         ],
         "earphoneWearType": "UNDER_EAR",
         "earphoneWeightG": 12
@@ -6412,12 +6857,17 @@
         "ko": "탕주",
         "en": "TANGZU"
       },
-      "priceKrw": 267400,
+      "priceKrw": 262500,
       "status": "proposed",
       "saleStatus": "FOR_SALE",
       "aliUrl": null,
       "image": "/images/ff3b1b44-8bc1-438d-8c11-00ad030f75f4.avif",
       "values": {
+        "earphoneAnc": false,
+        "earphoneCable": "4-core silver-plated braided cable, 0.78mm 2-pin, 2.5/3.5/4.4mm interchangeable plugs",
+        "earphoneCableConnector": [
+          "TWO_PIN_078"
+        ],
         "earphoneConnection": "WIRED",
         "earphoneDriverConfiguration": "1Planar",
         "earphoneDriverDiameter": "14.5mm",
@@ -6427,6 +6877,11 @@
         ],
         "earphoneShellMaterial": [
           "METAL"
+        ],
+        "earphoneSourceConnector": [
+          "PLUG_25MM",
+          "PLUG_35MM",
+          "PLUG_44MM"
         ],
         "earphoneWearType": "OVER_EAR"
       },
@@ -6488,7 +6943,7 @@
         "ko": "Bowers & Wilkins",
         "en": "Bowers & Wilkins"
       },
-      "priceKrw": 536100,
+      "priceKrw": 526400,
       "status": "proposed",
       "saleStatus": "FOR_SALE",
       "aliUrl": null,
@@ -6504,7 +6959,8 @@
         "earphoneShellMaterial": [
           "POLYMER"
         ],
-        "earphoneWearType": "UNDER_EAR"
+        "earphoneWearType": "UNDER_EAR",
+        "earphoneWeightG": 7
       },
       "firstSeenAt": null,
       "testedAt": null
@@ -6516,7 +6972,7 @@
         "ko": "GK",
         "en": "GK"
       },
-      "priceKrw": 26700,
+      "priceKrw": 26300,
       "status": "reviewed",
       "saleStatus": "FOR_SALE",
       "aliUrl": "https://s.click.aliexpress.com/e/_c3vZxT0f",
@@ -6542,6 +6998,10 @@
         "earphoneOverwatchPostAutoeqScore": 100,
         "earphoneShellMaterial": [
           "POLYMER"
+        ],
+        "earphoneSourceConnector": [
+          "PLUG_35MM",
+          "USB_C_DAC"
         ],
         "earphoneValorantFrMatch": 89.537,
         "earphoneValorantPostAutoeqScore": 90.339,
@@ -6596,7 +7056,7 @@
         "ko": "트루스이어",
         "en": "TRUTHEAR"
       },
-      "priceKrw": 120900,
+      "priceKrw": 118700,
       "status": "proposed",
       "saleStatus": "FOR_SALE",
       "aliUrl": null,
@@ -6639,18 +7099,24 @@
       "image": "/images/17292eab-240f-43ff-88f0-c5330fe6bb25.avif",
       "values": {
         "earphoneAnc": false,
+        "earphoneCable": "1.2m 은도금 케블라 위빙, 탈착식 2-pin, 3.5mm",
         "earphoneChannelBalance": 91.146,
         "earphoneComfort": "B",
         "earphoneConnection": "WIRED",
         "earphoneDriverConfiguration": "1DD",
+        "earphoneDriverDiameter": "9.2mm",
         "earphoneFrSignature": "차분한 저음형",
         "earphoneFrTrebleRisk": "주의",
+        "earphoneImpedanceOhm": 16,
         "earphoneMicrophone": [
           "WITH_MIC"
         ],
         "earphoneOverwatchFrMatch": 59.802,
         "earphoneOverwatchFrTags": "저역 마스킹 주의",
         "earphoneOverwatchPostAutoeqScore": 100,
+        "earphoneSourceConnector": [
+          "PLUG_35MM"
+        ],
         "earphoneValorantFrMatch": 13.798,
         "earphoneValorantFrTags": "상단 대역 급감 주의 · 저역 마스킹 주의",
         "earphoneValorantPostAutoeqScore": 76.849,
@@ -6669,7 +7135,7 @@
         "ko": "7Hz",
         "en": "7Hz"
       },
-      "priceKrw": 307700,
+      "priceKrw": 302100,
       "status": "testing",
       "saleStatus": "FOR_SALE",
       "aliUrl": null,
@@ -6687,6 +7153,9 @@
         "earphoneImpedanceOhm": 15.2,
         "earphoneMicrophone": [
           "WITHOUT_MIC"
+        ],
+        "earphoneShellMaterial": [
+          "METAL"
         ],
         "earphoneSourceConnector": [
           "PLUG_35MM",
@@ -6709,8 +7178,25 @@
       "status": "proposed",
       "saleStatus": "FOR_SALE",
       "aliUrl": null,
-      "image": null,
-      "values": {},
+      "image": "/images/59235d9b-ddbd-460e-bf61-591dd451f289.avif",
+      "values": {
+        "earphoneAnc": false,
+        "earphoneCable": "1.5m TPE cable with detachable boom mic and built-in mic, 3.5mm stereo plug",
+        "earphoneCableConnector": [
+          "FIXED_CABLE"
+        ],
+        "earphoneConnection": "WIRED",
+        "earphoneDriverConfiguration": "1DD",
+        "earphoneDriverDiameter": "10mm",
+        "earphoneImpedanceOhm": 16,
+        "earphoneMicrophone": [
+          "WITH_MIC"
+        ],
+        "earphoneSourceConnector": [
+          "PLUG_35MM"
+        ],
+        "earphoneWearType": "UNDER_EAR"
+      },
       "firstSeenAt": null,
       "testedAt": null
     },
@@ -6727,8 +7213,23 @@
       "aliUrl": null,
       "image": "/images/3cbd6a9e-92b5-498a-a557-e6c251ac74b2.avif",
       "values": {
+        "earphoneAnc": false,
+        "earphoneCable": "1.2m OFC detachable cable, MMCX",
+        "earphoneCableConnector": [
+          "MMCX"
+        ],
+        "earphoneConnection": "WIRED",
+        "earphoneDriverConfiguration": "1DD",
+        "earphoneDriverDiameter": "6.4mm",
+        "earphoneImpedanceOhm": 15,
         "earphoneMicrophone": [
           "WITHOUT_MIC"
+        ],
+        "earphoneShellMaterial": [
+          "METAL"
+        ],
+        "earphoneSourceConnector": [
+          "PLUG_35MM"
         ]
       },
       "firstSeenAt": null,
@@ -6741,7 +7242,7 @@
         "ko": "Kefine",
         "en": "Kefine"
       },
-      "priceKrw": 100800,
+      "priceKrw": 98900,
       "status": "proposed",
       "saleStatus": "FOR_SALE",
       "aliUrl": null,
@@ -6765,7 +7266,8 @@
         "earphoneSourceConnector": [
           "PLUG_35MM"
         ],
-        "earphoneWearType": "OVER_EAR"
+        "earphoneWearType": "OVER_EAR",
+        "earphoneWeightG": 5.3
       },
       "firstSeenAt": null,
       "testedAt": null
@@ -6777,7 +7279,7 @@
         "ko": "EPZ",
         "en": "EPZ"
       },
-      "priceKrw": 39700,
+      "priceKrw": 39000,
       "status": "reviewed",
       "saleStatus": "FOR_SALE",
       "aliUrl": "https://s.click.aliexpress.com/e/_c4MlJtl3",
@@ -6829,7 +7331,24 @@
       "saleStatus": "FOR_SALE",
       "aliUrl": null,
       "image": "/images/8515f479-af9e-4542-9853-88bdd946d7df.avif",
-      "values": {},
+      "values": {
+        "earphoneAnc": true,
+        "earphoneCable": "Non-detachable ~1.2m (4.2ft) cable with inline remote and mic, USB-C plug",
+        "earphoneCableConnector": [
+          "FIXED_CABLE"
+        ],
+        "earphoneConnection": "WIRED",
+        "earphoneDriverConfiguration": "1DD",
+        "earphoneMicrophone": [
+          "WITH_MIC"
+        ],
+        "earphoneShellMaterial": [
+          "POLYMER"
+        ],
+        "earphoneSourceConnector": [
+          "USB_C_DAC"
+        ]
+      },
       "firstSeenAt": "2026-11-23T20:50:02.736Z",
       "testedAt": null
     },
@@ -6854,6 +7373,7 @@
         "earphoneConnection": "WIRED",
         "earphoneDriverConfiguration": "1Planar",
         "earphoneDriverDiameter": "14.3mm",
+        "earphoneImpedanceOhm": 17,
         "earphoneMicrophone": [
           "WITHOUT_MIC"
         ],
@@ -6865,7 +7385,8 @@
           "PLUG_35MM",
           "PLUG_44MM"
         ],
-        "earphoneWearType": "OVER_EAR"
+        "earphoneWearType": "OVER_EAR",
+        "earphoneWeightG": 8
       },
       "firstSeenAt": null,
       "testedAt": null
@@ -6883,6 +7404,7 @@
       "aliUrl": null,
       "image": "/images/80aeb402-6eba-4b11-b564-081c42b7188c.avif",
       "values": {
+        "earphoneAnc": false,
         "earphoneCable": "Detachable flat microphone cable, 0.78mm 2-pin to right-angle gold-plated 3.5mm 3-pole plug",
         "earphoneCableConnector": [
           "TWO_PIN_078"
@@ -6890,8 +7412,12 @@
         "earphoneConnection": "WIRED",
         "earphoneDriverConfiguration": "1DD",
         "earphoneDriverDiameter": "10 mm LCP dynamic driver",
+        "earphoneImpedanceOhm": 32,
         "earphoneMicrophone": [
           "WITH_MIC"
+        ],
+        "earphoneShellMaterial": [
+          "POLYMER"
         ],
         "earphoneSourceConnector": [
           "PLUG_35MM"
@@ -6908,7 +7434,7 @@
         "ko": "Kefine",
         "en": "Kefine"
       },
-      "priceKrw": 72600,
+      "priceKrw": 71200,
       "status": "reviewed",
       "saleStatus": "FOR_SALE",
       "aliUrl": "https://s.click.aliexpress.com/e/_c3UkTXPF",
@@ -6971,7 +7497,7 @@
         "earphoneCableConnector": [
           "TWO_PIN_078"
         ],
-        "earphoneChannelBalance": 42.217,
+        "earphoneChannelBalance": 46.055,
         "earphoneConnection": "WIRED",
         "earphoneDriverConfiguration": "3DD",
         "earphoneDriverDiameter": "8mm DD + 6mm DD x2",
@@ -6997,6 +7523,7 @@
         "earphoneValorantFrTags": "좌우 밸런스 주의",
         "earphoneValorantPostAutoeqScore": 77.546,
         "earphoneWearType": "OVER_EAR",
+        "earphoneWeightG": 5,
         "eyejokerRating": "NO_RECOMMENDATION",
         "overallRatingEarphone": "TIER_4",
         "publicReleaseAt": "2026-07-06T15:00:00.000Z"
@@ -7022,7 +7549,7 @@
         "earphoneCableConnector": [
           "TWO_PIN_078"
         ],
-        "earphoneChannelBalance": 88.605,
+        "earphoneChannelBalance": 89.442,
         "earphoneConnection": "WIRED",
         "earphoneDriverConfiguration": "1DD",
         "earphoneDriverDiameter": "10mm",
@@ -7115,9 +7642,27 @@
       "aliUrl": null,
       "image": "/images/81314d47-fe65-456c-b6df-4a27aaf84e1f.avif",
       "values": {
+        "earphoneAnc": false,
+        "earphoneCable": "Furukawa 4-core braided, modular 3.5mm/4.4mm, 1.25m, 0.78mm 2-pin",
+        "earphoneCableConnector": [
+          "TWO_PIN_078"
+        ],
+        "earphoneConnection": "WIRED",
+        "earphoneDriverConfiguration": "2DD+1Planar",
+        "earphoneDriverDiameter": "10mm+6mm",
+        "earphoneImpedanceOhm": 15,
         "earphoneMicrophone": [
           "WITHOUT_MIC"
-        ]
+        ],
+        "earphoneShellMaterial": [
+          "METAL"
+        ],
+        "earphoneSourceConnector": [
+          "PLUG_35MM",
+          "PLUG_44MM"
+        ],
+        "earphoneWearType": "OVER_EAR",
+        "earphoneWeightG": 10
       },
       "firstSeenAt": null,
       "testedAt": null
@@ -7129,7 +7674,7 @@
         "ko": "DITA Audio",
         "en": "DITA Audio"
       },
-      "priceKrw": 213600,
+      "priceKrw": 209800,
       "status": "proposed",
       "saleStatus": "FOR_SALE",
       "aliUrl": null,
@@ -7143,9 +7688,11 @@
         "earphoneConnection": "WIRED",
         "earphoneDriverConfiguration": "1DD",
         "earphoneDriverDiameter": "10mm DD",
+        "earphoneImpedanceOhm": 32,
         "earphoneMicrophone": [
           "WITHOUT_MIC"
         ],
+        "earphoneSensitivityDbSplMw": 108,
         "earphoneShellMaterial": [
           "METAL"
         ],
@@ -7165,7 +7712,7 @@
         "ko": "FIIO",
         "en": "FIIO"
       },
-      "priceKrw": 24200,
+      "priceKrw": 23700,
       "status": "proposed",
       "saleStatus": "FOR_SALE",
       "aliUrl": null,
@@ -7183,10 +7730,15 @@
         "earphoneMicrophone": [
           "WITH_MIC"
         ],
+        "earphoneSensitivityDbSplMw": 106,
+        "earphoneShellMaterial": [
+          "POLYMER"
+        ],
         "earphoneSourceConnector": [
           "PLUG_35MM"
         ],
-        "earphoneWearType": "OPEN_EAR"
+        "earphoneWearType": "OPEN_EAR",
+        "earphoneWeightG": 3.2
       },
       "firstSeenAt": null,
       "testedAt": null
@@ -7199,7 +7751,7 @@
         "en": "Sennheiser"
       },
       "priceKrw": 54900,
-      "status": "arrived",
+      "status": "testing",
       "saleStatus": "FOR_SALE",
       "aliUrl": null,
       "image": "/images/77a9b3c4-65e7-49f8-bb4e-df259e12b43d.avif",
@@ -7232,7 +7784,7 @@
         "ko": "RAPTGO",
         "en": "RAPTGO"
       },
-      "priceKrw": 267400,
+      "priceKrw": 262500,
       "status": "proposed",
       "saleStatus": "FOR_SALE",
       "aliUrl": null,
@@ -7245,6 +7797,8 @@
         ],
         "earphoneConnection": "WIRED",
         "earphoneDriverConfiguration": "1Planar+1PZT",
+        "earphoneDriverDiameter": "14.2mm planar+PZT",
+        "earphoneImpedanceOhm": 15,
         "earphoneMicrophone": [
           "WITHOUT_MIC"
         ],
@@ -7268,18 +7822,23 @@
         "ko": "하이디션 게이밍",
         "en": "Hidition Gaming"
       },
-      "priceKrw": 173300,
+      "priceKrw": 170200,
       "status": "reviewed",
       "saleStatus": "DISCONTINUED",
       "aliUrl": null,
       "image": "/images/ff868d64-c3c5-4480-999c-d032c2808c29.avif",
       "values": {
         "earphoneAnc": false,
+        "earphoneCable": "4-core OFC braided MMCX detachable cable with inline mic, 3.5mm",
+        "earphoneCableConnector": [
+          "MMCX"
+        ],
         "earphoneChannelBalance": 96.261,
         "earphoneConnection": "WIRED",
         "earphoneDriverConfiguration": "1BA",
         "earphoneFrSignature": "균형형",
         "earphoneFrTrebleRisk": "높음",
+        "earphoneImpedanceOhm": 25,
         "earphoneMicrophone": [
           "WITH_MIC"
         ],
@@ -7287,6 +7846,9 @@
         "earphoneOverwatchPostAutoeqScore": 100,
         "earphoneShellMaterial": [
           "POLYMER"
+        ],
+        "earphoneSourceConnector": [
+          "PLUG_35MM"
         ],
         "earphoneValorantFrMatch": 53.062,
         "earphoneValorantFrTags": "단서 대역 대비 약함",
@@ -7306,7 +7868,7 @@
         "ko": "심갓",
         "en": "SIMGOT"
       },
-      "priceKrw": 294200,
+      "priceKrw": 288900,
       "status": "proposed",
       "saleStatus": "FOR_SALE",
       "aliUrl": "https://s.click.aliexpress.com/e/_c382fysl",
@@ -7327,6 +7889,9 @@
         "earphoneShellMaterial": [
           "METAL"
         ],
+        "earphoneSourceConnector": [
+          "PLUG_35MM"
+        ],
         "earphoneWearType": "OVER_EAR"
       },
       "firstSeenAt": null,
@@ -7339,20 +7904,32 @@
         "ko": "HZSOUND",
         "en": "HZSOUND"
       },
-      "priceKrw": 107500,
+      "priceKrw": 105500,
       "status": "proposed",
       "saleStatus": "FOR_SALE",
       "aliUrl": null,
       "image": "/images/78576d87-71e9-41fa-bf57-5f82b20d8999.avif",
       "values": {
+        "earphoneAnc": false,
+        "earphoneCable": "OFC silver-plated 4-core modular cable, 0.78mm 2-pin, 2.5/3.5/4.4mm plugs",
+        "earphoneCableConnector": [
+          "TWO_PIN_078"
+        ],
         "earphoneConnection": "WIRED",
         "earphoneDriverConfiguration": "1DD",
+        "earphoneDriverDiameter": "10mm",
+        "earphoneImpedanceOhm": 32,
         "earphoneMicrophone": [
           "WITH_MIC",
           "WITHOUT_MIC"
         ],
         "earphoneShellMaterial": [
           "METAL"
+        ],
+        "earphoneSourceConnector": [
+          "PLUG_25MM",
+          "PLUG_35MM",
+          "PLUG_44MM"
         ],
         "earphoneWearType": "OVER_EAR"
       },
@@ -7366,7 +7943,7 @@
         "ko": "키위이어스",
         "en": "KiwiEars"
       },
-      "priceKrw": 227100,
+      "priceKrw": 223000,
       "status": "proposed",
       "saleStatus": "FOR_SALE",
       "aliUrl": null,
@@ -7391,7 +7968,8 @@
         "earphoneSourceConnector": [
           "PLUG_35MM"
         ],
-        "earphoneWearType": "OVER_EAR"
+        "earphoneWearType": "OVER_EAR",
+        "earphoneWeightG": 7.1
       },
       "firstSeenAt": null,
       "testedAt": null
@@ -7403,18 +7981,21 @@
         "ko": "Fosi Audio",
         "en": "Fosi Audio"
       },
-      "priceKrw": 120900,
+      "priceKrw": 118700,
       "status": "proposed",
       "saleStatus": "FOR_SALE",
       "aliUrl": "https://s.click.aliexpress.com/e/_c3fvD8Qt",
       "image": "/images/34a879de-3f85-4752-9056-73619541bdde.avif",
       "values": {
+        "earphoneAnc": false,
         "earphoneCable": "4-core 392-strand 5N OFC silver-plated copper cable, 0.78mm 2-pin to 3.5mm gold-plated plug",
         "earphoneCableConnector": [
           "TWO_PIN_078"
         ],
         "earphoneConnection": "WIRED",
         "earphoneDriverConfiguration": "1DD",
+        "earphoneDriverDiameter": "10mm",
+        "earphoneImpedanceOhm": 21,
         "earphoneMicrophone": [
           "WITH_MIC",
           "WITHOUT_MIC"
@@ -7425,7 +8006,8 @@
         "earphoneSourceConnector": [
           "PLUG_35MM"
         ],
-        "earphoneWearType": "OVER_EAR"
+        "earphoneWearType": "OVER_EAR",
+        "earphoneWeightG": 7
       },
       "firstSeenAt": null,
       "testedAt": null
@@ -7437,7 +8019,7 @@
         "ko": "DUNU",
         "en": "DUNU"
       },
-      "priceKrw": 389600,
+      "priceKrw": 382600,
       "status": "proposed",
       "saleStatus": "FOR_SALE",
       "aliUrl": null,
@@ -7524,7 +8106,7 @@
         "ko": "TRN",
         "en": "TRN"
       },
-      "priceKrw": 26900,
+      "priceKrw": 26400,
       "status": "reviewed",
       "saleStatus": "FOR_SALE",
       "aliUrl": null,
@@ -7552,6 +8134,11 @@
         "earphoneShellMaterial": [
           "METAL"
         ],
+        "earphoneSourceConnector": [
+          "PLUG_35MM",
+          "PLUG_44MM",
+          "USB_C_DAC"
+        ],
         "earphoneValorantFrMatch": 66.203,
         "earphoneValorantFrTags": "초고역 강조 주의 · 단서 대역 평탄화 주의",
         "earphoneValorantPostAutoeqScore": 94.586,
@@ -7570,10 +8157,10 @@
         "ko": "Rose Technics",
         "en": "Rose Technics"
       },
-      "priceKrw": 98100,
+      "priceKrw": 96300,
       "status": "proposed",
       "saleStatus": "FOR_SALE",
-      "aliUrl": null,
+      "aliUrl": "https://s.click.aliexpress.com/e/_c2xKBnK9",
       "image": "/images/22ddad20-f9e7-4290-806a-c5b7a7f29541.avif",
       "values": {
         "earphoneAnc": false,
@@ -7664,6 +8251,9 @@
       "values": {
         "earphoneAnc": false,
         "earphoneCable": "1.2m 0.78mm 2Pin 탈착식, 3.5mm",
+        "earphoneCableConnector": [
+          "TWO_PIN_078"
+        ],
         "earphoneConnection": "WIRED",
         "earphoneDriverConfiguration": "1DD",
         "earphoneDriverDiameter": "11mm",
@@ -7674,6 +8264,9 @@
         "earphoneSensitivityDbSplMw": 108,
         "earphoneShellMaterial": [
           "POLYMER"
+        ],
+        "earphoneSourceConnector": [
+          "PLUG_35MM"
         ],
         "earphoneWearType": "OVER_EAR"
       },
@@ -7687,7 +8280,7 @@
         "ko": "TANCHJIM",
         "en": "TANCHJIM"
       },
-      "priceKrw": 29500,
+      "priceKrw": 29000,
       "status": "reviewed",
       "saleStatus": "FOR_SALE",
       "aliUrl": null,
@@ -7736,12 +8329,13 @@
         "ko": "소니",
         "en": "Sony"
       },
-      "priceKrw": 268700,
+      "priceKrw": 263800,
       "status": "proposed",
       "saleStatus": "FOR_SALE",
       "aliUrl": null,
       "image": "/images/8db4ad2b-47a8-4065-9113-ff1cb460b169.avif",
       "values": {
+        "earphoneAnc": false,
         "earphoneConnection": "WIRELESS",
         "earphoneDriverConfiguration": "Planar magnetic",
         "earphoneMicrophone": [
@@ -7750,7 +8344,8 @@
         "earphoneShellMaterial": [
           "POLYMER"
         ],
-        "earphoneWearType": "UNDER_EAR"
+        "earphoneWearType": "UNDER_EAR",
+        "earphoneWeightG": 6.1
       },
       "firstSeenAt": null,
       "testedAt": null
@@ -7762,7 +8357,7 @@
         "ko": "QKZ",
         "en": "QKZ"
       },
-      "priceKrw": 25500,
+      "priceKrw": 25100,
       "status": "reviewed",
       "saleStatus": "FOR_SALE",
       "aliUrl": "https://s.click.aliexpress.com/e/_c30cTNHb",
@@ -7776,8 +8371,10 @@
         "earphoneChannelBalance": 96.544,
         "earphoneConnection": "WIRED",
         "earphoneDriverConfiguration": "1DD",
+        "earphoneDriverDiameter": "10mm",
         "earphoneFrSignature": "차분한 저음형",
         "earphoneFrTrebleRisk": "낮음",
+        "earphoneImpedanceOhm": 22,
         "earphoneMicrophone": [
           "WITH_MIC",
           "WITHOUT_MIC"
@@ -7814,7 +8411,22 @@
       "saleStatus": "FOR_SALE",
       "aliUrl": null,
       "image": "/images/725f32e0-564e-4c1f-9ad2-9a11174d13c4.avif",
-      "values": {},
+      "values": {
+        "earphoneAnc": false,
+        "earphoneCable": "1.7m non-PVC TPE cable",
+        "earphoneConnection": "WIRED",
+        "earphoneDriverConfiguration": "1DD",
+        "earphoneDriverDiameter": "8mm",
+        "earphoneImpedanceOhm": 16,
+        "earphoneSensitivityDbSplMw": 97,
+        "earphoneShellMaterial": [
+          "POLYMER",
+          "METAL"
+        ],
+        "earphoneSourceConnector": [
+          "PLUG_35MM"
+        ]
+      },
       "firstSeenAt": "2026-11-23T20:50:02.736Z",
       "testedAt": null
     },
@@ -7825,12 +8437,13 @@
         "ko": "ZiiGaat",
         "en": "ZiiGaat"
       },
-      "priceKrw": 107500,
+      "priceKrw": 105500,
       "status": "proposed",
       "saleStatus": "FOR_SALE",
       "aliUrl": null,
       "image": "/images/3ad2c99d-0391-40ed-b232-9f06cd493a3a.avif",
       "values": {
+        "earphoneAnc": false,
         "earphoneCable": "1.2m 탈착식 동선",
         "earphoneCableConnector": [
           "OTHER_DETACHABLE"
@@ -7838,11 +8451,16 @@
         "earphoneConnection": "WIRED",
         "earphoneDriverConfiguration": "1DD+4BA",
         "earphoneDriverDiameter": "10mm+4BA",
+        "earphoneImpedanceOhm": 32,
         "earphoneMicrophone": [
           "WITHOUT_MIC"
         ],
+        "earphoneSensitivityDbSplMw": 107,
         "earphoneShellMaterial": [
           "POLYMER"
+        ],
+        "earphoneSourceConnector": [
+          "PLUG_35MM"
         ],
         "earphoneWearType": "OVER_EAR"
       },
@@ -7856,12 +8474,31 @@
         "ko": "Seeaudio",
         "en": "Seeaudio"
       },
-      "priceKrw": 495800,
+      "priceKrw": 486800,
       "status": "proposed",
       "saleStatus": "FOR_SALE",
       "aliUrl": "https://s.click.aliexpress.com/e/_c40TwCmZ",
       "image": "/images/560cf033-6884-4169-86bb-001dc670f115.avif",
-      "values": {},
+      "values": {
+        "earphoneAnc": false,
+        "earphoneCable": "OCC silver-plated HAKUGEI cable, 0.78mm 2-pin, 4.4mm plug",
+        "earphoneCableConnector": [
+          "TWO_PIN_078"
+        ],
+        "earphoneConnection": "WIRED",
+        "earphoneDriverConfiguration": "1DD+3BA",
+        "earphoneImpedanceOhm": 8,
+        "earphoneMicrophone": [
+          "WITHOUT_MIC"
+        ],
+        "earphoneSensitivityDbSplMw": 110,
+        "earphoneShellMaterial": [
+          "POLYMER"
+        ],
+        "earphoneSourceConnector": [
+          "PLUG_44MM"
+        ]
+      },
       "firstSeenAt": "2026-11-23T20:50:02.736Z",
       "testedAt": null
     },
@@ -7872,7 +8509,7 @@
         "ko": "NiceHCK",
         "en": "NiceHCK"
       },
-      "priceKrw": 39000,
+      "priceKrw": 38200,
       "status": "reviewed",
       "saleStatus": "FOR_SALE",
       "aliUrl": null,
@@ -7900,6 +8537,10 @@
         "earphoneShellMaterial": [
           "POLYMER"
         ],
+        "earphoneSourceConnector": [
+          "PLUG_35MM",
+          "USB_C_DAC"
+        ],
         "earphoneValorantFrMatch": 76.698,
         "earphoneValorantPostAutoeqScore": 93.745,
         "earphoneWearType": "OVER_EAR",
@@ -7917,7 +8558,7 @@
         "ko": "마키나오디오",
         "en": "MAKINAaudio"
       },
-      "priceKrw": 186800,
+      "priceKrw": 183400,
       "status": "reviewed",
       "saleStatus": "FOR_SALE",
       "aliUrl": null,
@@ -7978,6 +8619,7 @@
           "WITH_MIC"
         ],
         "earphoneWearType": "UNDER_EAR",
+        "earphoneWeightG": 6.5,
         "eyejokerRating": "ANTICIPATING"
       },
       "firstSeenAt": null,
@@ -7990,7 +8632,7 @@
         "ko": "캔퍼",
         "en": "Canpur"
       },
-      "priceKrw": 180000,
+      "priceKrw": 176800,
       "status": "reviewed",
       "saleStatus": "FOR_SALE",
       "aliUrl": null,
@@ -8045,6 +8687,7 @@
       "aliUrl": "https://s.click.aliexpress.com/e/_c40UKfFP",
       "image": "/images/4e3a6d74-48f7-4241-934f-d42425227686.avif",
       "values": {
+        "earphoneAnc": false,
         "earphoneCable": "5N OCC, 0.78mm 2-pin, 3.5mm",
         "earphoneCableConnector": [
           "TWO_PIN_078"
@@ -8054,11 +8697,13 @@
         "earphoneDriverConfiguration": "1DD+2BA",
         "earphoneFrSignature": "균형형",
         "earphoneFrTrebleRisk": "주의",
+        "earphoneImpedanceOhm": 32,
         "earphoneMicrophone": [
           "WITHOUT_MIC"
         ],
         "earphoneOverwatchFrMatch": 100,
         "earphoneOverwatchPostAutoeqScore": 100,
+        "earphoneSensitivityDbSplMw": 106,
         "earphoneShellMaterial": [
           "POLYMER"
         ],
@@ -8083,12 +8728,30 @@
         "ko": "TRN",
         "en": "TRN"
       },
-      "priceKrw": 174700,
+      "priceKrw": 171500,
       "status": "proposed",
       "saleStatus": "FOR_SALE",
       "aliUrl": "https://s.click.aliexpress.com/e/_c3aOktmd",
       "image": "/images/7c9f3a74-ff74-4cad-af35-0ea4802bb6ab.avif",
-      "values": {},
+      "values": {
+        "earphoneAnc": false,
+        "earphoneCable": "Silver-plated OFC + single-crystal copper hybrid braided cable, 2 strands x 250 cores, 0.78mm 2-pin, 1.2m +/-3cm; swappable 3.5mm/4.4mm plugs",
+        "earphoneCableConnector": [
+          "TWO_PIN_078"
+        ],
+        "earphoneConnection": "WIRED",
+        "earphoneDriverConfiguration": "3DD+1Planar",
+        "earphoneDriverDiameter": "10.5mm+8mm+6mm DD, 6mm planar",
+        "earphoneImpedanceOhm": 16,
+        "earphoneMicrophone": [
+          "WITHOUT_MIC"
+        ],
+        "earphoneSourceConnector": [
+          "PLUG_35MM",
+          "PLUG_44MM"
+        ],
+        "earphoneWearType": "OVER_EAR"
+      },
       "firstSeenAt": "2026-11-23T20:50:02.736Z",
       "testedAt": null
     },
@@ -8106,11 +8769,18 @@
       "image": "/images/a54dc223-6f36-4336-9534-b2367563a43f.avif",
       "values": {
         "earphoneAnc": false,
+        "earphoneCable": "일체형, 인라인 마이크/리모컨, 3.5mm",
+        "earphoneCableConnector": [
+          "FIXED_CABLE"
+        ],
         "earphoneConnection": "WIRED",
         "earphoneDriverConfiguration": "1DD",
         "earphoneMicrophone": [
           "WITH_MIC",
           "WITHOUT_MIC"
+        ],
+        "earphoneSourceConnector": [
+          "PLUG_35MM"
         ],
         "earphoneWearType": "UNDER_EAR"
       },
@@ -8124,7 +8794,7 @@
         "ko": "Shanling",
         "en": "Shanling"
       },
-      "priceKrw": 61800,
+      "priceKrw": 60700,
       "status": "proposed",
       "saleStatus": "FOR_SALE",
       "aliUrl": null,
@@ -8149,7 +8819,8 @@
         "earphoneSourceConnector": [
           "PLUG_35MM"
         ],
-        "earphoneWearType": "OVER_EAR"
+        "earphoneWearType": "OVER_EAR",
+        "earphoneWeightG": 8.6
       },
       "firstSeenAt": null,
       "testedAt": null
@@ -8161,7 +8832,7 @@
         "ko": "OnePlus",
         "en": "OnePlus"
       },
-      "priceKrw": 241800,
+      "priceKrw": 237500,
       "status": "proposed",
       "saleStatus": "FOR_SALE",
       "aliUrl": null,
@@ -8190,7 +8861,7 @@
         "ko": "Juzear",
         "en": "Juzear"
       },
-      "priceKrw": 403100,
+      "priceKrw": 395800,
       "status": "proposed",
       "saleStatus": "FOR_SALE",
       "aliUrl": null,
@@ -8216,7 +8887,8 @@
           "PLUG_35MM",
           "PLUG_44MM"
         ],
-        "earphoneWearType": "OVER_EAR"
+        "earphoneWearType": "OVER_EAR",
+        "earphoneWeightG": 7.1
       },
       "firstSeenAt": null,
       "testedAt": null
@@ -8228,7 +8900,7 @@
         "ko": "TANCHJIM",
         "en": "TANCHJIM"
       },
-      "priceKrw": 174700,
+      "priceKrw": 171500,
       "status": "proposed",
       "saleStatus": "FOR_SALE",
       "aliUrl": null,
@@ -8241,6 +8913,7 @@
         ],
         "earphoneConnection": "WIRED",
         "earphoneDriverConfiguration": "1DD",
+        "earphoneDriverDiameter": "10mm",
         "earphoneImpedanceOhm": 16,
         "earphoneMicrophone": [
           "WITHOUT_MIC"
@@ -8314,7 +8987,7 @@
         "ko": "레이저",
         "en": "RAZER"
       },
-      "priceKrw": 174700,
+      "priceKrw": 171500,
       "status": "arrived",
       "saleStatus": "FOR_SALE",
       "aliUrl": null,
@@ -8324,6 +8997,7 @@
         "earphoneConnection": "WIRELESS",
         "earphoneDriverConfiguration": "1DD",
         "earphoneDriverDiameter": "11mm",
+        "earphoneImpedanceOhm": 32,
         "earphoneMicrophone": [
           "WITH_MIC"
         ],
@@ -8344,7 +9018,7 @@
         "en": "belkin"
       },
       "priceKrw": 46900,
-      "status": "arrived",
+      "status": "testing",
       "saleStatus": "FOR_SALE",
       "aliUrl": null,
       "image": "/images/1e1ebbd6-4200-4648-b16f-f54e6af510a6.avif",
@@ -8361,7 +9035,7 @@
         "ko": "삼성전자",
         "en": "Samsung"
       },
-      "priceKrw": 335900,
+      "priceKrw": 329800,
       "status": "arrived",
       "saleStatus": "FOR_SALE",
       "aliUrl": null,
@@ -8370,13 +9044,15 @@
         "earphoneAnc": true,
         "earphoneConnection": "WIRELESS",
         "earphoneDriverConfiguration": "2-way",
+        "earphoneDriverDiameter": "11mm+5.5x3.5mm tweeter",
         "earphoneMicrophone": [
           "WITH_MIC"
         ],
         "earphoneShellMaterial": [
           "POLYMER"
         ],
-        "earphoneWearType": "UNDER_EAR"
+        "earphoneWearType": "UNDER_EAR",
+        "earphoneWeightG": 5.1
       },
       "firstSeenAt": null,
       "testedAt": null
@@ -8393,7 +9069,9 @@
       "saleStatus": "FOR_SALE",
       "aliUrl": null,
       "image": "/images/24285a32-7ec5-472d-a85e-2dba36229ec9.avif",
-      "values": {},
+      "values": {
+        "earphoneConnection": "WIRED"
+      },
       "firstSeenAt": "2026-11-23T20:50:02.736Z",
       "testedAt": null
     },
@@ -8404,12 +9082,13 @@
         "ko": "GEEK WOLD",
         "en": "GEEK WOLD"
       },
-      "priceKrw": 73900,
+      "priceKrw": 72500,
       "status": "proposed",
       "saleStatus": "FOR_SALE",
       "aliUrl": null,
       "image": null,
       "values": {
+        "earphoneAnc": false,
         "earphoneCable": "1.2 m / 3.5 mm",
         "earphoneConnection": "WIRED",
         "earphoneDriverConfiguration": "2DD + 2PZT BC + 1BA + 1 planar",
@@ -8441,13 +9120,22 @@
       "aliUrl": null,
       "image": "/images/c8095c59-f2f9-4f3d-8cfe-6a6fddad576d.avif",
       "values": {
+        "earphoneAnc": false,
+        "earphoneCable": "4-core single-crystal copper silver-plated, swappable 3.5/4.4mm plugs",
         "earphoneConnection": "WIRED",
         "earphoneDriverConfiguration": "1DD+4BA",
+        "earphoneDriverDiameter": "10mm+4BA",
+        "earphoneImpedanceOhm": 36,
         "earphoneMicrophone": [
           "WITHOUT_MIC"
         ],
+        "earphoneSensitivityDbSplMw": 111,
         "earphoneShellMaterial": [
           "POLYMER"
+        ],
+        "earphoneSourceConnector": [
+          "PLUG_35MM",
+          "PLUG_44MM"
         ],
         "earphoneWearType": "OVER_EAR"
       },
@@ -8461,7 +9149,7 @@
         "ko": "Feaulle",
         "en": "Feaulle"
       },
-      "priceKrw": 37800,
+      "priceKrw": 37100,
       "status": "reviewed",
       "saleStatus": "FOR_SALE",
       "aliUrl": "https://s.click.aliexpress.com/e/_c35TNRYp",
@@ -8469,6 +9157,9 @@
       "values": {
         "earphoneAnc": false,
         "earphoneCable": "1.2m 4심 은도금동 Litz 차폐, 교체형",
+        "earphoneCableConnector": [
+          "TWO_PIN_078"
+        ],
         "earphoneChannelBalance": 95.696,
         "earphoneComfort": "S",
         "earphoneConnection": "WIRED",
@@ -8486,6 +9177,10 @@
         "earphoneOverwatchPostAutoeqScore": 100,
         "earphoneShellMaterial": [
           "METAL"
+        ],
+        "earphoneSourceConnector": [
+          "PLUG_35MM",
+          "USB_C_DAC"
         ],
         "earphoneValorantFrMatch": 40.757,
         "earphoneValorantFrTags": "상단 대역 급감 주의 · 단서 대역 평탄화 주의",
@@ -8554,8 +9249,20 @@
       "status": "proposed",
       "saleStatus": "FOR_SALE",
       "aliUrl": null,
-      "image": null,
-      "values": {},
+      "image": "/images/2343ed01-3e9f-4aa6-b665-1dddbca2d481.avif",
+      "values": {
+        "earphoneCable": "~1.2m; center 30/0.05+15/0.05 single-crystal copper + 10/0.05 silver-plated copper, graphene composite PVC, outer 16*7/0.06 silver-plated single-crystal copper; 0.78mm 2-pin",
+        "earphoneCableConnector": [
+          "TWO_PIN_078"
+        ],
+        "earphoneMicrophone": [
+          "WITHOUT_MIC"
+        ],
+        "earphoneSourceConnector": [
+          "PLUG_35MM",
+          "PLUG_44MM"
+        ]
+      },
       "firstSeenAt": "2026-11-16T19:13:21.419Z",
       "testedAt": null
     },
@@ -8566,7 +9273,7 @@
         "ko": "Technics",
         "en": "Technics"
       },
-      "priceKrw": 403100,
+      "priceKrw": 395800,
       "status": "proposed",
       "saleStatus": "FOR_SALE",
       "aliUrl": null,
@@ -8579,7 +9286,8 @@
         "earphoneMicrophone": [
           "WITH_MIC"
         ],
-        "earphoneWearType": "UNDER_EAR"
+        "earphoneWearType": "UNDER_EAR",
+        "earphoneWeightG": 7
       },
       "firstSeenAt": null,
       "testedAt": null
@@ -8628,7 +9336,7 @@
         "ko": "Questyle",
         "en": "Questyle"
       },
-      "priceKrw": 56100,
+      "priceKrw": 55100,
       "status": "reviewed",
       "saleStatus": "FOR_SALE",
       "aliUrl": null,
@@ -8672,7 +9380,7 @@
         "ko": "Google",
         "en": "Google"
       },
-      "priceKrw": 307700,
+      "priceKrw": 302100,
       "status": "proposed",
       "saleStatus": "FOR_SALE",
       "aliUrl": null,
@@ -8684,6 +9392,9 @@
         "earphoneDriverDiameter": "11mm",
         "earphoneMicrophone": [
           "WITH_MIC"
+        ],
+        "earphoneShellMaterial": [
+          "POLYMER"
         ],
         "earphoneWearType": "UNDER_EAR",
         "earphoneWeightG": 4.7
@@ -8698,12 +9409,17 @@
         "ko": "ZiiGaat",
         "en": "ZiiGaat"
       },
-      "priceKrw": 307700,
+      "priceKrw": 302100,
       "status": "proposed",
       "saleStatus": "FOR_SALE",
       "aliUrl": "https://s.click.aliexpress.com/e/_c4lUyEIx",
       "image": "/images/2f0e90ab-70a6-40f7-afa3-061b5d472a2c.avif",
       "values": {
+        "earphoneAnc": false,
+        "earphoneCable": "Detachable high-purity OFC cable, 0.78mm 2-pin, 3.5mm",
+        "earphoneCableConnector": [
+          "TWO_PIN_078"
+        ],
         "earphoneConnection": "WIRED",
         "earphoneDriverConfiguration": "1DD+3BA",
         "earphoneDriverDiameter": "10mm+3BA",
@@ -8713,6 +9429,9 @@
         ],
         "earphoneShellMaterial": [
           "POLYMER"
+        ],
+        "earphoneSourceConnector": [
+          "PLUG_35MM"
         ],
         "earphoneWearType": "OVER_EAR"
       },
@@ -8732,7 +9451,19 @@
       "aliUrl": null,
       "image": "/images/457d95b9-bef6-4111-a851-a680cba63454.avif",
       "values": {
-        "earphoneAnc": false
+        "earphoneAnc": false,
+        "earphoneCable": "Flat tangle-resistant cable with inline remote/mic, 3.5mm plug",
+        "earphoneCableConnector": [
+          "FIXED_CABLE"
+        ],
+        "earphoneConnection": "WIRED",
+        "earphoneMicrophone": [
+          "WITH_MIC"
+        ],
+        "earphoneSourceConnector": [
+          "PLUG_35MM"
+        ],
+        "earphoneWearType": "UNDER_EAR"
       },
       "firstSeenAt": "2026-11-16T19:13:21.419Z",
       "testedAt": null
@@ -8744,7 +9475,7 @@
         "ko": "Tripowin",
         "en": "Tripowin"
       },
-      "priceKrw": 39000,
+      "priceKrw": 38300,
       "status": "reviewed",
       "saleStatus": "FOR_SALE",
       "aliUrl": "https://s.click.aliexpress.com/e/_c3PR5vpl",
@@ -8780,6 +9511,7 @@
         "earphoneValorantFrTags": "단서 대역 대비 약함",
         "earphoneValorantPostAutoeqScore": 95.013,
         "earphoneWearType": "OVER_EAR",
+        "earphoneWeightG": 4.1,
         "eyejokerRating": "RECOMMENDED",
         "overallRatingEarphone": "FLAWLESS",
         "publicReleaseAt": "2026-06-19T20:14:00.000Z"
@@ -8794,7 +9526,7 @@
         "ko": "qdc × FitEar",
         "en": "qdc × FitEar"
       },
-      "priceKrw": 327800,
+      "priceKrw": 321900,
       "status": "reviewed",
       "saleStatus": "FOR_SALE",
       "aliUrl": null,
@@ -8842,7 +9574,7 @@
         "ko": "XENNS",
         "en": "XENNS"
       },
-      "priceKrw": 482400,
+      "priceKrw": 473600,
       "status": "reviewed",
       "saleStatus": "FOR_SALE",
       "aliUrl": "https://s.click.aliexpress.com/e/_c4ag2jFp",
@@ -8900,10 +9632,18 @@
       "values": {
         "earphoneAnc": false,
         "earphoneCable": "1.2m, 3.5mm 4극, 3버튼 리모컨/마이크",
+        "earphoneCableConnector": [
+          "FIXED_CABLE"
+        ],
         "earphoneConnection": "WIRED",
+        "earphoneDriverConfiguration": "2DD",
+        "earphoneDriverDiameter": "11mm+8mm",
         "earphoneImpedanceOhm": 32,
         "earphoneMicrophone": [
           "WITH_MIC"
+        ],
+        "earphoneSourceConnector": [
+          "PLUG_35MM"
         ],
         "earphoneWearType": "UNDER_EAR"
       },
@@ -8917,7 +9657,7 @@
         "ko": "애플",
         "en": "Apple"
       },
-      "priceKrw": 334600,
+      "priceKrw": 328500,
       "status": "proposed",
       "saleStatus": "FOR_SALE",
       "aliUrl": null,
@@ -8953,7 +9693,7 @@
         "earphoneCableConnector": [
           "TWO_PIN_078"
         ],
-        "earphoneChannelBalance": 47.438,
+        "earphoneChannelBalance": 51.751,
         "earphoneConnection": "WIRED",
         "earphoneDriverConfiguration": "1DD",
         "earphoneDriverDiameter": "10mm",
@@ -8997,6 +9737,7 @@
       "aliUrl": null,
       "image": "/images/9d03831f-0e75-4e0f-8254-b40723779d40.avif",
       "values": {
+        "earphoneAnc": false,
         "earphoneCable": "0.78mm 2-pin, 4.4mm 밸런스 케이블 + 3.5mm 어댑터",
         "earphoneCableConnector": [
           "TWO_PIN_078"
@@ -9027,18 +9768,21 @@
         "ko": "TRN",
         "en": "TRN"
       },
-      "priceKrw": 282200,
+      "priceKrw": 277000,
       "status": "proposed",
       "saleStatus": "FOR_SALE",
       "aliUrl": "https://s.click.aliexpress.com/e/_c2ybK5Kd",
       "image": "/images/34aa5e13-0cb7-445b-b121-6715c1982abd.avif",
       "values": {
+        "earphoneAnc": false,
         "earphoneCable": "356-core four-strand high-purity copper-silver mixed detachable 2Pin-S (QDC-style) cable with 2.5/3.5/4.4mm interchangeable plugs",
         "earphoneCableConnector": [
           "QDC_2PIN"
         ],
         "earphoneConnection": "WIRED",
         "earphoneDriverConfiguration": "1Planar",
+        "earphoneDriverDiameter": "14.6mm",
+        "earphoneImpedanceOhm": 32,
         "earphoneMicrophone": [
           "WITHOUT_MIC"
         ],
@@ -9062,7 +9806,7 @@
         "ko": "Shure",
         "en": "Shure"
       },
-      "priceKrw": 1342300,
+      "priceKrw": 1317900,
       "status": "reviewed",
       "saleStatus": "DISCONTINUED",
       "aliUrl": null,
@@ -9096,6 +9840,7 @@
         "earphoneValorantFrTags": "상단 대역 급감 주의 · 발소리 대역 약함",
         "earphoneValorantPostAutoeqScore": 67.823,
         "earphoneWearType": "OVER_EAR",
+        "earphoneWeightG": 4.3,
         "eyejokerRating": "MILD_RECOMMENDATION",
         "overallRatingEarphone": "TIER_3",
         "publicReleaseAt": "2026-07-15T15:00:00.000Z"
@@ -9123,6 +9868,7 @@
         ],
         "earphoneConnection": "WIRED",
         "earphoneDriverConfiguration": "2DD",
+        "earphoneDriverDiameter": "12.5mm x2",
         "earphoneImpedanceOhm": 12,
         "earphoneMicrophone": [
           "WITHOUT_MIC"
@@ -9146,7 +9892,7 @@
         "ko": "DUNU",
         "en": "DUNU"
       },
-      "priceKrw": 134400,
+      "priceKrw": 131900,
       "status": "proposed",
       "saleStatus": "FOR_SALE",
       "aliUrl": null,
@@ -9164,6 +9910,7 @@
         "earphoneMicrophone": [
           "WITHOUT_MIC"
         ],
+        "earphoneSensitivityDbSplMw": 108,
         "earphoneShellMaterial": [
           "METAL"
         ],
@@ -9182,7 +9929,7 @@
         "ko": "Devialet",
         "en": "Devialet"
       },
-      "priceKrw": 603300,
+      "priceKrw": 592400,
       "status": "proposed",
       "saleStatus": "FOR_SALE",
       "aliUrl": null,
@@ -9211,18 +9958,21 @@
         "ko": "SuperTFZ",
         "en": "SuperTFZ"
       },
-      "priceKrw": 106100,
+      "priceKrw": 104200,
       "status": "proposed",
       "saleStatus": "FOR_SALE",
       "aliUrl": null,
       "image": "/images/2cb7026d-7333-4a4e-b384-509c6649d8a3.avif",
       "values": {
+        "earphoneAnc": false,
         "earphoneCable": "1.2m silver-plated 4-strand detachable cable, 0.78mm 2-pin to 3.5mm SE",
         "earphoneCableConnector": [
           "TWO_PIN_078"
         ],
         "earphoneConnection": "WIRED",
         "earphoneDriverConfiguration": "1DD",
+        "earphoneDriverDiameter": "10mm",
+        "earphoneImpedanceOhm": 32,
         "earphoneMicrophone": [
           "WITHOUT_MIC"
         ],
@@ -9244,7 +9994,7 @@
         "ko": "7Hz",
         "en": "7Hz"
       },
-      "priceKrw": 200200,
+      "priceKrw": 196600,
       "status": "proposed",
       "saleStatus": "FOR_SALE",
       "aliUrl": "https://s.click.aliexpress.com/e/_c3oXXNuv",
@@ -9268,7 +10018,8 @@
         "earphoneSourceConnector": [
           "PLUG_35MM"
         ],
-        "earphoneWearType": "OVER_EAR"
+        "earphoneWearType": "OVER_EAR",
+        "earphoneWeightG": 7.8
       },
       "firstSeenAt": null,
       "testedAt": null
@@ -9330,20 +10081,30 @@
         "ko": "ZiiGaat",
         "en": "ZiiGaat"
       },
-      "priceKrw": 30900,
+      "priceKrw": 30300,
       "status": "proposed",
       "saleStatus": "DISCONTINUED",
       "aliUrl": null,
       "image": "/images/caf0bcfb-f883-4f48-bd14-d75e5a2f9b8d.avif",
       "values": {
         "earphoneAnc": false,
+        "earphoneCable": "0.78mm 2-pin, 3.5mm",
+        "earphoneCableConnector": [
+          "TWO_PIN_078"
+        ],
         "earphoneConnection": "WIRED",
         "earphoneDriverConfiguration": "1DD",
+        "earphoneDriverDiameter": "10mm",
+        "earphoneImpedanceOhm": 32,
         "earphoneMicrophone": [
           "WITHOUT_MIC"
         ],
+        "earphoneSensitivityDbSplMw": 107,
         "earphoneShellMaterial": [
           "POLYMER"
+        ],
+        "earphoneSourceConnector": [
+          "PLUG_35MM"
         ],
         "earphoneWearType": "OVER_EAR"
       },
@@ -9357,7 +10118,7 @@
         "ko": "NF ACOUS",
         "en": "NF ACOUS"
       },
-      "priceKrw": 106100,
+      "priceKrw": 104200,
       "status": "proposed",
       "saleStatus": "FOR_SALE",
       "aliUrl": null,
@@ -9370,6 +10131,7 @@
         ],
         "earphoneConnection": "WIRED",
         "earphoneDriverConfiguration": "1DD",
+        "earphoneDriverDiameter": "10mm",
         "earphoneImpedanceOhm": 32,
         "earphoneMicrophone": [
           "WITHOUT_MIC"
@@ -9417,6 +10179,7 @@
         "earphoneOverwatchFrMatch": 82.549,
         "earphoneOverwatchFrTags": "저역 비중 높음",
         "earphoneOverwatchPostAutoeqScore": 100,
+        "earphoneSensitivityDbSplMw": 112,
         "earphoneShellMaterial": [
           "POLYMER"
         ],
@@ -9442,7 +10205,7 @@
         "ko": "Technics",
         "en": "Technics"
       },
-      "priceKrw": 403100,
+      "priceKrw": 395800,
       "status": "proposed",
       "saleStatus": "FOR_SALE",
       "aliUrl": null,
@@ -9471,22 +10234,26 @@
         "ko": "Tipsy",
         "en": "Tipsy"
       },
-      "priceKrw": 253900,
+      "priceKrw": 249300,
       "status": "proposed",
       "saleStatus": "FOR_SALE",
       "aliUrl": null,
       "image": "/images/2454a10c-4c0e-4b08-9b1e-9a9ea4b182d7.avif",
       "values": {
+        "earphoneAnc": false,
         "earphoneCable": "Quad-braided high-purity alloyed copper detachable cable, 0.78mm 2-pin, 3.5mm",
         "earphoneCableConnector": [
           "TWO_PIN_078"
         ],
         "earphoneConnection": "WIRED",
         "earphoneDriverConfiguration": "1DD+2BA",
+        "earphoneDriverDiameter": "9.2mm+2BA",
+        "earphoneImpedanceOhm": 17,
         "earphoneMicrophone": [
           "WITH_MIC",
           "WITHOUT_MIC"
         ],
+        "earphoneSensitivityDbSplMw": 105,
         "earphoneShellMaterial": [
           "POLYMER"
         ],
@@ -9514,13 +10281,15 @@
         "earphoneAnc": false,
         "earphoneConnection": "WIRELESS",
         "earphoneDriverConfiguration": "1DD",
+        "earphoneDriverDiameter": "10mm",
         "earphoneMicrophone": [
           "WITH_MIC"
         ],
         "earphoneShellMaterial": [
           "OTHER"
         ],
-        "earphoneWearType": "UNDER_EAR"
+        "earphoneWearType": "UNDER_EAR",
+        "earphoneWeightG": 5.2
       },
       "firstSeenAt": null,
       "testedAt": null
@@ -9533,7 +10302,7 @@
         "en": "JBL"
       },
       "priceKrw": 39900,
-      "status": "arrived",
+      "status": "testing",
       "saleStatus": "FOR_SALE",
       "aliUrl": null,
       "image": "/images/17173304-8ecd-4020-88db-670c2b0ecc0d.avif",
@@ -9575,6 +10344,9 @@
       "values": {
         "earphoneAnc": false,
         "earphoneCable": "약 1.2m Y형, 3.5mm 4극, 리모컨/마이크",
+        "earphoneCableConnector": [
+          "FIXED_CABLE"
+        ],
         "earphoneConnection": "WIRED",
         "earphoneDriverConfiguration": "1DD",
         "earphoneDriverDiameter": "9mm",
@@ -9583,6 +10355,9 @@
           "WITH_MIC"
         ],
         "earphoneSensitivityDbSplMw": 103,
+        "earphoneSourceConnector": [
+          "PLUG_35MM"
+        ],
         "earphoneWearType": "UNDER_EAR"
       },
       "firstSeenAt": null,
@@ -9595,10 +10370,10 @@
         "ko": "SOFTEARS",
         "en": "SOFTEARS"
       },
-      "priceKrw": 376200,
+      "priceKrw": 369400,
       "status": "proposed",
       "saleStatus": "FOR_SALE",
-      "aliUrl": null,
+      "aliUrl": "https://s.click.aliexpress.com/e/_c3hJqoOt",
       "image": "/images/a63272f0-9696-4d08-914b-64268b1a5908.avif",
       "values": {
         "earphoneAnc": false,
@@ -9631,7 +10406,7 @@
         "ko": "HiBy",
         "en": "HiBy"
       },
-      "priceKrw": 65800,
+      "priceKrw": 64600,
       "status": "proposed",
       "saleStatus": "FOR_SALE",
       "aliUrl": null,
@@ -9674,12 +10449,15 @@
       "aliUrl": null,
       "image": "/images/f283451d-102d-4cad-8dd5-673444ef7c11.avif",
       "values": {
+        "earphoneAnc": false,
         "earphoneCable": "High-purity silver-plated copper cable, 0.78mm 2-pin, swappable 3.5/4.4mm plugs",
         "earphoneCableConnector": [
           "TWO_PIN_078"
         ],
         "earphoneConnection": "WIRED",
         "earphoneDriverConfiguration": "1DD",
+        "earphoneDriverDiameter": "10mm",
+        "earphoneImpedanceOhm": 22,
         "earphoneMicrophone": [
           "WITHOUT_MIC"
         ],
@@ -9690,7 +10468,8 @@
           "PLUG_35MM",
           "PLUG_44MM"
         ],
-        "earphoneWearType": "OVER_EAR"
+        "earphoneWearType": "OVER_EAR",
+        "earphoneWeightG": 6.6
       },
       "firstSeenAt": null,
       "testedAt": null
@@ -9702,13 +10481,14 @@
         "ko": "에이수스",
         "en": "ASUS"
       },
-      "priceKrw": 309000,
+      "priceKrw": 303400,
       "status": "proposed",
       "saleStatus": "FOR_SALE",
       "aliUrl": null,
       "image": "/images/0669bf7e-2fef-40f4-a49f-35c2ce327751.avif",
       "values": {
         "as": 1,
+        "earphoneAnc": false,
         "earphoneConnection": "WIRELESS",
         "earphoneDriverConfiguration": "1DD",
         "earphoneDriverDiameter": "14mm DD",
@@ -9716,7 +10496,8 @@
         "earphoneMicrophone": [
           "WITH_MIC"
         ],
-        "earphoneWearType": "OPEN_EAR"
+        "earphoneWearType": "OPEN_EAR",
+        "earphoneWeightG": 11
       },
       "firstSeenAt": null,
       "testedAt": null
@@ -9728,7 +10509,7 @@
         "ko": "JBL",
         "en": "JBL"
       },
-      "priceKrw": 134300,
+      "priceKrw": 131900,
       "status": "proposed",
       "saleStatus": "FOR_SALE",
       "aliUrl": null,
@@ -9737,6 +10518,7 @@
         "earphoneConnection": "WIRELESS",
         "earphoneDriverConfiguration": "1DD",
         "earphoneDriverDiameter": "6.8mm",
+        "earphoneImpedanceOhm": 16,
         "earphoneMicrophone": [
           "WITH_MIC"
         ],
@@ -9756,7 +10538,7 @@
         "ko": "LETSHUOER",
         "en": "LETSHUOER"
       },
-      "priceKrw": 253900,
+      "priceKrw": 249300,
       "status": "proposed",
       "saleStatus": "FOR_SALE",
       "aliUrl": null,
@@ -9770,6 +10552,7 @@
         "earphoneConnection": "WIRED",
         "earphoneDriverConfiguration": "1Planar",
         "earphoneDriverDiameter": "15.5mm planar",
+        "earphoneImpedanceOhm": 20,
         "earphoneMicrophone": [
           "WITHOUT_MIC"
         ],
@@ -9804,7 +10587,7 @@
         "earphoneCableConnector": [
           "TWO_PIN_075"
         ],
-        "earphoneChannelBalance": 77.032,
+        "earphoneChannelBalance": 84.219,
         "earphoneConnection": "WIRED",
         "earphoneDriverConfiguration": "1DD",
         "earphoneDriverDiameter": "10mm",
@@ -9821,12 +10604,15 @@
         "earphoneShellMaterial": [
           "POLYMER"
         ],
+        "earphoneSourceConnector": [
+          "PLUG_35MM"
+        ],
         "earphoneValorantFrMatch": 61.288,
         "earphoneValorantFrTags": "단서 대역 평탄화 주의 · 단서 대역 대비 약함",
         "earphoneValorantPostAutoeqScore": 92.335,
         "earphoneWearType": "OVER_EAR",
         "eyejokerRating": "MILD_RECOMMENDATION",
-        "overallRatingEarphone": "TIER_2",
+        "overallRatingEarphone": "TIER_1",
         "publicReleaseAt": "2026-09-23T15:47:00.000Z"
       },
       "firstSeenAt": null,
@@ -9856,6 +10642,7 @@
         "earphoneDriverDiameter": "10mm LCP+PU dynamic driver",
         "earphoneFrSignature": "균형형",
         "earphoneFrTrebleRisk": "주의",
+        "earphoneImpedanceOhm": 32,
         "earphoneMicrophone": [
           "WITH_MIC"
         ],
@@ -9878,13 +10665,29 @@
       "testedAt": null
     },
     {
+      "id": "aaf89eb2-7f27-466f-85ec-d47f992c7ad4",
+      "name": "KAISER",
+      "manufacturer": {
+        "ko": "TANCHJIM",
+        "en": "TANCHJIM"
+      },
+      "priceKrw": 165500,
+      "status": "proposed",
+      "saleStatus": "FOR_SALE",
+      "aliUrl": null,
+      "image": null,
+      "values": {},
+      "firstSeenAt": "2026-12-11T16:26:09.676Z",
+      "testedAt": null
+    },
+    {
       "id": "adafd39d-44eb-40c3-a1d3-c6e62389e078",
       "name": "Zen Air Pro",
       "manufacturer": {
         "ko": "Creative",
         "en": "Creative"
       },
-      "priceKrw": 94000,
+      "priceKrw": 92300,
       "status": "arrived",
       "saleStatus": "FOR_SALE",
       "aliUrl": null,
@@ -9900,9 +10703,26 @@
         "earphoneShellMaterial": [
           "POLYMER"
         ],
-        "earphoneWearType": "UNDER_EAR"
+        "earphoneWearType": "UNDER_EAR",
+        "earphoneWeightG": 5.33
       },
       "firstSeenAt": null,
+      "testedAt": null
+    },
+    {
+      "id": "ade17ae9-c675-480d-ac87-de7143e17b38",
+      "name": "EDX Lite",
+      "manufacturer": {
+        "ko": "KZ",
+        "en": "KZ"
+      },
+      "priceKrw": 6900,
+      "status": "proposed",
+      "saleStatus": "FOR_SALE",
+      "aliUrl": null,
+      "image": null,
+      "values": {},
+      "firstSeenAt": "2026-12-11T16:26:09.676Z",
       "testedAt": null
     },
     {
@@ -9918,19 +10738,24 @@
       "aliUrl": null,
       "image": "/images/a6192b6a-f006-4b63-a072-f714dd80ee1a.avif",
       "values": {
+        "earphoneAnc": false,
+        "earphoneCable": "1.5m non-PVC TPE mic cable, L-shaped 3.5mm plug; 3.5mm-to-USB-C DAC and USB-A adapters included",
         "earphoneCableConnector": [
           "FIXED_CABLE"
         ],
         "earphoneConnection": "WIRED",
         "earphoneDriverConfiguration": "1DD",
         "earphoneDriverDiameter": "8mm DD",
+        "earphoneImpedanceOhm": 16,
         "earphoneMicrophone": [
           "WITH_MIC"
         ],
+        "earphoneSensitivityDbSplMw": 97,
         "earphoneSourceConnector": [
           "PLUG_35MM",
           "USB_C_DAC"
-        ]
+        ],
+        "earphoneWearType": "UNDER_EAR"
       },
       "firstSeenAt": null,
       "testedAt": null
@@ -9942,7 +10767,7 @@
         "ko": "Meze Audio",
         "en": "Meze Audio"
       },
-      "priceKrw": 213600,
+      "priceKrw": 209800,
       "status": "proposed",
       "saleStatus": "FOR_SALE",
       "aliUrl": null,
@@ -9997,6 +10822,7 @@
         "earphoneMicrophone": [
           "WITHOUT_MIC"
         ],
+        "earphoneSensitivityDbSplMw": 113,
         "earphoneShellMaterial": [
           "POLYMER"
         ],
@@ -10017,7 +10843,7 @@
         "ko": "DUNU",
         "en": "DUNU"
       },
-      "priceKrw": 255300,
+      "priceKrw": 250600,
       "status": "proposed",
       "saleStatus": "FOR_SALE",
       "aliUrl": null,
@@ -10036,6 +10862,9 @@
           "WITHOUT_MIC"
         ],
         "earphoneSensitivityDbSplMw": 105,
+        "earphoneShellMaterial": [
+          "POLYMER"
+        ],
         "earphoneSourceConnector": [
           "PLUG_35MM",
           "PLUG_44MM"
@@ -10062,6 +10891,7 @@
         "earphoneAnc": false,
         "earphoneConnection": "WIRELESS",
         "earphoneDriverConfiguration": "1DD",
+        "earphoneDriverDiameter": "10mm",
         "earphoneMicrophone": [
           "WITH_MIC"
         ],
@@ -10077,7 +10907,7 @@
         "ko": "ZiiGaat",
         "en": "ZiiGaat"
       },
-      "priceKrw": 442000,
+      "priceKrw": 434000,
       "status": "proposed",
       "saleStatus": "FOR_SALE",
       "aliUrl": "https://s.click.aliexpress.com/e/_c4PWulsj",
@@ -10091,6 +10921,7 @@
         "earphoneConnection": "WIRED",
         "earphoneDriverConfiguration": "1DD+2BA+2Planar",
         "earphoneDriverDiameter": "10mm DD + 2BA + 2Planar",
+        "earphoneImpedanceOhm": 24,
         "earphoneMicrophone": [
           "WITHOUT_MIC"
         ],
@@ -10119,6 +10950,7 @@
       "aliUrl": null,
       "image": "/images/7ee48c4e-d5b5-4b46-99bb-b698bab27c39.avif",
       "values": {
+        "earphoneAnc": false,
         "earphoneCable": "1.2m 은도금 OFC, 0.78mm 2-pin, 3.5mm",
         "earphoneCableConnector": [
           "TWO_PIN_078"
@@ -10130,6 +10962,9 @@
         "earphoneMicrophone": [
           "WITH_MIC",
           "WITHOUT_MIC"
+        ],
+        "earphoneShellMaterial": [
+          "METAL"
         ],
         "earphoneSourceConnector": [
           "PLUG_35MM"
@@ -10146,7 +10981,7 @@
         "ko": "DUNU",
         "en": "DUNU"
       },
-      "priceKrw": 107500,
+      "priceKrw": 105500,
       "status": "proposed",
       "saleStatus": "FOR_SALE",
       "aliUrl": null,
@@ -10177,13 +11012,42 @@
       "testedAt": null
     },
     {
+      "id": "b623176b-f159-45e3-aafa-6b28ca876088",
+      "name": "TAT2200",
+      "manufacturer": {
+        "ko": "필립스",
+        "en": "Philips"
+      },
+      "priceKrw": null,
+      "status": "arrived",
+      "saleStatus": "FOR_SALE",
+      "aliUrl": null,
+      "image": "/images/06f73a7d-fcc4-48ae-8558-146f6161b2ec.avif",
+      "values": {
+        "earphoneAnc": true,
+        "earphoneConnection": "TRUE_WIRELESS",
+        "earphoneDriverConfiguration": "1DD",
+        "earphoneDriverDiameter": "10mm DD",
+        "earphoneImpedanceOhm": 16,
+        "earphoneMicrophone": [
+          "WITH_MIC"
+        ],
+        "earphoneSensitivityDbSplMw": 105,
+        "earphoneShellMaterial": [
+          "POLYMER"
+        ]
+      },
+      "firstSeenAt": "2026-12-11T16:26:09.676Z",
+      "testedAt": null
+    },
+    {
       "id": "b6e111ad-3692-4c39-9d99-53932c3f5b70",
       "name": "Iris 2.0",
       "manufacturer": {
         "ko": "FAAEAL",
         "en": "FAAEAL"
       },
-      "priceKrw": 15500,
+      "priceKrw": 15300,
       "status": "proposed",
       "saleStatus": "FOR_SALE",
       "aliUrl": null,
@@ -10197,9 +11061,13 @@
         "earphoneConnection": "WIRED",
         "earphoneDriverConfiguration": "1DD",
         "earphoneDriverDiameter": "15.4mm",
+        "earphoneImpedanceOhm": 32,
         "earphoneMicrophone": [
           "WITH_MIC",
           "WITHOUT_MIC"
+        ],
+        "earphoneShellMaterial": [
+          "POLYMER"
         ],
         "earphoneSourceConnector": [
           "PLUG_35MM"
@@ -10216,7 +11084,7 @@
         "ko": "키위이어스",
         "en": "KiwiEars"
       },
-      "priceKrw": 119600,
+      "priceKrw": 117400,
       "status": "proposed",
       "saleStatus": "FOR_SALE",
       "aliUrl": null,
@@ -10253,7 +11121,7 @@
         "ko": "Kefine",
         "en": "Kefine"
       },
-      "priceKrw": 119600,
+      "priceKrw": 117400,
       "status": "proposed",
       "saleStatus": "FOR_SALE",
       "aliUrl": "https://s.click.aliexpress.com/e/_c3TdqDwd",
@@ -10292,7 +11160,7 @@
         "ko": "Punch Audio",
         "en": "Punch Audio"
       },
-      "priceKrw": 442000,
+      "priceKrw": 434000,
       "status": "proposed",
       "saleStatus": "FOR_SALE",
       "aliUrl": null,
@@ -10306,8 +11174,12 @@
         "earphoneConnection": "WIRED",
         "earphoneDriverConfiguration": "2DD+2BA+1Planar",
         "earphoneDriverDiameter": "2DD + 2BA + 1 planar",
+        "earphoneImpedanceOhm": 9,
         "earphoneMicrophone": [
           "WITHOUT_MIC"
+        ],
+        "earphoneShellMaterial": [
+          "POLYMER"
         ],
         "earphoneSourceConnector": [
           "PLUG_35MM",
@@ -10362,7 +11234,7 @@
         "ko": "트루스이어",
         "en": "TRUTHEAR"
       },
-      "priceKrw": 106100,
+      "priceKrw": 104200,
       "status": "proposed",
       "saleStatus": "FOR_SALE",
       "aliUrl": null,
@@ -10413,6 +11285,7 @@
         "earphoneComfort": "A",
         "earphoneConnection": "WIRED",
         "earphoneDriverConfiguration": "1DD",
+        "earphoneDriverDiameter": "5mm",
         "earphoneFrSignature": "차분형",
         "earphoneFrTrebleRisk": "낮음",
         "earphoneImpedanceOhm": 16,
@@ -10448,18 +11321,20 @@
         "ko": "CVJ",
         "en": "CVJ"
       },
-      "priceKrw": 107500,
+      "priceKrw": 105500,
       "status": "proposed",
       "saleStatus": "FOR_SALE",
       "aliUrl": null,
       "image": "/images/f523808d-05d2-47b7-8cb7-e8601c99476e.avif",
       "values": {
+        "earphoneAnc": false,
         "earphoneCable": "400-core 5N OFC modular cable, 0.75mm 2-pin, interchangeable 2.5/3.5/4.4mm plugs",
         "earphoneCableConnector": [
           "TWO_PIN_075"
         ],
         "earphoneConnection": "WIRED",
         "earphoneDriverConfiguration": "1DD+4BA",
+        "earphoneImpedanceOhm": 22,
         "earphoneMicrophone": [
           "WITHOUT_MIC"
         ],
@@ -10483,7 +11358,7 @@
         "ko": "AFUL",
         "en": "AFUL"
       },
-      "priceKrw": 294200,
+      "priceKrw": 288900,
       "status": "proposed",
       "saleStatus": "FOR_SALE",
       "aliUrl": "https://s.click.aliexpress.com/e/_c4p4nutP",
@@ -10496,6 +11371,7 @@
         ],
         "earphoneConnection": "WIRED",
         "earphoneDriverConfiguration": "1DD+4BA",
+        "earphoneDriverDiameter": "8mm+4BA",
         "earphoneImpedanceOhm": 35,
         "earphoneMicrophone": [
           "WITHOUT_MIC"
@@ -10546,6 +11422,9 @@
         "earphoneShellMaterial": [
           "POLYMER"
         ],
+        "earphoneSourceConnector": [
+          "PLUG_35MM"
+        ],
         "earphoneValorantFrMatch": 88.006,
         "earphoneValorantFrTags": "초고역 강조 주의",
         "earphoneValorantPostAutoeqScore": 87.324,
@@ -10564,7 +11443,7 @@
         "ko": "심갓",
         "en": "SIMGOT"
       },
-      "priceKrw": 64400,
+      "priceKrw": 63100,
       "status": "reviewed",
       "saleStatus": "FOR_SALE",
       "aliUrl": "https://s.click.aliexpress.com/e/_c3uhYQsP",
@@ -10612,7 +11491,7 @@
         "ko": "NiceHCK",
         "en": "NiceHCK"
       },
-      "priceKrw": 36300,
+      "priceKrw": 35600,
       "status": "proposed",
       "saleStatus": "FOR_SALE",
       "aliUrl": null,
@@ -10650,7 +11529,7 @@
         "ko": "키위이어스",
         "en": "KiwiEars"
       },
-      "priceKrw": 401700,
+      "priceKrw": 394500,
       "status": "proposed",
       "saleStatus": "FOR_SALE",
       "aliUrl": null,
@@ -10668,6 +11547,9 @@
         "earphoneMicrophone": [
           "WITHOUT_MIC"
         ],
+        "earphoneShellMaterial": [
+          "POLYMER"
+        ],
         "earphoneSourceConnector": [
           "PLUG_35MM",
           "PLUG_44MM"
@@ -10684,18 +11566,21 @@
         "ko": "Binary Acoustics",
         "en": "Binary Acoustics"
       },
-      "priceKrw": 267400,
+      "priceKrw": 262500,
       "status": "proposed",
       "saleStatus": "FOR_SALE",
       "aliUrl": null,
       "image": "/images/f18e301d-86fb-4e6e-9551-dc634ba91fa9.avif",
       "values": {
+        "earphoneAnc": false,
         "earphoneCable": "Silver-plated OFC cable, 0.78mm 2-pin; 3.5mm or 4.4mm termination option",
         "earphoneCableConnector": [
           "TWO_PIN_078"
         ],
         "earphoneConnection": "WIRED",
         "earphoneDriverConfiguration": "1DD+3BA",
+        "earphoneDriverDiameter": "8mm+3BA",
+        "earphoneImpedanceOhm": 12,
         "earphoneMicrophone": [
           "WITHOUT_MIC"
         ],
@@ -10718,18 +11603,20 @@
         "ko": "AFUL",
         "en": "AFUL"
       },
-      "priceKrw": 321100,
+      "priceKrw": 315300,
       "status": "proposed",
       "saleStatus": "FOR_SALE",
       "aliUrl": "https://s.click.aliexpress.com/e/_c3BFSQ3T",
       "image": "/images/f2f5a344-fa48-4c94-83c0-a0d91cefbeec.avif",
       "values": {
+        "earphoneAnc": false,
         "earphoneCable": "1.2m 0.78mm 2-pin, 3.5/4.4mm",
         "earphoneCableConnector": [
           "TWO_PIN_078"
         ],
         "earphoneConnection": "WIRED",
         "earphoneDriverConfiguration": "2DD+4BA+1Planar",
+        "earphoneDriverDiameter": "2x6mm+4BA+micro planar",
         "earphoneImpedanceOhm": 15,
         "earphoneMicrophone": [
           "WITHOUT_MIC"
@@ -10753,13 +11640,17 @@
         "ko": "ZiiGaat",
         "en": "ZiiGaat"
       },
-      "priceKrw": 267400,
+      "priceKrw": 262500,
       "status": "proposed",
       "saleStatus": "FOR_SALE",
       "aliUrl": null,
       "image": "/images/52c359a7-cae2-4b2f-9388-7aed9e815a49.avif",
       "values": {
         "earphoneAnc": false,
+        "earphoneCable": "0.78mm 2-pin, 3.5mm",
+        "earphoneCableConnector": [
+          "TWO_PIN_078"
+        ],
         "earphoneConnection": "WIRED",
         "earphoneDriverConfiguration": "1DD+2BA",
         "earphoneDriverDiameter": "10mm+2BA",
@@ -10769,6 +11660,9 @@
         ],
         "earphoneShellMaterial": [
           "POLYMER"
+        ],
+        "earphoneSourceConnector": [
+          "PLUG_35MM"
         ],
         "earphoneWearType": "OVER_EAR"
       },
@@ -10851,6 +11745,7 @@
         "earphoneMicrophone": [
           "WITHOUT_MIC"
         ],
+        "earphoneSensitivityDbSplMw": 110,
         "earphoneShellMaterial": [
           "POLYMER"
         ],
@@ -10870,7 +11765,7 @@
         "ko": "KZ",
         "en": "KZ"
       },
-      "priceKrw": 55100,
+      "priceKrw": 54100,
       "status": "proposed",
       "saleStatus": "FOR_SALE",
       "aliUrl": "https://s.click.aliexpress.com/e/_c4k0YkB5",
@@ -10884,6 +11779,7 @@
         "earphoneConnection": "WIRED",
         "earphoneDriverConfiguration": "2DD",
         "earphoneDriverDiameter": "13mm DD + 10mm DD",
+        "earphoneImpedanceOhm": 20,
         "earphoneMicrophone": [
           "WITH_MIC"
         ],
@@ -10903,21 +11799,24 @@
         "ko": "Juzear",
         "en": "Juzear"
       },
-      "priceKrw": 147800,
-      "status": "arrived",
+      "priceKrw": 145100,
+      "status": "testing",
       "saleStatus": "FOR_SALE",
       "aliUrl": null,
       "image": "/images/83f95a85-56e8-4b0e-96bc-da5739b1bd89.avif",
       "values": {
+        "earphoneAnc": false,
         "earphoneCable": "4-strand high-purity 6N silver-plated OCC cable with dedicated 10-core MEMS mic line; 0.78mm 2-pin; swappable 3.5mm/USB-C plugs",
         "earphoneCableConnector": [
           "TWO_PIN_078"
         ],
         "earphoneConnection": "WIRED",
         "earphoneDriverConfiguration": "1DD+3BA",
+        "earphoneImpedanceOhm": 32,
         "earphoneMicrophone": [
           "WITH_MIC"
         ],
+        "earphoneSensitivityDbSplMw": 109,
         "earphoneShellMaterial": [
           "POLYMER"
         ],
@@ -10925,7 +11824,8 @@
           "PLUG_35MM",
           "USB_C_DAC"
         ],
-        "earphoneWearType": "OVER_EAR"
+        "earphoneWearType": "OVER_EAR",
+        "earphoneWeightG": 6.1
       },
       "firstSeenAt": null,
       "testedAt": null
@@ -10948,7 +11848,7 @@
         "earphoneCableConnector": [
           "MMCX"
         ],
-        "earphoneChannelBalance": 58.466,
+        "earphoneChannelBalance": 66.932,
         "earphoneConnection": "WIRED",
         "earphoneDriverConfiguration": "1DD+1BA",
         "earphoneFrSignature": "균형형",
@@ -10961,6 +11861,7 @@
         "earphoneOverwatchFrMatch": 92.15,
         "earphoneOverwatchFrTags": "저역 비중 높음",
         "earphoneOverwatchPostAutoeqScore": 100,
+        "earphoneSensitivityDbSplMw": 106,
         "earphoneShellMaterial": [
           "POLYMER"
         ],
@@ -10971,7 +11872,7 @@
         "earphoneValorantPostAutoeqScore": 86.178,
         "earphoneWearType": "OVER_EAR",
         "eyejokerRating": "MILD_RECOMMENDATION",
-        "overallRatingEarphone": "TIER_4",
+        "overallRatingEarphone": "TIER_3",
         "publicReleaseAt": "2026-07-21T15:00:00.000Z"
       },
       "firstSeenAt": null,
@@ -10988,10 +11889,13 @@
       "status": "testing",
       "saleStatus": "FOR_SALE",
       "aliUrl": null,
-      "image": "/images/2562b897-3f68-4bab-a888-471487f198a5.avif",
+      "image": "/images/a8446786-e8f3-4233-8f6c-12b82dd525b2.avif",
       "values": {
         "earphoneAnc": false,
         "earphoneCable": "1.2m OFC 일체형",
+        "earphoneCableConnector": [
+          "FIXED_CABLE"
+        ],
         "earphoneConnection": "WIRED",
         "earphoneDriverConfiguration": "1DD",
         "earphoneDriverDiameter": "6.4mm",
@@ -11002,6 +11906,9 @@
         "earphoneSensitivityDbSplMw": 102,
         "earphoneShellMaterial": [
           "POLYMER"
+        ],
+        "earphoneSourceConnector": [
+          "PLUG_35MM"
         ],
         "earphoneWearType": "UNDER_EAR",
         "earphoneWeightG": 15
@@ -11041,6 +11948,15 @@
         "earphoneOverwatchFrMatch": 75.185,
         "earphoneOverwatchFrTags": "저역 마스킹 주의",
         "earphoneOverwatchPostAutoeqScore": 100,
+        "earphoneSensitivityDbSplMw": 103,
+        "earphoneShellMaterial": [
+          "POLYMER",
+          "METAL"
+        ],
+        "earphoneSourceConnector": [
+          "PLUG_35MM",
+          "USB_C_DAC"
+        ],
         "earphoneValorantFrMatch": 76.85,
         "earphoneValorantPostAutoeqScore": 90.876,
         "earphoneWearType": "OVER_EAR",
@@ -11132,7 +12048,7 @@
         "ko": "Hidizs",
         "en": "Hidizs"
       },
-      "priceKrw": 253900,
+      "priceKrw": 249300,
       "status": "proposed",
       "saleStatus": "FOR_SALE",
       "aliUrl": null,
@@ -11169,7 +12085,7 @@
         "ko": "EPZ",
         "en": "EPZ"
       },
-      "priceKrw": 697300,
+      "priceKrw": 684700,
       "status": "testing",
       "saleStatus": "FOR_SALE",
       "aliUrl": null,
@@ -11225,7 +12141,7 @@
         "ko": "TANCHJIM",
         "en": "TANCHJIM"
       },
-      "priceKrw": 47900,
+      "priceKrw": 47000,
       "status": "reviewed",
       "saleStatus": "FOR_SALE",
       "aliUrl": "https://s.click.aliexpress.com/e/_c3xrZV5N",
@@ -11236,7 +12152,7 @@
         "earphoneCableConnector": [
           "TWO_PIN_078"
         ],
-        "earphoneChannelBalance": 73.155,
+        "earphoneChannelBalance": 81.893,
         "earphoneComfort": "S",
         "earphoneConnection": "WIRED",
         "earphoneDriverConfiguration": "1DD+1BA",
@@ -11264,7 +12180,7 @@
         "earphoneValorantPostAutoeqScore": 94.35,
         "earphoneWearType": "OVER_EAR",
         "eyejokerRating": "RECOMMENDED",
-        "overallRatingEarphone": "TIER_2",
+        "overallRatingEarphone": "TIER_1",
         "publicReleaseAt": "2026-07-22T15:00:00.000Z"
       },
       "firstSeenAt": null,
@@ -11277,7 +12193,7 @@
         "ko": "CCA",
         "en": "CCA"
       },
-      "priceKrw": 65800,
+      "priceKrw": 64600,
       "status": "proposed",
       "saleStatus": "FOR_SALE",
       "aliUrl": null,
@@ -11295,6 +12211,7 @@
           "WITH_MIC",
           "WITHOUT_MIC"
         ],
+        "earphoneSensitivityDbSplMw": 102,
         "earphoneShellMaterial": [
           "POLYMER"
         ],
@@ -11313,7 +12230,7 @@
         "ko": "HE",
         "en": "HE"
       },
-      "priceKrw": 106100,
+      "priceKrw": 104200,
       "status": "reviewed",
       "saleStatus": "FOR_SALE",
       "aliUrl": null,
@@ -11400,18 +12317,21 @@
         "ko": "Kefine",
         "en": "Kefine"
       },
-      "priceKrw": 173300,
+      "priceKrw": 170200,
       "status": "proposed",
       "saleStatus": "FOR_SALE",
       "aliUrl": "https://s.click.aliexpress.com/e/_c4Delojd",
       "image": "/images/72cfd24b-2da4-4b30-82d2-b40707e2fe44.avif",
       "values": {
+        "earphoneAnc": false,
         "earphoneCable": "4-strand 392-wire silver-plated OFC, 0.78mm 2-pin; modular 3.5mm/4.4mm",
         "earphoneCableConnector": [
           "TWO_PIN_078"
         ],
         "earphoneConnection": "WIRED",
         "earphoneDriverConfiguration": "2DD+2BA",
+        "earphoneDriverDiameter": "10mm+8mm+2BA",
+        "earphoneImpedanceOhm": 32,
         "earphoneMicrophone": [
           "WITHOUT_MIC"
         ],
@@ -11434,7 +12354,7 @@
         "ko": "Noble Audio",
         "en": "Noble Audio"
       },
-      "priceKrw": 603300,
+      "priceKrw": 592400,
       "status": "proposed",
       "saleStatus": "FOR_SALE",
       "aliUrl": null,
@@ -11462,7 +12382,7 @@
         "ko": "수월우",
         "en": "Moondrop"
       },
-      "priceKrw": 133000,
+      "priceKrw": 130600,
       "status": "proposed",
       "saleStatus": "FOR_SALE",
       "aliUrl": "https://s.click.aliexpress.com/e/_c4Os4ilX",
@@ -11505,6 +12425,10 @@
       "image": "/images/d639a471-6353-476a-a90c-92a52e727ec8.avif",
       "values": {
         "earphoneAnc": false,
+        "earphoneCable": "착탈식 3.5mm 리모컨/마이크 케이블 + 2.5mm 밸런스 케이블 + 블루투스 케이블 동봉",
+        "earphoneCableConnector": [
+          "MMCX"
+        ],
         "earphoneConnection": "WIRED",
         "earphoneDriverConfiguration": "1DD+4BA",
         "earphoneDriverDiameter": "9.2mm+4BA",
@@ -11515,6 +12439,10 @@
         ],
         "earphoneShellMaterial": [
           "CERAMIC"
+        ],
+        "earphoneSourceConnector": [
+          "PLUG_35MM",
+          "PLUG_25MM"
         ],
         "earphoneWearType": "OVER_EAR"
       },
@@ -11528,7 +12456,7 @@
         "ko": "Sound Rhyme",
         "en": "Sound Rhyme"
       },
-      "priceKrw": 240500,
+      "priceKrw": 236100,
       "status": "arrived",
       "saleStatus": "FOR_SALE",
       "aliUrl": null,
@@ -11536,9 +12464,13 @@
       "values": {
         "earphoneAnc": false,
         "earphoneCable": "Silver-plated modular cable with 3.5mm/4.4mm plugs",
+        "earphoneCableConnector": [
+          "TWO_PIN_078"
+        ],
         "earphoneConnection": "WIRED",
         "earphoneDriverConfiguration": "1DD+2BA+2PD+1BC",
         "earphoneDriverDiameter": "1DD + 2BA + 2 piezoelectric + 1 bone-conduction",
+        "earphoneImpedanceOhm": 33,
         "earphoneMicrophone": [
           "WITHOUT_MIC"
         ],
@@ -11562,7 +12494,7 @@
         "ko": "OnePlus",
         "en": "OnePlus"
       },
-      "priceKrw": 161200,
+      "priceKrw": 158300,
       "status": "proposed",
       "saleStatus": "FOR_SALE",
       "aliUrl": null,
@@ -11575,6 +12507,7 @@
         "earphoneMicrophone": [
           "WITH_MIC"
         ],
+        "earphoneSensitivityDbSplMw": 118,
         "earphoneShellMaterial": [
           "POLYMER"
         ],
@@ -11591,12 +12524,13 @@
         "ko": "AFUL",
         "en": "AFUL"
       },
-      "priceKrw": 159900,
+      "priceKrw": 157000,
       "status": "proposed",
       "saleStatus": "FOR_SALE",
       "aliUrl": "https://s.click.aliexpress.com/e/_c3k436NP",
       "image": "/images/6ce41fe9-a317-4edb-bd58-b5d691a3c1a0.avif",
       "values": {
+        "earphoneAnc": false,
         "earphoneCable": "200-core 2-strand SPC, 3.5/4.4mm",
         "earphoneCableConnector": [
           "TWO_PIN_078"
@@ -11628,8 +12562,8 @@
         "ko": "Juzear",
         "en": "Juzear"
       },
-      "priceKrw": 157200,
-      "status": "arrived",
+      "priceKrw": 154300,
+      "status": "testing",
       "saleStatus": "FOR_SALE",
       "aliUrl": null,
       "image": "/images/eee7102c-021d-429f-be99-08fb2b1ba664.avif",
@@ -11646,11 +12580,16 @@
         "earphoneMicrophone": [
           "WITHOUT_MIC"
         ],
+        "earphoneSensitivityDbSplMw": 110,
+        "earphoneShellMaterial": [
+          "POLYMER"
+        ],
         "earphoneSourceConnector": [
           "PLUG_35MM",
           "PLUG_44MM"
         ],
-        "earphoneWearType": "OVER_EAR"
+        "earphoneWearType": "OVER_EAR",
+        "earphoneWeightG": 6.1
       },
       "firstSeenAt": null,
       "testedAt": null
@@ -11696,6 +12635,7 @@
         "earphoneValorantFrTags": "단서 대역 대비 약함",
         "earphoneValorantPostAutoeqScore": 93.335,
         "earphoneWearType": "OVER_EAR",
+        "earphoneWeightG": 5,
         "eyejokerRating": "RECOMMENDED",
         "overallRatingEarphone": "TIER_0",
         "publicReleaseAt": "2026-07-28T11:18:00.000Z"
@@ -11710,7 +12650,7 @@
         "ko": "EPZ",
         "en": "EPZ"
       },
-      "priceKrw": 470200,
+      "priceKrw": 461700,
       "status": "testing",
       "saleStatus": "FOR_SALE",
       "aliUrl": null,
@@ -11723,6 +12663,7 @@
         ],
         "earphoneConnection": "WIRED",
         "earphoneDriverConfiguration": "1DD+8BA",
+        "earphoneDriverDiameter": "10mm",
         "earphoneImpedanceOhm": 14,
         "earphoneMicrophone": [
           "WITHOUT_MIC"
@@ -11805,7 +12746,7 @@
         "earphoneCableConnector": [
           "TWO_PIN_078"
         ],
-        "earphoneChannelBalance": 64.512,
+        "earphoneChannelBalance": 74.512,
         "earphoneConnection": "WIRED",
         "earphoneDriverConfiguration": "1DD",
         "earphoneDriverDiameter": "10mm",
@@ -11830,7 +12771,7 @@
         "earphoneValorantPostAutoeqScore": 93.683,
         "earphoneWearType": "OVER_EAR",
         "eyejokerRating": "MILD_RECOMMENDATION",
-        "overallRatingEarphone": "TIER_3",
+        "overallRatingEarphone": "TIER_2",
         "publicReleaseAt": "2026-08-02T18:43:00.000Z"
       },
       "firstSeenAt": null,
@@ -11849,6 +12790,7 @@
       "aliUrl": "https://s.click.aliexpress.com/e/_c3nY5GsN",
       "image": "/images/ca9d7b28-ac4e-4db8-ba18-0cd05a115dfb.avif",
       "values": {
+        "earphoneAnc": false,
         "earphoneCable": "1.2m 4심 은도금 OFC, 0.78mm 2-pin",
         "earphoneCableConnector": [
           "TWO_PIN_078"
@@ -11880,20 +12822,27 @@
         "en": "Sony"
       },
       "priceKrw": 29000,
-      "status": "arrived",
+      "status": "testing",
       "saleStatus": "FOR_SALE",
       "aliUrl": null,
       "image": "/images/3237296f-432e-4410-973f-f8267aa4e750.avif",
       "values": {
         "earphoneAnc": false,
         "earphoneCable": "약 1.2m Y형, USB-C, 3버튼 리모컨/마이크",
+        "earphoneCableConnector": [
+          "FIXED_CABLE"
+        ],
         "earphoneConnection": "WIRED",
         "earphoneDriverConfiguration": "1DD",
         "earphoneDriverDiameter": "5mm",
         "earphoneMicrophone": [
           "WITH_MIC"
         ],
-        "earphoneWearType": "UNDER_EAR"
+        "earphoneSourceConnector": [
+          "USB_C_DAC"
+        ],
+        "earphoneWearType": "UNDER_EAR",
+        "earphoneWeightG": 3
       },
       "firstSeenAt": null,
       "testedAt": null
@@ -11911,10 +12860,23 @@
       "aliUrl": null,
       "image": "/images/c755ba5b-ca70-49a6-9599-787a8653db67.avif",
       "values": {
+        "earphoneAnc": false,
+        "earphoneCable": "OFC 은도금 1.2m, MMCX, 3.5mm",
+        "earphoneCableConnector": [
+          "MMCX"
+        ],
         "earphoneConnection": "WIRED",
         "earphoneDriverConfiguration": "1DD",
+        "earphoneDriverDiameter": "10mm",
+        "earphoneImpedanceOhm": 31,
         "earphoneMicrophone": [
           "WITHOUT_MIC"
+        ],
+        "earphoneShellMaterial": [
+          "POLYMER"
+        ],
+        "earphoneSourceConnector": [
+          "PLUG_35MM"
         ],
         "earphoneWearType": "OVER_EAR"
       },
@@ -11936,7 +12898,10 @@
       "values": {
         "earphoneAnc": false,
         "earphoneCable": "1.6m detachable cable with L-shaped 3.5mm plug",
-        "earphoneChannelBalance": 78.817,
+        "earphoneCableConnector": [
+          "MMCX"
+        ],
+        "earphoneChannelBalance": 85.29,
         "earphoneComfort": "B",
         "earphoneConnection": "WIRED",
         "earphoneDriverConfiguration": "1DD",
@@ -11962,7 +12927,7 @@
         "earphoneWearType": "OVER_EAR",
         "earphoneWeightG": 6.9,
         "eyejokerRating": "RECOMMENDED",
-        "overallRatingEarphone": "TIER_2",
+        "overallRatingEarphone": "TIER_1",
         "publicReleaseAt": "2026-09-23T15:46:00.000Z"
       },
       "firstSeenAt": null,
@@ -11975,7 +12940,7 @@
         "ko": "7Hz",
         "en": "7Hz"
       },
-      "priceKrw": 47000,
+      "priceKrw": 46200,
       "status": "reviewed",
       "saleStatus": "FOR_SALE",
       "aliUrl": "https://s.click.aliexpress.com/e/_c3kPFa3h",
@@ -12025,11 +12990,33 @@
         "en": "GK"
       },
       "priceKrw": 16500,
-      "status": "proposed",
+      "status": "purchased",
       "saleStatus": "FOR_SALE",
       "aliUrl": "https://s.click.aliexpress.com/e/_c42n5zLB",
       "image": "/images/7417056e-70f2-466d-b071-ceb4f8b86afc.avif",
-      "values": {},
+      "values": {
+        "earphoneAnc": false,
+        "earphoneCable": "Dual-parallel silver-plated cable, 120cm +/-5cm, detachable 0.78mm 2-pin",
+        "earphoneCableConnector": [
+          "TWO_PIN_078"
+        ],
+        "earphoneConnection": "WIRED",
+        "earphoneDriverConfiguration": "1DD",
+        "earphoneDriverDiameter": "10mm",
+        "earphoneImpedanceOhm": 43,
+        "earphoneMicrophone": [
+          "WITHOUT_MIC",
+          "WITH_MIC"
+        ],
+        "earphoneSensitivityDbSplMw": 109,
+        "earphoneShellMaterial": [
+          "POLYMER",
+          "METAL"
+        ],
+        "earphoneSourceConnector": [
+          "PLUG_35MM"
+        ]
+      },
       "firstSeenAt": "2026-11-23T20:50:02.736Z",
       "testedAt": null
     },
@@ -12040,7 +13027,7 @@
         "ko": "Bose",
         "en": "Bose"
       },
-      "priceKrw": 401700,
+      "priceKrw": 394500,
       "status": "proposed",
       "saleStatus": "FOR_SALE",
       "aliUrl": null,
@@ -12052,7 +13039,11 @@
         "earphoneMicrophone": [
           "WITH_MIC"
         ],
-        "earphoneWearType": "UNDER_EAR"
+        "earphoneShellMaterial": [
+          "POLYMER"
+        ],
+        "earphoneWearType": "UNDER_EAR",
+        "earphoneWeightG": 6.24
       },
       "firstSeenAt": null,
       "testedAt": null
@@ -12064,7 +13055,7 @@
         "ko": "EPZ",
         "en": "EPZ"
       },
-      "priceKrw": 99600,
+      "priceKrw": 97800,
       "status": "reviewed",
       "saleStatus": "FOR_SALE",
       "aliUrl": null,
@@ -12108,6 +13099,22 @@
       "testedAt": null
     },
     {
+      "id": "e5478503-d11f-4532-b393-408f274049b0",
+      "name": "Starfield 3",
+      "manufacturer": {
+        "ko": "수월우",
+        "en": "Moondrop"
+      },
+      "priceKrw": 159000,
+      "status": "proposed",
+      "saleStatus": "FOR_SALE",
+      "aliUrl": null,
+      "image": null,
+      "values": {},
+      "firstSeenAt": "2026-12-11T16:26:09.676Z",
+      "testedAt": null
+    },
+    {
       "id": "e6d962ff-acdc-4b50-abc2-0ca0c755fb31",
       "name": "IE900 짭",
       "manufacturer": {
@@ -12120,6 +13127,7 @@
       "aliUrl": null,
       "image": "/images/2369e09c-475b-43d8-94ee-17532ff343e8.avif",
       "values": {
+        "earphoneAnc": false,
         "earphoneChannelBalance": 94.635,
         "earphoneComfort": "B",
         "earphoneConnection": "WIRED",
@@ -12148,7 +13156,7 @@
         "ko": "심갓",
         "en": "SIMGOT"
       },
-      "priceKrw": 294200,
+      "priceKrw": 288900,
       "status": "proposed",
       "saleStatus": "FOR_SALE",
       "aliUrl": "https://s.click.aliexpress.com/e/_c3ovGFeV",
@@ -12161,6 +13169,7 @@
         ],
         "earphoneConnection": "WIRED",
         "earphoneDriverConfiguration": "1Planar+1PZT",
+        "earphoneDriverDiameter": "12.5mm+PZT",
         "earphoneImpedanceOhm": 14,
         "earphoneMicrophone": [
           "WITHOUT_MIC"
@@ -12184,7 +13193,7 @@
         "ko": "Kefine",
         "en": "Kefine"
       },
-      "priceKrw": 253900,
+      "priceKrw": 249300,
       "status": "proposed",
       "saleStatus": "FOR_SALE",
       "aliUrl": "https://s.click.aliexpress.com/e/_c3bzPMqv",
@@ -12229,9 +13238,13 @@
       "values": {
         "earphoneAnc": false,
         "earphoneCable": "1.2m±5% star-twisted high-purity OFC silver-plated cable",
-        "earphoneChannelBalance": 45.336,
+        "earphoneCableConnector": [
+          "TWO_PIN_078"
+        ],
+        "earphoneChannelBalance": 49.457,
         "earphoneConnection": "WIRED",
         "earphoneDriverConfiguration": "1DD+1BA",
+        "earphoneDriverDiameter": "10mm",
         "earphoneFrSignature": "따뜻한 균형형",
         "earphoneFrTrebleRisk": "주의",
         "earphoneImpedanceOhm": 18,
@@ -12241,6 +13254,9 @@
         "earphoneOverwatchFrMatch": 62.655,
         "earphoneOverwatchFrTags": "저역 마스킹 주의 · 좌우 밸런스 주의",
         "earphoneOverwatchPostAutoeqScore": 79.303,
+        "earphoneShellMaterial": [
+          "METAL"
+        ],
         "earphoneSourceConnector": [
           "PLUG_35MM"
         ],
@@ -12265,13 +13281,29 @@
       "priceKrw": 7800,
       "status": "proposed",
       "saleStatus": "FOR_SALE",
-      "aliUrl": null,
+      "aliUrl": "https://s.click.aliexpress.com/e/_c3udliip",
       "image": "/images/3c6e55c3-7c2a-4d9f-80cf-2a51e88b1b5c.avif",
       "values": {
+        "earphoneAnc": false,
+        "earphoneCable": "1.2m detachable flat OFC cable, 0.75mm 2-pin, 3.5mm plug",
+        "earphoneCableConnector": [
+          "TWO_PIN_075"
+        ],
+        "earphoneConnection": "WIRED",
+        "earphoneDriverConfiguration": "1DD",
+        "earphoneDriverDiameter": "10mm",
+        "earphoneImpedanceOhm": 23,
         "earphoneMicrophone": [
           "WITH_MIC",
           "WITHOUT_MIC"
-        ]
+        ],
+        "earphoneShellMaterial": [
+          "POLYMER"
+        ],
+        "earphoneSourceConnector": [
+          "PLUG_35MM"
+        ],
+        "earphoneWearType": "OVER_EAR"
       },
       "firstSeenAt": null,
       "testedAt": null
@@ -12320,7 +13352,7 @@
         "ko": "키위이어스",
         "en": "KiwiEars"
       },
-      "priceKrw": 67200,
+      "priceKrw": 66000,
       "status": "proposed",
       "saleStatus": "FOR_SALE",
       "aliUrl": null,
@@ -12464,7 +13496,7 @@
         "earphoneCableConnector": [
           "TWO_PIN_078"
         ],
-        "earphoneChannelBalance": 85.038,
+        "earphoneChannelBalance": 88.015,
         "earphoneComfort": "B",
         "earphoneConnection": "WIRED",
         "earphoneDriverConfiguration": "1DD",
@@ -12507,7 +13539,29 @@
       "saleStatus": "FOR_SALE",
       "aliUrl": null,
       "image": "/images/ad4a4082-f590-4c54-8f4b-87f9ad58b9db.avif",
-      "values": {},
+      "values": {
+        "earphoneCable": "1.25m para-aramid reinforced cables, gold-plated Fidelity+ MMCX; 2.5mm, 3.5mm and 4.4mm cables included",
+        "earphoneCableConnector": [
+          "MMCX"
+        ],
+        "earphoneConnection": "WIRED",
+        "earphoneDriverConfiguration": "1DD",
+        "earphoneDriverDiameter": "7mm",
+        "earphoneImpedanceOhm": 16,
+        "earphoneMicrophone": [
+          "WITHOUT_MIC"
+        ],
+        "earphoneShellMaterial": [
+          "METAL"
+        ],
+        "earphoneSourceConnector": [
+          "PLUG_25MM",
+          "PLUG_35MM",
+          "PLUG_44MM"
+        ],
+        "earphoneWearType": "OVER_EAR",
+        "earphoneWeightG": 4
+      },
       "firstSeenAt": "2026-11-16T19:13:21.419Z",
       "testedAt": null
     },
@@ -12553,7 +13607,7 @@
         "ko": "Padsmith",
         "en": "Padsmith"
       },
-      "priceKrw": 154500,
+      "priceKrw": 151700,
       "status": "proposed",
       "saleStatus": "FOR_SALE",
       "aliUrl": null,
@@ -12579,7 +13633,7 @@
         "ko": "키위이어스",
         "en": "KiwiEars"
       },
-      "priceKrw": 267400,
+      "priceKrw": 262500,
       "status": "proposed",
       "saleStatus": "FOR_SALE",
       "aliUrl": null,
@@ -12622,7 +13676,25 @@
       "aliUrl": null,
       "image": "/images/8132d49c-e8a6-4ac3-8f53-9f0756f8d627.avif",
       "values": {
-        "earphoneAnc": false
+        "earphoneAnc": false,
+        "earphoneCable": "1.2m silver-plated OCC detachable cable, 0.78mm 2-pin, 3.5mm or 4.4mm plug",
+        "earphoneCableConnector": [
+          "TWO_PIN_078"
+        ],
+        "earphoneConnection": "WIRED",
+        "earphoneDriverConfiguration": "1Planar",
+        "earphoneDriverDiameter": "14.2mm",
+        "earphoneImpedanceOhm": 16,
+        "earphoneMicrophone": [
+          "WITHOUT_MIC"
+        ],
+        "earphoneShellMaterial": [
+          "METAL"
+        ],
+        "earphoneSourceConnector": [
+          "PLUG_35MM",
+          "PLUG_44MM"
+        ]
       },
       "firstSeenAt": "2026-11-16T19:13:21.419Z",
       "testedAt": null
@@ -12634,7 +13706,7 @@
         "ko": "ZiiGaat",
         "en": "ZiiGaat"
       },
-      "priceKrw": 374900,
+      "priceKrw": 368100,
       "status": "proposed",
       "saleStatus": "FOR_SALE",
       "aliUrl": "https://s.click.aliexpress.com/e/_c39bsw8r",
@@ -12648,9 +13720,11 @@
         "earphoneConnection": "WIRED",
         "earphoneDriverConfiguration": "1DD+4BA",
         "earphoneDriverDiameter": "10mm DD + 4BA",
+        "earphoneImpedanceOhm": 24,
         "earphoneMicrophone": [
           "WITHOUT_MIC"
         ],
+        "earphoneSensitivityDbSplMw": 104,
         "earphoneShellMaterial": [
           "METAL"
         ],
@@ -12688,6 +13762,7 @@
         "earphoneMicrophone": [
           "WITH_MIC"
         ],
+        "earphoneSensitivityDbSplMw": 101,
         "earphoneShellMaterial": [
           "METAL"
         ],
@@ -12698,6 +13773,22 @@
         "earphoneWearType": "OVER_EAR"
       },
       "firstSeenAt": null,
+      "testedAt": null
+    },
+    {
+      "id": "f46476bf-3c49-487f-b671-73bd3fd557a1",
+      "name": "X Crinacle Zero:3",
+      "manufacturer": {
+        "ko": "7Hz",
+        "en": "7Hz"
+      },
+      "priceKrw": 41000,
+      "status": "proposed",
+      "saleStatus": "FOR_SALE",
+      "aliUrl": null,
+      "image": null,
+      "values": {},
+      "firstSeenAt": "2026-12-11T16:26:09.676Z",
       "testedAt": null
     },
     {
@@ -12734,7 +13825,7 @@
         "ko": "파나소닉",
         "en": "Panasonic"
       },
-      "priceKrw": 14100,
+      "priceKrw": 13700,
       "status": "testing",
       "saleStatus": "FOR_SALE",
       "aliUrl": null,
@@ -12753,6 +13844,9 @@
           "WITHOUT_MIC"
         ],
         "earphoneSensitivityDbSplMw": 97,
+        "earphoneShellMaterial": [
+          "POLYMER"
+        ],
         "earphoneSourceConnector": [
           "PLUG_35MM"
         ],
@@ -12769,18 +13863,21 @@
         "ko": "로지텍",
         "en": "Logitech"
       },
-      "priceKrw": 309000,
+      "priceKrw": 303400,
       "status": "proposed",
       "saleStatus": "FOR_SALE",
       "aliUrl": null,
       "image": "/images/d3d1cff5-30d5-45fb-a3d3-690cc9364dcb.avif",
       "values": {
+        "earphoneAnc": false,
         "earphoneConnection": "WIRELESS",
         "earphoneDriverConfiguration": "1DD",
         "earphoneDriverDiameter": "10mm",
+        "earphoneImpedanceOhm": 16,
         "earphoneMicrophone": [
           "WITH_MIC"
         ],
+        "earphoneSensitivityDbSplMw": 104,
         "earphoneShellMaterial": [
           "POLYMER"
         ],
@@ -12796,7 +13893,7 @@
         "ko": "애플",
         "en": "Apple"
       },
-      "priceKrw": 334600,
+      "priceKrw": 328500,
       "status": "proposed",
       "saleStatus": "FOR_SALE",
       "aliUrl": null,
@@ -12824,7 +13921,7 @@
         "ko": "Temperament",
         "en": "Temperament"
       },
-      "priceKrw": 66100,
+      "priceKrw": 64900,
       "status": "proposed",
       "saleStatus": "FOR_SALE",
       "aliUrl": null,
@@ -12838,9 +13935,11 @@
         "earphoneConnection": "WIRED",
         "earphoneDriverConfiguration": "1DD",
         "earphoneDriverDiameter": "15mm",
+        "earphoneImpedanceOhm": 30,
         "earphoneMicrophone": [
           "WITHOUT_MIC"
         ],
+        "earphoneSensitivityDbSplMw": 105,
         "earphoneShellMaterial": [
           "METAL"
         ],
@@ -12859,7 +13958,7 @@
         "ko": "소니",
         "en": "Sony"
       },
-      "priceKrw": 403100,
+      "priceKrw": 395800,
       "status": "proposed",
       "saleStatus": "FOR_SALE",
       "aliUrl": null,
@@ -12888,7 +13987,7 @@
         "ko": "LETSHUOER",
         "en": "LETSHUOER"
       },
-      "priceKrw": 133000,
+      "priceKrw": 130600,
       "status": "proposed",
       "saleStatus": "FOR_SALE",
       "aliUrl": "https://s.click.aliexpress.com/e/_c2QOery1",
@@ -12983,7 +14082,7 @@
         "earphoneCableConnector": [
           "TWO_PIN_078"
         ],
-        "earphoneChannelBalance": 89.103,
+        "earphoneChannelBalance": 89.641,
         "earphoneConnection": "WIRED",
         "earphoneDriverConfiguration": "1DD+1Planar",
         "earphoneDriverDiameter": "10mm+6mm",
@@ -13019,7 +14118,7 @@
         "ko": "Binary Acoustics",
         "en": "Binary Acoustics"
       },
-      "priceKrw": 374900,
+      "priceKrw": 368100,
       "status": "proposed",
       "saleStatus": "FOR_SALE",
       "aliUrl": null,

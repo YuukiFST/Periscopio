@@ -952,9 +952,20 @@
       "status": "proposed",
       "saleStatus": "FOR_SALE",
       "aliUrl": null,
-      "image": null,
+      "image": "/images/b65f4b7a-db9c-4228-b074-6c3b25528983.avif",
       "values": {
-        "mechanism": "magnetic"
+        "bottomOutForceSpec": 47,
+        "category": "리니어",
+        "lowerHousing": [
+          "PA66"
+        ],
+        "mechanism": "magnetic",
+        "springLength": 20,
+        "startingForceSpec": 37,
+        "stem": "POM",
+        "upperHousing": [
+          "PC"
+        ]
       },
       "firstSeenAt": null,
       "testedAt": null
@@ -1028,7 +1039,10 @@
         "bottomOutHarshness": true,
         "category": "리니어",
         "mechanism": "magnetic",
-        "polarity": "N"
+        "polarity": "N",
+        "springLength": 17,
+        "startingForceSpec": 32,
+        "totalTravelSpec": 3.6
       },
       "firstSeenAt": null,
       "testedAt": null
@@ -1070,6 +1084,7 @@
         "startingForce": 28.0668,
         "startingForceSpec": 30,
         "stem": "POM",
+        "stemLength": 10.8,
         "totalTravelSpec": 3.5,
         "travelDistance": 3.4370372000000002,
         "travelMeasurementDeviationMm": 0.008874157523956835,
@@ -1091,7 +1106,7 @@
       "status": "reviewed",
       "saleStatus": "FOR_SALE",
       "aliUrl": null,
-      "image": "/images/fe8d2dff-7302-43fb-9b1b-b4d79654b9df.avif",
+      "image": "/images/5db179fd-3294-4447-b062-31c6311b7170.avif",
       "values": {
         "bottomOutForce": 52.76691666666665,
         "bottomOutForceSpec": 50,
@@ -1138,9 +1153,12 @@
       "aliUrl": null,
       "image": "/images/61820a85-0e61-43ea-bdb5-250671e0fee5.avif",
       "values": {
+        "bottomOutForceSpec": 45,
         "bottomOutHarshness": false,
         "category": "리니어",
-        "mechanism": "magnetic"
+        "mechanism": "magnetic",
+        "startingForceSpec": 35,
+        "totalTravelSpec": 3.5
       },
       "firstSeenAt": null,
       "testedAt": null
@@ -1164,6 +1182,7 @@
           "PA12"
         ],
         "mechanism": "magnetic",
+        "polarity": "N",
         "springLength": 20,
         "startingForceSpec": 36,
         "stem": "POM",
@@ -1188,9 +1207,17 @@
       "aliUrl": null,
       "image": "/images/b69a6daa-6122-4257-8ba3-a96f469036ce.avif",
       "values": {
+        "bottomOutForceSpec": 45,
         "bottomOutHarshness": false,
         "category": "리니어",
-        "mechanism": "magnetic"
+        "mechanism": "magnetic",
+        "springLength": 23,
+        "startingForceSpec": 35,
+        "stem": "POM",
+        "totalTravelSpec": 3.5,
+        "upperHousing": [
+          "PC"
+        ]
       },
       "firstSeenAt": null,
       "testedAt": null
@@ -1231,6 +1258,7 @@
         "startingForce": 33.74319083333333,
         "startingForceSpec": 33,
         "stem": "PC",
+        "stemLength": 11,
         "totalTravelSpec": 3.2,
         "travelDistance": 3.1440512500000004,
         "travelMeasurementDeviationMm": 0.01741920905985207,
@@ -1254,9 +1282,23 @@
       "aliUrl": null,
       "image": "/images/089dd445-7d54-464e-a659-48e98f94feef.avif",
       "values": {
+        "bottomOutForceSpec": 45,
         "bottomOutHarshness": false,
+        "category": "리니어",
         "eyejokerRating": "ANTICIPATING",
-        "mechanism": "magnetic"
+        "lowerHousing": [
+          "PA66"
+        ],
+        "mechanism": "magnetic",
+        "polarity": "N",
+        "spring": "싱글",
+        "springLength": 20,
+        "startingForceSpec": 33,
+        "stem": "POM",
+        "totalTravelSpec": 3.5,
+        "upperHousing": [
+          "PC"
+        ]
       },
       "firstSeenAt": null,
       "testedAt": null
@@ -1289,26 +1331,42 @@
         "en": "ugaming"
       },
       "priceKrw": 1000,
-      "status": "testing",
+      "status": "reviewed",
       "saleStatus": "FOR_SALE",
       "aliUrl": null,
       "image": "/images/f37129c9-c242-4424-a2f2-688a91750c5d.avif",
       "values": {
+        "bottomOutForce": 45.2821,
         "bottomOutForceSpec": 47,
         "category": "리니어",
         "earlyAccessAt": "2026-11-29T00:00:00.000Z",
+        "eyejokerRating": "MILD_RECOMMENDATION",
+        "hallPressedHorizontalVariationPercent": 0.18235696375655347,
+        "hallPressedVerticalVariationPercent": 0.1662510390689942,
+        "hallResolutionSteps": 10858,
+        "hallWobbleVariationPercent": "0.2%",
+        "lowerHousing": [
+          "PC"
+        ],
+        "measurementDeviationSummary": "±0.6gf",
         "mechanism": "magnetic",
+        "overallRatingKeyboardSwitch": "TIER_0",
         "polarity": "N",
         "publicReleaseAt": "2026-12-06T00:00:00.000Z",
+        "resolutionPerMm": 315,
+        "spring": "싱글",
         "springLength": 22,
+        "startingForce": 34.70778,
         "startingForceSpec": 35,
         "totalTravelSpec": 3.4,
+        "travelDistance": 3.445351,
+        "travelMeasurementDeviationMm": 0.018363400393173412,
         "upperHousing": [
           "PC"
         ]
       },
       "firstSeenAt": null,
-      "testedAt": null
+      "testedAt": "2026-12-11T16:26:09.676Z"
     },
     {
       "id": "13b4c3a5-35a0-45ec-8619-3d413555adcd",
@@ -1322,7 +1380,20 @@
       "saleStatus": "FOR_SALE",
       "aliUrl": null,
       "image": "/images/75c66153-4d9c-47a8-a7b9-69787103a1bc.avif",
-      "values": {},
+      "values": {
+        "bottomOutForceSpec": 42,
+        "category": "리니어",
+        "lowerHousing": [
+          "PA66"
+        ],
+        "mechanism": "magnetic",
+        "startingForceSpec": 35,
+        "stem": "POM",
+        "totalTravelSpec": 3.3,
+        "upperHousing": [
+          "PC"
+        ]
+      },
       "firstSeenAt": null,
       "testedAt": null
     },
@@ -1337,7 +1408,7 @@
       "status": "proposed",
       "saleStatus": "FOR_SALE",
       "aliUrl": null,
-      "image": null,
+      "image": "/images/4a3b31f6-5264-41c2-a5aa-7ad86cb21abb.avif",
       "values": {
         "bottomOutForceSpec": 50,
         "category": "리니어",
@@ -1365,31 +1436,49 @@
         "en": "Wooting"
       },
       "priceKrw": 900,
-      "status": "earlyAccess",
+      "status": "reviewed",
       "saleStatus": "FOR_SALE",
       "aliUrl": null,
       "image": "/images/7176e24c-68d0-438e-b354-e7eb0bc0a8ba.avif",
       "values": {
+        "bottomOutForce": 59.55141999999999,
         "bottomOutForceSpec": 60,
         "bottomOutHarshness": false,
         "category": "리니어",
         "earlyAccessAt": "2026-11-23T00:00:00.000Z",
+        "eyejokerRating": "MILD_RECOMMENDATION",
+        "hallPressedHorizontalVariationPercent": 1.9559830453211535,
+        "hallPressedVerticalVariationPercent": 1.7913935594186248,
+        "hallResolutionSteps": 12268,
+        "hallWobbleVariationPercent": "2.0%",
+        "horizontalAverage": 0.108,
+        "horizontalDeviation": 0.019,
         "lowerHousing": [
           "NYLON"
         ],
+        "measurementDeviationSummary": "±3.4gf",
         "mechanism": "magnetic",
+        "overallAverage": 0.091,
+        "overallRatingKeyboardSwitch": "UNRATED",
         "polarity": "N",
         "publicReleaseAt": "2026-11-30T00:00:00.000Z",
+        "resolutionPerMm": 309,
         "spring": "싱글(비자성)",
+        "springLength": 15,
+        "startingForce": 32.4738,
         "startingForceSpec": 40,
         "stem": "POM",
         "totalTravelSpec": 4,
+        "travelDistance": 3.9638964000000003,
+        "travelMeasurementDeviationMm": 0.0333497638348459,
         "upperHousing": [
           "PC"
-        ]
+        ],
+        "verticalAverage": 0.074,
+        "verticalDeviation": 0.019
       },
       "firstSeenAt": null,
-      "testedAt": null
+      "testedAt": "2026-12-11T16:26:09.676Z"
     },
     {
       "id": "1982feb4-f9b8-48f0-9598-8ec81056ee60",
@@ -1429,7 +1518,9 @@
         "spring": "싱글(비자성)",
         "springLength": 15,
         "startingForce": 26,
+        "startingForceSpec": 27,
         "stem": "POM",
+        "stemLength": 11,
         "totalTravelSpec": 3.4,
         "travelDistance": 3.5,
         "upperHousing": [
@@ -1499,6 +1590,7 @@
         "spring": "싱글(비자성)",
         "springLength": 15,
         "startingForce": 31.336419999999997,
+        "startingForceSpec": 36,
         "stem": "POM",
         "stemLength": 11,
         "totalTravelSpec": 3.4,
@@ -1581,9 +1673,10 @@
         "springLength": 22,
         "startingForce": 33.84791666666667,
         "stem": "POM",
+        "stemLength": 11.1,
         "totalTravelSpec": 3.4,
         "travelDistance": 3.342833333333333,
-        "travelMeasurementDeviationMm": 0.0007993052538853654,
+        "travelMeasurementDeviationMm": 0.0007993052538853653,
         "upperHousing": [
           "PC"
         ]
@@ -1641,28 +1734,11 @@
         "springLength": 14,
         "startingForceSpec": 39,
         "stem": "POK",
+        "stemLength": 11.1,
         "totalTravelSpec": 3.4,
         "upperHousing": [
           "PC"
         ]
-      },
-      "firstSeenAt": null,
-      "testedAt": null
-    },
-    {
-      "id": "29031d8e-2e14-486f-8d37-6b2e8ad52539",
-      "name": "Very Peri Magnetic Switch 샘플",
-      "manufacturer": {
-        "ko": "바로",
-        "en": "VARO"
-      },
-      "priceKrw": null,
-      "status": "testing",
-      "saleStatus": "unreleased",
-      "aliUrl": null,
-      "image": null,
-      "values": {
-        "bottomOutHarshness": false
       },
       "firstSeenAt": null,
       "testedAt": null
@@ -1674,13 +1750,26 @@
         "ko": "게이트론",
         "en": "GATERON"
       },
-      "priceKrw": 79900,
+      "priceKrw": 78500,
       "status": "testing",
       "saleStatus": "FOR_SALE",
       "aliUrl": null,
       "image": "/images/7aaaa6a6-8f00-4461-a489-68eb586fb14e.avif",
       "values": {
-        "bottomOutHarshness": false
+        "bottomOutForceSpec": 47,
+        "bottomOutHarshness": false,
+        "category": "리니어",
+        "lowerHousing": [
+          "NYLON"
+        ],
+        "mechanism": "magnetic",
+        "polarity": "N",
+        "springLength": 20,
+        "startingForceSpec": 33,
+        "totalTravelSpec": 3.5,
+        "upperHousing": [
+          "PC"
+        ]
       },
       "firstSeenAt": null,
       "testedAt": null
@@ -1693,19 +1782,31 @@
         "en": "OUTEMU"
       },
       "priceKrw": 600,
-      "status": "earlyAccess",
+      "status": "reviewed",
       "saleStatus": "FOR_SALE",
       "aliUrl": "https://s.click.aliexpress.com/e/_c44pre9D",
       "image": "/images/bfd7a34d-e2d3-4f76-a6ab-6bb9e2a5ab82.avif",
       "values": {
+        "bottomOutForce": 52.802020000000006,
         "category": "리니어",
         "earlyAccessAt": "2026-11-17T00:00:00.000Z",
+        "eyejokerRating": "MILD_RECOMMENDATION",
+        "hallPressedHorizontalVariationPercent": 0.21275457908105513,
+        "hallPressedVerticalVariationPercent": 0.3019001953471852,
+        "hallResolutionSteps": 11230,
+        "hallWobbleVariationPercent": "0.3%",
+        "measurementDeviationSummary": "±2.4gf",
         "mechanism": "magnetic",
+        "overallRatingKeyboardSwitch": "TIER_2",
         "publicReleaseAt": "2026-11-24T00:00:00.000Z",
-        "totalTravelSpec": 3.5
+        "resolutionPerMm": 315,
+        "startingForce": 38.23164,
+        "totalTravelSpec": 3.5,
+        "travelDistance": 3.5644185999999998,
+        "travelMeasurementDeviationMm": 0.0057194001993216455
       },
       "firstSeenAt": null,
-      "testedAt": null
+      "testedAt": "2026-12-11T16:26:09.676Z"
     },
     {
       "id": "306a7eef-ff64-44b0-b93c-e48dfae51688",
@@ -1715,31 +1816,48 @@
         "en": "TTC"
       },
       "priceKrw": 900,
-      "status": "earlyAccess",
+      "status": "reviewed",
       "saleStatus": "FOR_SALE",
       "aliUrl": "https://s.click.aliexpress.com/e/_opdg2gr",
       "image": "/images/d976f7b5-ebc3-4e0f-8874-9b443577179e.avif",
       "values": {
+        "bottomOutForce": 54.60506,
         "bottomOutHarshness": true,
         "category": "리니어",
         "earlyAccessAt": "2026-11-19T00:00:00.000Z",
-        "eyejokerRating": "ANTICIPATING",
+        "eyejokerRating": "RECOMMENDED",
+        "hallPressedHorizontalVariationPercent": 0.3149464591019527,
+        "hallPressedVerticalVariationPercent": 0.2939726641272947,
+        "hallResolutionSteps": 11118,
+        "hallWobbleVariationPercent": "0.3%",
+        "horizontalAverage": 0.011,
+        "horizontalDeviation": 0.002,
         "lowerHousing": [
           "NYLON"
         ],
+        "measurementDeviationSummary": "±6.4gf",
         "mechanism": "magnetic",
+        "overallAverage": 0.011,
+        "overallRatingKeyboardSwitch": "UNRATED",
         "polarity": "N",
         "publicReleaseAt": "2026-11-26T00:00:00.000Z",
+        "resolutionPerMm": 314,
         "spring": "싱글",
         "springLength": 20,
+        "startingForce": 41.2395,
         "startingForceSpec": 35,
+        "stem": "PC",
         "totalTravelSpec": 3.4,
+        "travelDistance": 3.5359822000000003,
+        "travelMeasurementDeviationMm": 0.07956133896158353,
         "upperHousing": [
           "PC"
-        ]
+        ],
+        "verticalAverage": 0.011,
+        "verticalDeviation": 0.002
       },
       "firstSeenAt": null,
-      "testedAt": null
+      "testedAt": "2026-12-11T16:26:09.676Z"
     },
     {
       "id": "32092662-2e3a-4bef-9bb3-ef663984657c",
@@ -1749,29 +1867,41 @@
         "en": "TTC"
       },
       "priceKrw": 1100,
-      "status": "earlyAccess",
+      "status": "reviewed",
       "saleStatus": "FOR_SALE",
       "aliUrl": null,
       "image": "/images/9ec5ddc5-0ced-4df7-95cf-3b63422ac794.avif",
       "values": {
+        "bottomOutForce": 53.749579999999995,
         "category": "리니어",
         "earlyAccessAt": "2026-11-18T00:00:00.000Z",
+        "eyejokerRating": "MILD_RECOMMENDATION",
+        "hallPressedHorizontalVariationPercent": 0.36250758530552907,
+        "hallPressedVerticalVariationPercent": 0.5217553688142019,
+        "hallResolutionSteps": 10712,
+        "hallWobbleVariationPercent": "0.6%",
         "lowerHousing": [
           "PC"
         ],
+        "measurementDeviationSummary": "±6.1gf",
         "mechanism": "magnetic",
+        "overallRatingKeyboardSwitch": "UNRATED",
         "publicReleaseAt": "2026-11-25T00:00:00.000Z",
+        "resolutionPerMm": 302,
         "spring": "싱글",
         "springLength": 21,
+        "startingForce": 32.5371,
         "startingForceSpec": 35,
         "stem": "POM",
         "totalTravelSpec": 3.45,
+        "travelDistance": 3.549761,
+        "travelMeasurementDeviationMm": 0.10082167287443707,
         "upperHousing": [
           "PC"
         ]
       },
       "firstSeenAt": null,
-      "testedAt": null
+      "testedAt": "2026-12-11T16:26:09.676Z"
     },
     {
       "id": "32c89b59-aa05-4d02-a843-d89d02b32de6",
@@ -1794,6 +1924,7 @@
           "PA66"
         ],
         "mechanism": "magnetic",
+        "spring": "싱글",
         "springLength": 18,
         "startingForceSpec": 35,
         "stem": "POM",
@@ -1830,7 +1961,9 @@
         "polarity": "N",
         "spring": "싱글",
         "springLength": 16,
+        "startingForceSpec": 42,
         "stem": "POM",
+        "stemLength": 10.9,
         "totalTravelSpec": 4,
         "upperHousing": [
           "PA12",
@@ -1854,8 +1987,12 @@
       "image": "/images/d99ed224-fd39-4dce-8a7b-f38f0085fe9a.avif",
       "values": {
         "bottomOutHarshness": false,
+        "category": "리니어",
         "eyejokerRating": "ANTICIPATING",
-        "mechanism": "magnetic"
+        "mechanism": "magnetic",
+        "spring": "SUS",
+        "startingForceSpec": 35,
+        "totalTravelSpec": 4
       },
       "firstSeenAt": null,
       "testedAt": null
@@ -1868,30 +2005,43 @@
         "en": "DUHUK"
       },
       "priceKrw": 600,
-      "status": "testing",
+      "status": "reviewed",
       "saleStatus": "FOR_SALE",
       "aliUrl": null,
       "image": "/images/5df8de7d-2148-40d2-a005-dc39929d6311.avif",
       "values": {
+        "actuationForceSpec": 35,
+        "bottomOutForce": 46.54118,
         "bottomOutForceSpec": 42,
         "category": "리니어",
         "earlyAccessAt": "2026-11-29T00:00:00.000Z",
+        "eyejokerRating": "MILD_RECOMMENDATION",
+        "hallPressedHorizontalVariationPercent": 0.526856275394026,
+        "hallPressedVerticalVariationPercent": 0.5456659808569639,
+        "hallResolutionSteps": 11199,
+        "hallWobbleVariationPercent": "0.5%",
         "lowerHousing": [
           "PA66"
         ],
+        "measurementDeviationSummary": "±1.5gf",
         "mechanism": "magnetic",
+        "overallRatingKeyboardSwitch": "TIER_1",
         "publicReleaseAt": "2026-12-06T00:00:00.000Z",
+        "resolutionPerMm": 325,
         "spring": "싱글(비자성)",
         "springLength": 15.5,
+        "startingForce": 29.84076,
         "startingForceSpec": 35,
         "stem": "POM",
         "totalTravelSpec": 3.3,
+        "travelDistance": 3.4490332,
+        "travelMeasurementDeviationMm": 0.031013664087946792,
         "upperHousing": [
           "PC"
         ]
       },
       "firstSeenAt": null,
-      "testedAt": null
+      "testedAt": "2026-12-11T16:26:09.676Z"
     },
     {
       "id": "36e9ad4f-37d6-42d7-bb2d-7a827d69c036",
@@ -1994,28 +2144,41 @@
         "en": "Preflow"
       },
       "priceKrw": 300,
-      "status": "earlyAccess",
+      "status": "reviewed",
       "saleStatus": "FOR_SALE",
       "aliUrl": null,
       "image": "/images/093907c0-0be6-406b-a686-809e8a86cf91.avif",
       "values": {
+        "bottomOutForce": 42.777699999999996,
         "bottomOutForceSpec": 35,
         "category": "리니어",
         "earlyAccessAt": "2026-11-22T00:00:00.000Z",
+        "eyejokerRating": "MILD_RECOMMENDATION",
+        "hallPressedHorizontalVariationPercent": 4.376021458424282,
+        "hallPressedVerticalVariationPercent": 3.729524047158614,
+        "hallResolutionSteps": 7917,
+        "hallWobbleVariationPercent": "4.3%",
         "lowerHousing": [
           "PC"
         ],
+        "measurementDeviationSummary": "±1.5gf",
+        "mechanism": "magnetic",
+        "overallRatingKeyboardSwitch": "TIER_4",
         "polarity": "N",
         "publicReleaseAt": "2026-11-29T00:00:00.000Z",
+        "resolutionPerMm": 263,
+        "startingForce": 32.540839999999996,
         "startingForceSpec": 27,
         "stem": "POM",
         "totalTravelSpec": 2.8,
+        "travelDistance": 3.0084378000000003,
+        "travelMeasurementDeviationMm": 0.03268061671021529,
         "upperHousing": [
           "PC"
         ]
       },
       "firstSeenAt": null,
-      "testedAt": null
+      "testedAt": "2026-12-11T16:26:09.676Z"
     },
     {
       "id": "3cd8147f-92d2-48a4-8639-aa971d4b92e8",
@@ -2024,33 +2187,45 @@
         "ko": "듀록",
         "en": "DUROCK"
       },
-      "priceKrw": 800,
-      "status": "testing",
+      "priceKrw": 700,
+      "status": "reviewed",
       "saleStatus": "FOR_SALE",
       "aliUrl": null,
       "image": "/images/ac3a4bb0-be90-4a51-9c77-92154c1c449f.avif",
       "values": {
         "actuationForceSpec": 35,
+        "bottomOutForce": 48.57026,
         "bottomOutForceSpec": 48,
         "category": "리니어",
         "earlyAccessAt": "2026-11-26T00:00:00.000Z",
+        "eyejokerRating": "MILD_RECOMMENDATION",
+        "hallPressedHorizontalVariationPercent": 0.14259466726417078,
+        "hallPressedVerticalVariationPercent": 0.18010716376243865,
+        "hallResolutionSteps": 11105,
+        "hallWobbleVariationPercent": "0.2%",
         "lowerHousing": [
           "PC"
         ],
+        "measurementDeviationSummary": "±4.7gf",
         "mechanism": "magnetic",
+        "overallRatingKeyboardSwitch": "TIER_4",
         "polarity": "N",
         "publicReleaseAt": "2026-12-03T00:00:00.000Z",
+        "resolutionPerMm": 324,
         "spring": "SUS",
         "springLength": 15.5,
+        "startingForce": 29.311175,
         "startingForceSpec": 35,
         "stem": "POM",
         "totalTravelSpec": 3.4,
+        "travelDistance": 3.4268612000000003,
+        "travelMeasurementDeviationMm": 0.030741854787244068,
         "upperHousing": [
           "PC"
         ]
       },
       "firstSeenAt": null,
-      "testedAt": null
+      "testedAt": "2026-12-11T16:26:09.676Z"
     },
     {
       "id": "3f05ce51-9641-4f3c-99e6-aa6ce72c2162",
@@ -2069,6 +2244,7 @@
         "category": "리니어",
         "eyejokerRating": "ANTICIPATING",
         "mechanism": "magnetic",
+        "polarity": "N",
         "springLength": 21,
         "startingForceSpec": 35,
         "totalTravelSpec": 3.5
@@ -2084,32 +2260,44 @@
         "en": "Wooting"
       },
       "priceKrw": 800,
-      "status": "testing",
+      "status": "reviewed",
       "saleStatus": "FOR_SALE",
       "aliUrl": null,
       "image": "/images/3c8916e6-0032-4877-b00a-874a43c63db0.avif",
       "values": {
+        "bottomOutForce": 47.51472,
         "bottomOutForceSpec": 48,
         "bottomOutHarshness": false,
         "category": "리니어",
         "earlyAccessAt": "2026-11-30T00:00:00.000Z",
-        "eyejokerRating": "ANTICIPATING",
+        "eyejokerRating": "RECOMMENDED",
+        "hallPressedHorizontalVariationPercent": 0.6208106978687743,
+        "hallPressedVerticalVariationPercent": 0.6883814640698456,
+        "hallResolutionSteps": 11965,
+        "hallWobbleVariationPercent": "0.7%",
         "lowerHousing": [
           "PA66"
         ],
+        "measurementDeviationSummary": "±3.2gf",
+        "mechanism": "magnetic",
+        "overallRatingKeyboardSwitch": "TIER_3",
         "polarity": "N",
         "publicReleaseAt": "2026-12-07T00:00:00.000Z",
+        "resolutionPerMm": 297,
         "spring": "싱글(비자성)",
         "springLength": 21.3,
+        "startingForce": 29.929675,
         "startingForceSpec": 34,
         "stem": "POM",
         "totalTravelSpec": 4,
+        "travelDistance": 4.034187,
+        "travelMeasurementDeviationMm": 0.059135732517658114,
         "upperHousing": [
           "PC"
         ]
       },
       "firstSeenAt": null,
-      "testedAt": null
+      "testedAt": "2026-12-11T16:26:09.676Z"
     },
     {
       "id": "3f99e1eb-b97b-40c8-a721-ef84169d09e6",
@@ -2129,6 +2317,8 @@
         "eyejokerRating": "ANTICIPATING",
         "mechanism": "magnetic",
         "polarity": "N",
+        "springLength": 21,
+        "startingForceSpec": 35,
         "totalTravelSpec": 3.5
       },
       "firstSeenAt": null,
@@ -2145,7 +2335,7 @@
       "status": "testing",
       "saleStatus": "FOR_SALE",
       "aliUrl": null,
-      "image": null,
+      "image": "/images/6b40c7e0-0ab4-4bc1-9579-a9967d27b4f7.avif",
       "values": {
         "actuationForceSpec": 43,
         "bottomOutForceSpec": 53,
@@ -2170,7 +2360,7 @@
         "ko": "게이트론",
         "en": "GATERON"
       },
-      "priceKrw": 1200,
+      "priceKrw": 1100,
       "status": "proposed",
       "saleStatus": "FOR_SALE",
       "aliUrl": null,
@@ -2178,8 +2368,13 @@
       "values": {
         "category": "리니어",
         "mechanism": "magnetic",
+        "polarity": "N",
         "startingForceSpec": 35,
-        "totalTravelSpec": 3.7
+        "stem": "POM",
+        "totalTravelSpec": 3.7,
+        "upperHousing": [
+          "PC"
+        ]
       },
       "firstSeenAt": null,
       "testedAt": null
@@ -2300,6 +2495,7 @@
       "image": "/images/dfcc00ab-9654-48f8-b5fa-8386451dedf0.avif",
       "values": {
         "bottomOutForceSpec": 49,
+        "category": "리니어",
         "lowerHousing": [
           "POM"
         ],
@@ -2358,6 +2554,24 @@
       "testedAt": "2026-11-23T20:50:02.736Z"
     },
     {
+      "id": "4c91a49c-5db8-4a83-80e5-12700c9c1c4e",
+      "name": "슈팅스타",
+      "manufacturer": {
+        "ko": "앱코",
+        "en": "ABKO"
+      },
+      "priceKrw": null,
+      "status": "testing",
+      "saleStatus": "FOR_SALE",
+      "aliUrl": null,
+      "image": null,
+      "values": {
+        "bottomOutHarshness": false
+      },
+      "firstSeenAt": "2026-12-11T16:26:09.676Z",
+      "testedAt": null
+    },
+    {
       "id": "4e3a4a52-988e-493e-a647-794a94189257",
       "name": "MGX",
       "manufacturer": {
@@ -2396,9 +2610,17 @@
         "bottomOutForceSpec": 50,
         "bottomOutHarshness": false,
         "category": "리니어",
+        "lowerHousing": [
+          "NYLON"
+        ],
         "mechanism": "magnetic",
+        "springLength": 15,
         "startingForceSpec": 30,
-        "totalTravelSpec": 3.5
+        "stem": "POM",
+        "totalTravelSpec": 3.5,
+        "upperHousing": [
+          "PC"
+        ]
       },
       "firstSeenAt": null,
       "testedAt": null
@@ -2467,9 +2689,10 @@
       "priceKrw": 1400,
       "status": "reviewed",
       "saleStatus": "FOR_SALE",
-      "aliUrl": null,
+      "aliUrl": "https://s.click.aliexpress.com/e/_c30cy45r",
       "image": "/images/330388d8-e94e-4dc6-bce2-d38f6615bc09.avif",
       "values": {
+        "actuationForceSpec": 33,
         "bottomOutForce": 46.40566666666666,
         "bottomOutForceSpec": 45,
         "bottomOutHarshness": true,
@@ -2493,6 +2716,7 @@
         "startingForce": 34.34808333333333,
         "startingForceSpec": 33,
         "stem": "POM",
+        "stemLength": 10.8,
         "totalTravelSpec": 3.5,
         "travelDistance": 3.418166666666666,
         "travelMeasurementDeviationMm": 0.023107838977763032,
@@ -2587,7 +2811,19 @@
       "aliUrl": null,
       "image": "/images/50f0b5f4-ea0f-455b-9ae6-55e2ea33f681.avif",
       "values": {
-        "mechanism": "magnetic"
+        "bottomOutForceSpec": 42,
+        "category": "리니어",
+        "lowerHousing": [
+          "PA66"
+        ],
+        "mechanism": "magnetic",
+        "springLength": 20,
+        "startingForceSpec": 32,
+        "stem": "POM",
+        "totalTravelSpec": 3.4,
+        "upperHousing": [
+          "PC"
+        ]
       },
       "firstSeenAt": null,
       "testedAt": null
@@ -2680,10 +2916,16 @@
       "status": "purchased",
       "saleStatus": "FOR_SALE",
       "aliUrl": null,
-      "image": null,
+      "image": "/images/469eef76-5972-4bf0-9181-22b4fb9d4623.avif",
       "values": {
         "category": "리니어",
-        "mechanism": "magnetic"
+        "mechanism": "magnetic",
+        "springLength": 21,
+        "startingForceSpec": 35,
+        "totalTravelSpec": 3.4,
+        "upperHousing": [
+          "PC"
+        ]
       },
       "firstSeenAt": null,
       "testedAt": null
@@ -2695,14 +2937,25 @@
         "ko": "Unionwell",
         "en": "Unionwell"
       },
-      "priceKrw": 2200,
+      "priceKrw": 2100,
       "status": "proposed",
       "saleStatus": "FOR_SALE",
       "aliUrl": null,
       "image": "/images/1f3c68e4-1261-447f-ba5d-a8dd8f5ddb93.avif",
       "values": {
+        "bottomOutForceSpec": 45,
         "category": "리니어",
-        "mechanism": "magnetic"
+        "lowerHousing": [
+          "POM"
+        ],
+        "mechanism": "magnetic",
+        "springLength": 21,
+        "startingForceSpec": 35,
+        "stem": "POM",
+        "totalTravelSpec": 3.2,
+        "upperHousing": [
+          "PC"
+        ]
       },
       "firstSeenAt": null,
       "testedAt": null
@@ -2724,6 +2977,26 @@
         "mechanism": "magnetic"
       },
       "firstSeenAt": null,
+      "testedAt": null
+    },
+    {
+      "id": "64de2d22-ddd8-49f5-8c3e-21724c417a90",
+      "name": "Polar Magnetic EVO",
+      "manufacturer": {
+        "ko": "Unionwell",
+        "en": "Unionwell"
+      },
+      "priceKrw": null,
+      "status": "testing",
+      "saleStatus": "FOR_SALE",
+      "aliUrl": null,
+      "image": "/images/b6f9acb8-893c-49d0-b139-3c993b42d3fe.avif",
+      "values": {
+        "bottomOutHarshness": false,
+        "category": "리니어",
+        "mechanism": "magnetic"
+      },
+      "firstSeenAt": "2026-12-11T16:26:09.676Z",
       "testedAt": null
     },
     {
@@ -2784,7 +3057,7 @@
       "status": "proposed",
       "saleStatus": "FOR_SALE",
       "aliUrl": null,
-      "image": null,
+      "image": "/images/01253109-5f47-48d6-9b07-e50f9bf75762.avif",
       "values": {
         "actuationForceSpec": 40,
         "bottomOutForceSpec": 50,
@@ -2793,6 +3066,7 @@
           "NYLON"
         ],
         "mechanism": "magnetic",
+        "stem": "POM",
         "totalTravelSpec": 3.8,
         "upperHousing": [
           "PC"
@@ -2846,7 +3120,21 @@
       "saleStatus": "FOR_SALE",
       "aliUrl": null,
       "image": "/images/4e094b44-f529-4e3b-a2f4-d8a807bf3764.avif",
-      "values": {},
+      "values": {
+        "bottomOutForceSpec": 45,
+        "category": "리니어",
+        "lowerHousing": [
+          "POM"
+        ],
+        "mechanism": "magnetic",
+        "springLength": 21,
+        "startingForceSpec": 35,
+        "stem": "POM",
+        "totalTravelSpec": 3.5,
+        "upperHousing": [
+          "PC"
+        ]
+      },
       "firstSeenAt": null,
       "testedAt": null
     },
@@ -2864,10 +3152,17 @@
       "image": "/images/2740fa60-d3c3-4b1a-9d50-2cc8d11fbf71.avif",
       "values": {
         "category": "리니어",
+        "lowerHousing": [
+          "PC"
+        ],
         "mechanism": "magnetic",
         "springLength": 20,
         "startingForceSpec": 35,
-        "totalTravelSpec": 3.4
+        "stem": "POM",
+        "totalTravelSpec": 3.4,
+        "upperHousing": [
+          "POM"
+        ]
       },
       "firstSeenAt": null,
       "testedAt": null
@@ -2946,6 +3241,24 @@
       "testedAt": null
     },
     {
+      "id": "728976bc-c35b-4dd2-9e1f-fdf297f4b449",
+      "name": "ABKO X HAIMU 무접점 소금축",
+      "manufacturer": {
+        "ko": "하이무",
+        "en": "Haimu"
+      },
+      "priceKrw": null,
+      "status": "testing",
+      "saleStatus": "FOR_SALE",
+      "aliUrl": null,
+      "image": null,
+      "values": {
+        "bottomOutHarshness": false
+      },
+      "firstSeenAt": "2026-12-11T16:26:09.676Z",
+      "testedAt": null
+    },
+    {
       "id": "731cec0f-c99b-48ca-95ef-3e1b45f492a5",
       "name": "Strike HE",
       "manufacturer": {
@@ -2966,6 +3279,7 @@
           "PA66"
         ],
         "mechanism": "magnetic",
+        "spring": "싱글",
         "springLength": 18.8,
         "stem": "POM",
         "totalTravelSpec": 3.5,
@@ -2989,7 +3303,20 @@
       "aliUrl": null,
       "image": "/images/afc5d67c-bbb6-45c0-97dc-5ff80e2904bc.avif",
       "values": {
-        "bottomOutHarshness": false
+        "bottomOutForceSpec": 47,
+        "bottomOutHarshness": false,
+        "category": "리니어",
+        "lowerHousing": [
+          "NYLON"
+        ],
+        "mechanism": "magnetic",
+        "springLength": 20,
+        "startingForceSpec": 37,
+        "stem": "POM",
+        "totalTravelSpec": 3.4,
+        "upperHousing": [
+          "PC"
+        ]
       },
       "firstSeenAt": null,
       "testedAt": null
@@ -3007,6 +3334,7 @@
       "aliUrl": null,
       "image": "/images/235e3baf-16d4-46a6-b834-1a4de8d0da62.avif",
       "values": {
+        "actuationForceSpec": 38,
         "bottomOutForce": 52.042249999999996,
         "bottomOutForceSpec": 50,
         "bottomOutHarshness": true,
@@ -3030,6 +3358,7 @@
         "startingForce": 36.89366666666667,
         "startingForceSpec": 38,
         "stem": "POM",
+        "stemLength": 10.8,
         "totalTravelSpec": 3.5,
         "travelDistance": 3.417583333333333,
         "travelMeasurementDeviationMm": 0.019788289185497833,
@@ -3095,7 +3424,7 @@
       "priceKrw": 1100,
       "status": "reviewed",
       "saleStatus": "FOR_SALE",
-      "aliUrl": null,
+      "aliUrl": "https://s.click.aliexpress.com/e/_c35xD0k1",
       "image": "/images/99cd00bb-762c-45cc-a386-03d829a0d8af.avif",
       "values": {
         "bottomOutForce": 42.950773,
@@ -3117,6 +3446,7 @@
         "springLength": 19,
         "startingForce": 30.644243000000007,
         "startingForceSpec": 30,
+        "stem": "POM",
         "totalTravelSpec": 3.2,
         "travelDistance": 3.176887,
         "travelMeasurementDeviationMm": 0.01163930844165577
@@ -3149,6 +3479,7 @@
         "spring": "싱글",
         "springLength": 15.3,
         "startingForceSpec": 35,
+        "stem": "POM",
         "totalTravelSpec": 3.3,
         "upperHousing": [
           "POM"
@@ -3164,15 +3495,22 @@
         "ko": "우큐 스튜디오",
         "en": "Wuque Studio"
       },
-      "priceKrw": 2700,
+      "priceKrw": 2600,
       "status": "testing",
       "saleStatus": "FOR_SALE",
       "aliUrl": null,
       "image": "/images/0b507d02-04ce-437a-b23b-ff204464f842.avif",
       "values": {
+        "bottomOutForceSpec": 45,
         "bottomOutHarshness": false,
         "category": "리니어",
-        "mechanism": "magnetic"
+        "mechanism": "magnetic",
+        "springLength": 23,
+        "stem": "PA12",
+        "totalTravelSpec": 3.5,
+        "upperHousing": [
+          "PC"
+        ]
       },
       "firstSeenAt": null,
       "testedAt": null
@@ -3232,14 +3570,23 @@
         "hallPressedVerticalVariationPercent": 1.5691665532416885,
         "hallResolutionSteps": 11021,
         "hallWobbleVariationPercent": "1.9%",
+        "lowerHousing": [
+          "PA66"
+        ],
         "measurementDeviationSummary": "±0.8gf",
         "mechanism": "magnetic",
         "overallRatingKeyboardSwitch": "TIER_1",
         "publicReleaseAt": "2026-11-21T00:00:00.000Z",
         "resolutionPerMm": 321,
+        "spring": "SUS",
         "startingForce": 41.01688,
+        "stem": "POM",
+        "totalTravelSpec": 3.5,
         "travelDistance": 3.4365601999999997,
-        "travelMeasurementDeviationMm": 0.03344543088913641
+        "travelMeasurementDeviationMm": 0.03344543088913641,
+        "upperHousing": [
+          "PC"
+        ]
       },
       "firstSeenAt": null,
       "testedAt": "2026-11-23T20:50:02.736Z"
@@ -3304,7 +3651,7 @@
         "ko": "에버글라이드",
         "en": "EVERGLIDE"
       },
-      "priceKrw": 26900,
+      "priceKrw": 26400,
       "status": "proposed",
       "saleStatus": "FOR_SALE",
       "aliUrl": null,
@@ -3495,6 +3842,7 @@
         "polarity": "N",
         "spring": "싱글",
         "springLength": 15,
+        "startingForceSpec": 38,
         "stem": "POM",
         "totalTravelSpec": 3.5,
         "upperHousing": [
@@ -3511,7 +3859,7 @@
         "ko": "멜긱",
         "en": "MelGeek"
       },
-      "priceKrw": 3500,
+      "priceKrw": 3400,
       "status": "reviewed",
       "saleStatus": "FOR_SALE",
       "aliUrl": null,
@@ -3542,8 +3890,8 @@
         "startingForceSpec": 35,
         "stem": "POM",
         "totalTravelSpec": 3.4,
-        "travelDistance": 3.4422083333333333,
-        "travelMeasurementDeviationMm": 0.039952032871376615,
+        "travelDistance": 3.442208333333333,
+        "travelMeasurementDeviationMm": 0.03995203287137661,
         "upperHousing": [
           "PC"
         ]
@@ -3593,6 +3941,22 @@
       "testedAt": "2026-11-23T20:50:02.736Z"
     },
     {
+      "id": "8827137a-9157-4d61-a8d5-a454315ebe73",
+      "name": "조약돌",
+      "manufacturer": {
+        "ko": "앱코",
+        "en": "ABKO"
+      },
+      "priceKrw": null,
+      "status": "testing",
+      "saleStatus": "FOR_SALE",
+      "aliUrl": null,
+      "image": null,
+      "values": {},
+      "firstSeenAt": "2026-12-11T16:26:09.676Z",
+      "testedAt": null
+    },
+    {
       "id": "89017298-1871-4e5e-8a29-272d528b70fe",
       "name": "Black Knight",
       "manufacturer": {
@@ -3600,31 +3964,43 @@
         "en": "Moyu Studio"
       },
       "priceKrw": 200,
-      "status": "testing",
+      "status": "reviewed",
       "saleStatus": "FOR_SALE",
       "aliUrl": null,
       "image": "/images/10bf6666-939b-4961-97ef-cd4715f9d616.avif",
       "values": {
+        "bottomOutForce": 65.89096,
         "bottomOutForceSpec": 55,
         "bottomOutHarshness": false,
         "category": "리니어",
         "earlyAccessAt": "2026-12-01T00:00:00.000Z",
+        "eyejokerRating": "MILD_RECOMMENDATION",
+        "hallPressedHorizontalVariationPercent": 3.019434481608141,
+        "hallPressedVerticalVariationPercent": 1.9388646288209692,
+        "hallResolutionSteps": 11923,
+        "hallWobbleVariationPercent": "2.7%",
         "lowerHousing": [
           "NYLON"
         ],
+        "measurementDeviationSummary": "±1.9gf",
         "mechanism": "magnetic",
+        "overallRatingKeyboardSwitch": "TIER_2",
         "polarity": "N",
         "publicReleaseAt": "2026-12-08T00:00:00.000Z",
+        "resolutionPerMm": 296,
         "springLength": 15,
+        "startingForce": 39.141333333333336,
         "startingForceSpec": 45,
         "stem": "POM",
         "totalTravelSpec": 3.6,
+        "travelDistance": 4.0268972,
+        "travelMeasurementDeviationMm": 0.03623085483065491,
         "upperHousing": [
           "PC"
         ]
       },
       "firstSeenAt": null,
-      "testedAt": null
+      "testedAt": "2026-12-11T16:26:09.676Z"
     },
     {
       "id": "8b0cd7e2-99b9-43bf-a1c5-ffc8746a6c20",
@@ -3634,30 +4010,42 @@
         "en": "EVERGLIDE"
       },
       "priceKrw": 900,
-      "status": "testing",
+      "status": "reviewed",
       "saleStatus": "FOR_SALE",
       "aliUrl": null,
       "image": "/images/2bf71d78-16f1-4e21-aefb-f377fe4701d1.avif",
       "values": {
         "actuationForceSpec": 40,
+        "bottomOutForce": 67.6331,
         "bottomOutForceSpec": 48,
         "category": "택타일",
         "earlyAccessAt": "2026-11-27T00:00:00.000Z",
+        "eyejokerRating": "MILD_RECOMMENDATION",
+        "hallPressedHorizontalVariationPercent": 5.931213149901722,
+        "hallPressedVerticalVariationPercent": 3.044382494800655,
+        "hallResolutionSteps": 11194,
+        "hallWobbleVariationPercent": "5.3%",
         "lowerHousing": [
           "NYLON"
         ],
+        "measurementDeviationSummary": "±0.8gf",
         "mechanism": "mechanic",
+        "overallRatingKeyboardSwitch": "UNRATED",
         "publicReleaseAt": "2026-12-04T00:00:00.000Z",
+        "resolutionPerMm": 271,
         "spring": "금도금",
         "springLength": 22,
+        "startingForce": 35.9439,
         "stem": "POM",
         "totalTravelSpec": 3.8,
+        "travelDistance": 4.1372594,
+        "travelMeasurementDeviationMm": 0.04729304582536408,
         "upperHousing": [
           "PC"
         ]
       },
       "firstSeenAt": null,
-      "testedAt": null
+      "testedAt": "2026-12-11T16:26:09.676Z"
     },
     {
       "id": "8dc41ab6-5382-4897-bb20-7a82f09e8aba",
@@ -3667,31 +4055,43 @@
         "en": "Akko"
       },
       "priceKrw": 1000,
-      "status": "earlyAccess",
+      "status": "reviewed",
       "saleStatus": "FOR_SALE",
       "aliUrl": null,
       "image": "/images/ad7dd6a3-3026-4a25-8ec2-6e8d1d462911.avif",
       "values": {
+        "bottomOutForce": 51.835939999999994,
         "bottomOutForceSpec": 46,
         "bottomOutHarshness": false,
         "category": "리니어",
         "earlyAccessAt": "2026-11-21T00:00:00.000Z",
+        "eyejokerRating": "MILD_RECOMMENDATION",
+        "hallPressedHorizontalVariationPercent": 0.21344334334785806,
+        "hallPressedVerticalVariationPercent": 0.3383040284887603,
+        "hallResolutionSteps": 11190,
+        "hallWobbleVariationPercent": "0.3%",
         "lowerHousing": [
           "NYLON"
         ],
+        "measurementDeviationSummary": "±2.3gf",
         "mechanism": "magnetic",
+        "overallRatingKeyboardSwitch": "TIER_2",
         "polarity": "N",
         "publicReleaseAt": "2026-11-28T00:00:00.000Z",
+        "resolutionPerMm": 320,
         "springLength": 20,
+        "startingForce": 35.765840000000004,
         "startingForceSpec": 36,
         "stem": "POM",
         "totalTravelSpec": 3.4,
+        "travelDistance": 3.4974795999999997,
+        "travelMeasurementDeviationMm": 0.02856552280354762,
         "upperHousing": [
           "PC"
         ]
       },
       "firstSeenAt": null,
-      "testedAt": null
+      "testedAt": "2026-12-11T16:26:09.676Z"
     },
     {
       "id": "8e5da3df-9871-4700-a63e-1c8562728256",
@@ -3706,9 +4106,18 @@
       "aliUrl": null,
       "image": null,
       "values": {
+        "bottomOutForceSpec": 50,
         "bottomOutHarshness": false,
+        "category": "리니어",
         "eyejokerRating": "ANTICIPATING",
-        "mechanism": "magnetic"
+        "mechanism": "magnetic",
+        "springLength": 18,
+        "startingForceSpec": 35,
+        "stem": "POM",
+        "totalTravelSpec": 3.5,
+        "upperHousing": [
+          "PC"
+        ]
       },
       "firstSeenAt": null,
       "testedAt": null
@@ -3745,7 +4154,7 @@
         "ko": "ugaming",
         "en": "ugaming"
       },
-      "priceKrw": 10100,
+      "priceKrw": 9900,
       "status": "testing",
       "saleStatus": "FOR_SALE",
       "aliUrl": null,
@@ -3756,6 +4165,7 @@
         "lowerHousing": [
           "PC"
         ],
+        "mechanism": "magnetic",
         "polarity": "N",
         "springLength": 22,
         "startingForceSpec": 36,
@@ -3778,7 +4188,7 @@
       "status": "testing",
       "saleStatus": "FOR_SALE",
       "aliUrl": null,
-      "image": "/images/6a9d7ac6-4ce3-4718-8cfe-1496e1a8d723.avif",
+      "image": "/images/a85d2311-6921-43f7-925a-d03dd89c09e8.avif",
       "values": {
         "bottomOutHarshness": false,
         "category": "리니어",
@@ -3807,23 +4217,42 @@
         "en": "OUTEMU"
       },
       "priceKrw": 300,
-      "status": "testing",
+      "status": "reviewed",
       "saleStatus": "FOR_SALE",
       "aliUrl": "https://s.click.aliexpress.com/e/_okJgPen",
       "image": "/images/14d04c31-e5a1-40a0-9bbe-091a2c46b988.avif",
       "values": {
+        "actuationForceSpec": 45,
+        "actuationTravelSpec": 2,
+        "bottomOutForce": 63.02704,
         "bottomOutForceSpec": 60,
         "bottomOutHarshness": false,
         "category": "리니어",
         "earlyAccessAt": "2026-11-27T00:00:00.000Z",
+        "eyejokerRating": "NO_RECOMMENDATION",
+        "hallPressedHorizontalVariationPercent": 1.0245082020783087,
+        "hallPressedVerticalVariationPercent": 0.49283742935996844,
+        "hallResolutionSteps": 15290,
+        "hallWobbleVariationPercent": "1.0%",
+        "horizontalAverage": 0.085,
+        "horizontalDeviation": 0.005,
+        "measurementDeviationSummary": "±1.4gf",
         "mechanism": "magnetic",
+        "overallAverage": 0.116,
+        "overallRatingKeyboardSwitch": "UNRATED",
         "polarity": "S",
         "publicReleaseAt": "2026-12-04T00:00:00.000Z",
+        "resolutionPerMm": 375,
+        "startingForce": 38.40466,
         "startingForceSpec": 40,
-        "totalTravelSpec": 4
+        "totalTravelSpec": 4,
+        "travelDistance": 4.0797082,
+        "travelMeasurementDeviationMm": 0.01831706980278237,
+        "verticalAverage": 0.146,
+        "verticalDeviation": 0.018
       },
       "firstSeenAt": null,
-      "testedAt": null
+      "testedAt": "2026-12-11T16:26:09.676Z"
     },
     {
       "id": "95a840f8-097e-4e8f-9a1e-a47f653fe6d3",
@@ -3832,34 +4261,46 @@
         "ko": "Unionwell",
         "en": "Unionwell"
       },
-      "priceKrw": 1200,
-      "status": "testing",
+      "priceKrw": 1100,
+      "status": "reviewed",
       "saleStatus": "FOR_SALE",
       "aliUrl": null,
       "image": "/images/7fb66ea3-a88e-429d-8a4e-986a13453f4f.avif",
       "values": {
         "actuationForceSpec": 35,
+        "bottomOutForce": 49.36595833333334,
         "bottomOutForceSpec": 45,
         "bottomOutHarshness": true,
         "category": "리니어",
         "earlyAccessAt": "2026-11-28T00:00:00.000Z",
+        "eyejokerRating": "MILD_RECOMMENDATION",
+        "hallPressedHorizontalVariationPercent": 0.1413489995141128,
+        "hallPressedVerticalVariationPercent": 0.1740744013430864,
+        "hallResolutionSteps": 11330,
+        "hallWobbleVariationPercent": "0.2%",
         "lowerHousing": [
           "POM"
         ],
+        "measurementDeviationSummary": "±3.2gf",
         "mechanism": "magnetic",
+        "overallRatingKeyboardSwitch": "TIER_3",
         "polarity": "N",
         "publicReleaseAt": "2026-12-05T00:00:00.000Z",
+        "resolutionPerMm": 312,
         "spring": "SUS",
         "springLength": 21,
+        "startingForce": 36.76466666666667,
         "startingForceSpec": 35,
         "stem": "POM",
         "totalTravelSpec": 3.5,
+        "travelDistance": 3.6342916666666665,
+        "travelMeasurementDeviationMm": 0.040571417655235524,
         "upperHousing": [
           "POM"
         ]
       },
       "firstSeenAt": null,
-      "testedAt": null
+      "testedAt": "2026-12-11T16:26:09.676Z"
     },
     {
       "id": "979fc349-5315-4570-abe3-32be7ad2f242",
@@ -3873,7 +4314,21 @@
       "saleStatus": "DISCONTINUED",
       "aliUrl": null,
       "image": null,
-      "values": {},
+      "values": {
+        "bottomOutForceSpec": 47,
+        "category": "리니어",
+        "lowerHousing": [
+          "PC"
+        ],
+        "mechanism": "magnetic",
+        "spring": "싱글",
+        "springLength": 15.3,
+        "stem": "POM",
+        "totalTravelSpec": 3.3,
+        "upperHousing": [
+          "PC"
+        ]
+      },
       "firstSeenAt": null,
       "testedAt": null
     },
@@ -3936,7 +4391,12 @@
       "aliUrl": null,
       "image": "/images/89ae2b22-b44a-4a84-9e50-548ee2617943.avif",
       "values": {
-        "bottomOutHarshness": false
+        "bottomOutHarshness": false,
+        "category": "리니어",
+        "mechanism": "magnetic",
+        "spring": "SUS",
+        "startingForceSpec": 35,
+        "totalTravelSpec": 4
       },
       "firstSeenAt": null,
       "testedAt": null
@@ -3952,7 +4412,7 @@
       "status": "proposed",
       "saleStatus": "FOR_SALE",
       "aliUrl": null,
-      "image": null,
+      "image": "/images/112a1e44-6aa7-4b06-8b1d-79de842a82c6.avif",
       "values": {
         "bottomOutForceSpec": 50,
         "bottomOutHarshness": false,
@@ -4009,7 +4469,7 @@
         "ko": "우큐 스튜디오",
         "en": "Wuque Studio"
       },
-      "priceKrw": 1200,
+      "priceKrw": 1100,
       "status": "proposed",
       "saleStatus": "FOR_SALE",
       "aliUrl": null,
@@ -4041,31 +4501,45 @@
         "ko": "우큐 스튜디오",
         "en": "Wuque Studio"
       },
-      "priceKrw": 2700,
-      "status": "earlyAccess",
+      "priceKrw": 2600,
+      "status": "reviewed",
       "saleStatus": "FOR_SALE",
       "aliUrl": null,
       "image": "/images/ffc2724d-bc25-4ffa-b48c-e347c7bea44a.avif",
       "values": {
+        "bottomOutForce": 48.95098,
+        "bottomOutForceSpec": 50,
         "bottomOutHarshness": false,
         "category": "리니어",
         "earlyAccessAt": "2026-11-20T00:00:00.000Z",
+        "eyejokerRating": "MILD_RECOMMENDATION",
+        "hallPressedHorizontalVariationPercent": 0.10150878973838418,
+        "hallPressedVerticalVariationPercent": 0.09228071794398561,
+        "hallResolutionSteps": 10791,
+        "hallWobbleVariationPercent": "0.1%",
         "lowerHousing": [
           "PC"
         ],
+        "measurementDeviationSummary": "±1.3gf",
+        "mechanism": "magnetic",
+        "overallRatingKeyboardSwitch": "TIER_1",
         "polarity": "N",
         "publicReleaseAt": "2026-11-27T00:00:00.000Z",
+        "resolutionPerMm": 302,
         "spring": "싱글",
         "springLength": 18,
+        "startingForce": 32.985420000000005,
         "startingForceSpec": 35,
         "stem": "POM",
         "totalTravelSpec": 3.5,
+        "travelDistance": 3.5694741999999997,
+        "travelMeasurementDeviationMm": 0.007528023522811201,
         "upperHousing": [
           "PC"
         ]
       },
       "firstSeenAt": null,
-      "testedAt": null
+      "testedAt": "2026-12-11T16:26:09.676Z"
     },
     {
       "id": "a00cc8d0-c642-4749-b002-9ea8b59dccb3",
@@ -4153,22 +4627,41 @@
         "en": "TTC"
       },
       "priceKrw": 1300,
-      "status": "earlyAccess",
+      "status": "reviewed",
       "saleStatus": "FOR_SALE",
       "aliUrl": "https://s.click.aliexpress.com/e/_oE78yRl",
       "image": "/images/e1032618-e183-4cb8-8786-790f9179473c.avif",
       "values": {
+        "bottomOutForce": 41,
         "bottomOutHarshness": true,
         "category": "리니어",
         "earlyAccessAt": "2026-11-18T00:00:00.000Z",
-        "eyejokerRating": "ANTICIPATING",
+        "eyejokerRating": "RECOMMENDED",
+        "hallPressedHorizontalVariationPercent": 0.19817141827680942,
+        "hallPressedVerticalVariationPercent": 0.20806947711235751,
+        "hallResolutionSteps": 11054,
+        "hallWobbleVariationPercent": "0.2%",
+        "horizontalAverage": 0.009,
+        "horizontalDeviation": 0.001,
+        "keyboardSwitchResolutionSummary": "1,178 (σ:9)",
         "mechanism": "magnetic",
+        "overallAverage": 0.009,
+        "overallRatingKeyboardSwitch": "FLAWLESS",
         "polarity": "N",
         "publicReleaseAt": "2026-11-25T00:00:00.000Z",
-        "totalTravelSpec": 3.4
+        "resolutionDeviation": 9,
+        "resolutionPerMm": 34,
+        "resolutionSwitch": 1178,
+        "springLength": 21,
+        "startingForce": 31,
+        "startingForceSpec": 35,
+        "totalTravelSpec": 3.4,
+        "travelDistance": 3.43,
+        "verticalAverage": 0.009,
+        "verticalDeviation": 0.002
       },
       "firstSeenAt": null,
-      "testedAt": null
+      "testedAt": "2026-12-11T16:26:09.676Z"
     },
     {
       "id": "a7ed2db1-aef4-4d6f-934d-a14ef10b782d",
@@ -4178,31 +4671,43 @@
         "en": "AEBoards"
       },
       "priceKrw": 900,
-      "status": "testing",
+      "status": "reviewed",
       "saleStatus": "FOR_SALE",
       "aliUrl": null,
       "image": "/images/926b565c-4b5f-447b-8f9d-15b13d1cc5c4.avif",
       "values": {
         "actuationForceSpec": 35,
+        "bottomOutForce": 35.878625,
         "bottomOutHarshness": false,
         "category": "리니어",
         "earlyAccessAt": "2026-11-26T00:00:00.000Z",
+        "eyejokerRating": "MILD_RECOMMENDATION",
+        "hallPressedHorizontalVariationPercent": 4.2995579588859005,
+        "hallPressedVerticalVariationPercent": 4.936697209321778,
+        "hallResolutionSteps": 11651,
+        "hallWobbleVariationPercent": "7.9%",
         "lowerHousing": [
           "PC"
         ],
+        "measurementDeviationSummary": "±3.6gf",
         "mechanism": "magnetic",
+        "overallRatingKeyboardSwitch": "UNRATED",
         "polarity": "N",
         "publicReleaseAt": "2026-12-03T00:00:00.000Z",
+        "resolutionPerMm": 284,
         "spring": "러버돔",
+        "startingForce": 46.252916666666664,
         "startingForceSpec": 45,
         "stem": "POM",
         "totalTravelSpec": 3.9,
+        "travelDistance": 4.101583333333334,
+        "travelMeasurementDeviationMm": 0.053846941004624935,
         "upperHousing": [
           "PC"
         ]
       },
       "firstSeenAt": null,
-      "testedAt": null
+      "testedAt": "2026-12-11T16:26:09.676Z"
     },
     {
       "id": "a85539fb-a7da-44c1-bc87-6cbe744998d5",
@@ -4217,6 +4722,7 @@
       "aliUrl": null,
       "image": "/images/9a109890-7b09-46b8-a070-85a7a6aeea80.avif",
       "values": {
+        "actuationForceSpec": 35,
         "bottomOutForce": 48.854485000000004,
         "bottomOutForceSpec": 48,
         "bottomOutHarshness": false,
@@ -4239,6 +4745,7 @@
         "startingForce": 35.513165,
         "startingForceSpec": 35,
         "stem": "PA12",
+        "stemLength": 11.4,
         "totalTravelSpec": 3.4,
         "travelDistance": 3.302272,
         "travelMeasurementDeviationMm": 0.0067153522617954264,
@@ -4271,6 +4778,9 @@
         "horizontalAverage": 0.034,
         "horizontalDeviation": 0.007,
         "keyboardSwitchResolutionSummary": "1,244 (σ:4)",
+        "lowerHousing": [
+          "NYLON"
+        ],
         "mechanism": "magnetic",
         "overallAverage": 0.031,
         "polarity": "N",
@@ -4281,6 +4791,7 @@
         "spring": "싱글(비자성)",
         "springLength": 15,
         "startingForce": 34,
+        "startingForceSpec": 45,
         "stem": "POM",
         "stemLength": 11,
         "totalTravelSpec": 3.4,
@@ -4294,22 +4805,6 @@
       },
       "firstSeenAt": null,
       "testedAt": "2026-11-23T20:50:02.736Z"
-    },
-    {
-      "id": "a981a9bb-0442-47c4-805e-e23217ea68f0",
-      "name": "Very Peri Magnetic Switch V2",
-      "manufacturer": {
-        "ko": "바로",
-        "en": "VARO"
-      },
-      "priceKrw": null,
-      "status": "testing",
-      "saleStatus": "unreleased",
-      "aliUrl": null,
-      "image": null,
-      "values": {},
-      "firstSeenAt": null,
-      "testedAt": null
     },
     {
       "id": "aa18cfc1-d234-4799-a104-4f2ef94b5a10",
@@ -4328,7 +4823,9 @@
         "category": "리니어",
         "eyejokerRating": "ANTICIPATING",
         "mechanism": "magnetic",
-        "polarity": "N"
+        "polarity": "N",
+        "startingForceSpec": 30,
+        "totalTravelSpec": 3.5
       },
       "firstSeenAt": null,
       "testedAt": null
@@ -4366,6 +4863,7 @@
         "publicReleaseAt": "2026-11-23T00:00:00.000Z",
         "resolutionPerMm": 329,
         "spring": "싱글",
+        "springLength": 15,
         "startingForce": 29.23216,
         "startingForceSpec": 30,
         "stem": "POM",
@@ -4467,9 +4965,20 @@
       "aliUrl": null,
       "image": "/images/014d535b-1f51-4078-a1d9-eeab51f77a17.avif",
       "values": {
+        "bottomOutForceSpec": 48,
         "bottomOutHarshness": false,
         "category": "리니어",
-        "mechanism": "magnetic"
+        "lowerHousing": [
+          "PA66"
+        ],
+        "mechanism": "magnetic",
+        "polarity": "N",
+        "startingForceSpec": 25,
+        "stem": "POM",
+        "totalTravelSpec": 3.5,
+        "upperHousing": [
+          "PC"
+        ]
       },
       "firstSeenAt": null,
       "testedAt": null
@@ -4491,6 +5000,8 @@
         "category": "리니어",
         "mechanism": "magnetic",
         "polarity": "N",
+        "springLength": 21,
+        "startingForceSpec": 35,
         "totalTravelSpec": 3.5
       },
       "firstSeenAt": null,
@@ -4504,29 +5015,42 @@
         "en": "EVERGLIDE"
       },
       "priceKrw": 2100,
-      "status": "testing",
+      "status": "reviewed",
       "saleStatus": "FOR_SALE",
       "aliUrl": "https://s.click.aliexpress.com/e/_olWCLy7",
       "image": "/images/cff82831-a467-4567-bd0f-bb36bf4ec31d.avif",
       "values": {
+        "bottomOutForce": 47.152100000000004,
         "bottomOutForceSpec": 47,
         "bottomOutHarshness": false,
         "category": "리니어",
         "earlyAccessAt": "2026-11-25T00:00:00.000Z",
+        "eyejokerRating": "MILD_RECOMMENDATION",
+        "hallPressedHorizontalVariationPercent": 0.24460953071208552,
+        "hallPressedVerticalVariationPercent": 0.3612769035992108,
+        "hallResolutionSteps": 11038,
+        "hallWobbleVariationPercent": "0.3%",
         "lowerHousing": [
           "PC"
         ],
+        "measurementDeviationSummary": "±2.4gf",
         "mechanism": "magnetic",
+        "overallRatingKeyboardSwitch": "TIER_2",
         "publicReleaseAt": "2026-12-02T00:00:00.000Z",
+        "resolutionPerMm": 324,
         "springLength": 16,
+        "startingForce": 30.127499999999998,
+        "startingForceSpec": 37,
         "stem": "POM",
         "totalTravelSpec": 3.4,
+        "travelDistance": 3.4056446,
+        "travelMeasurementDeviationMm": 0.023955517933035846,
         "upperHousing": [
           "PC"
         ]
       },
       "firstSeenAt": null,
-      "testedAt": null
+      "testedAt": "2026-12-11T16:26:09.676Z"
     },
     {
       "id": "aff2c8ac-6f66-4ec7-b821-5819da60ad56",
@@ -4539,7 +5063,7 @@
       "status": "purchased",
       "saleStatus": "FOR_SALE",
       "aliUrl": null,
-      "image": null,
+      "image": "/images/42dda083-5d8e-4fd5-b408-76f3a9ccc5f2.avif",
       "values": {
         "category": "리니어",
         "mechanism": "magnetic"
@@ -4637,6 +5161,7 @@
         "springLength": 22,
         "startingForce": 27.225454545454546,
         "stem": "POM",
+        "stemLength": 11.1,
         "totalTravelSpec": 3.4,
         "travelDistance": 3.377583333333334,
         "travelMeasurementDeviationMm": 0.025286552201164575,
@@ -4645,6 +5170,24 @@
         ]
       },
       "firstSeenAt": null,
+      "testedAt": null
+    },
+    {
+      "id": "b4021444-8a04-4d5b-9961-f765e77dfae7",
+      "name": "저소음 페스트 리폰스",
+      "manufacturer": {
+        "ko": "앱코",
+        "en": "ABKO"
+      },
+      "priceKrw": null,
+      "status": "testing",
+      "saleStatus": "FOR_SALE",
+      "aliUrl": null,
+      "image": null,
+      "values": {
+        "bottomOutHarshness": false
+      },
+      "firstSeenAt": "2026-12-11T16:26:09.676Z",
       "testedAt": null
     },
     {
@@ -4671,6 +5214,7 @@
         "polarity": "N",
         "spring": "싱글(비자성)",
         "springLength": 15,
+        "startingForceSpec": 27,
         "stem": "POM",
         "stemLength": 11,
         "totalTravelSpec": 3.4,
@@ -4712,6 +5256,7 @@
       "aliUrl": null,
       "image": "/images/a07894bc-1424-4645-b366-ddd84ad4f803.avif",
       "values": {
+        "actuationForceSpec": 35,
         "bottomOutForce": 48.33103541666666,
         "bottomOutForceSpec": 45,
         "bottomOutHarshness": false,
@@ -4752,29 +5297,42 @@
         "en": "Preflow"
       },
       "priceKrw": 300,
-      "status": "earlyAccess",
+      "status": "reviewed",
       "saleStatus": "FOR_SALE",
       "aliUrl": null,
       "image": "/images/9dd978af-75d9-44b1-90af-52c1ac645297.avif",
       "values": {
+        "bottomOutForce": 53.785199999999996,
         "bottomOutForceSpec": 45,
         "bottomOutHarshness": false,
         "category": "리니어",
         "earlyAccessAt": "2026-11-22T00:00:00.000Z",
+        "eyejokerRating": "MILD_RECOMMENDATION",
+        "hallPressedHorizontalVariationPercent": 3.877167899546224,
+        "hallPressedVerticalVariationPercent": 2.6605273117194583,
+        "hallResolutionSteps": 7927,
+        "hallWobbleVariationPercent": "3.7%",
         "lowerHousing": [
           "PC"
         ],
+        "measurementDeviationSummary": "±3.1gf",
+        "mechanism": "magnetic",
+        "overallRatingKeyboardSwitch": "TIER_4",
         "polarity": "N",
         "publicReleaseAt": "2026-11-29T00:00:00.000Z",
+        "resolutionPerMm": 260,
+        "startingForce": 33.5147,
         "startingForceSpec": 37,
         "stem": "POM",
         "totalTravelSpec": 2.8,
+        "travelDistance": 3.054388,
+        "travelMeasurementDeviationMm": 0.03822205247236213,
         "upperHousing": [
           "PC"
         ]
       },
       "firstSeenAt": null,
-      "testedAt": null
+      "testedAt": "2026-12-11T16:26:09.676Z"
     },
     {
       "id": "ba8c4716-9fbf-462c-a426-bafdde4a7919",
@@ -4829,6 +5387,7 @@
         ],
         "mechanism": "magnetic",
         "spring": "싱글(비자성)",
+        "springLength": 15,
         "startingForceSpec": 30,
         "stem": "POM",
         "totalTravelSpec": 4,
@@ -4847,20 +5406,33 @@
         "en": "ATK"
       },
       "priceKrw": 600,
-      "status": "testing",
+      "status": "reviewed",
       "saleStatus": "FOR_SALE",
       "aliUrl": null,
       "image": "/images/68c6b386-4f35-4342-9d37-945b223b42ba.avif",
       "values": {
+        "bottomOutForce": 48.44232000000001,
         "category": "리니어",
         "earlyAccessAt": "2026-11-24T00:00:00.000Z",
+        "eyejokerRating": "MILD_RECOMMENDATION",
+        "hallPressedHorizontalVariationPercent": 0.677124649048542,
+        "hallPressedVerticalVariationPercent": 0.6292397660818596,
+        "hallResolutionSteps": 11115,
+        "hallWobbleVariationPercent": "0.5%",
+        "measurementDeviationSummary": "±2.5gf",
         "mechanism": "magnetic",
+        "overallRatingKeyboardSwitch": "TIER_2",
         "publicReleaseAt": "2026-12-01T00:00:00.000Z",
+        "resolutionPerMm": 332,
+        "startingForce": 31.601459999999996,
+        "startingForceSpec": 35,
         "stem": "POM",
-        "totalTravelSpec": 3.3
+        "totalTravelSpec": 3.3,
+        "travelDistance": 3.3514038,
+        "travelMeasurementDeviationMm": 0.04047046341419882
       },
       "firstSeenAt": null,
-      "testedAt": null
+      "testedAt": "2026-12-11T16:26:09.676Z"
     },
     {
       "id": "c05f02bb-140d-479d-8260-2241052787bc",
@@ -4870,29 +5442,42 @@
         "en": "Preflow"
       },
       "priceKrw": 300,
-      "status": "earlyAccess",
+      "status": "reviewed",
       "saleStatus": "DISCONTINUED",
       "aliUrl": null,
       "image": "/images/3b2662e8-f75a-4f52-9842-4cb16500fc29.avif",
       "values": {
+        "bottomOutForce": 46.236000000000004,
         "bottomOutForceSpec": 45,
         "bottomOutHarshness": false,
         "category": "리니어",
         "earlyAccessAt": "2026-11-21T00:00:00.000Z",
+        "eyejokerRating": "MILD_RECOMMENDATION",
+        "hallPressedHorizontalVariationPercent": 0.6137028335810519,
+        "hallPressedVerticalVariationPercent": 0.6542643150519519,
+        "hallResolutionSteps": 10390,
+        "hallWobbleVariationPercent": "0.7%",
         "lowerHousing": [
           "PC"
         ],
+        "measurementDeviationSummary": "±1.7gf",
+        "mechanism": "magnetic",
+        "overallRatingKeyboardSwitch": "TIER_1",
         "polarity": "N",
         "publicReleaseAt": "2026-11-28T00:00:00.000Z",
+        "resolutionPerMm": 311,
+        "startingForce": 33.79795,
         "startingForceSpec": 35,
         "stem": "POM",
         "totalTravelSpec": 3.3,
+        "travelDistance": 3.339436,
+        "travelMeasurementDeviationMm": 0.036191473498601835,
         "upperHousing": [
           "PC"
         ]
       },
       "firstSeenAt": null,
-      "testedAt": null
+      "testedAt": "2026-12-11T16:26:09.676Z"
     },
     {
       "id": "c0662b23-5a65-4547-ae14-b5b172a8f74a",
@@ -4907,7 +5492,11 @@
       "aliUrl": null,
       "image": null,
       "values": {
-        "mechanism": "magnetic"
+        "bottomOutForceSpec": 42,
+        "category": "리니어",
+        "mechanism": "magnetic",
+        "polarity": "N",
+        "startingForceSpec": 35
       },
       "firstSeenAt": null,
       "testedAt": null
@@ -4920,7 +5509,7 @@
         "en": "Wuque Studio"
       },
       "priceKrw": 1300,
-      "status": "earlyAccess",
+      "status": "reviewed",
       "saleStatus": "FOR_SALE",
       "aliUrl": null,
       "image": "/images/b02f1fbb-9975-45cb-b62d-6beffdfab28a.avif",
@@ -4929,11 +5518,18 @@
         "bottomOutHarshness": false,
         "category": "리니어",
         "earlyAccessAt": "2026-11-20T00:00:00.000Z",
+        "eyejokerRating": "MILD_RECOMMENDATION",
+        "hallPressedHorizontalVariationPercent": 0.07410151908114117,
+        "hallPressedVerticalVariationPercent": 0.09262260917890057,
+        "hallResolutionSteps": 10796,
+        "hallWobbleVariationPercent": "0.1%",
         "lowerHousing": [
           "PA66"
         ],
         "mechanism": "magnetic",
+        "overallRatingKeyboardSwitch": "UNRATED",
         "publicReleaseAt": "2026-11-27T00:00:00.000Z",
+        "spring": "싱글",
         "springLength": 18,
         "startingForceSpec": 35,
         "stem": "POM",
@@ -4943,7 +5539,7 @@
         ]
       },
       "firstSeenAt": null,
-      "testedAt": null
+      "testedAt": "2026-12-11T16:26:09.676Z"
     },
     {
       "id": "c224a0ba-6e34-493a-a7e8-21ea89656092",
@@ -5005,7 +5601,19 @@
       "aliUrl": null,
       "image": "/images/791555c2-ec7e-4df6-8ef0-541a8668a6e2.avif",
       "values": {
-        "mechanism": "magnetic"
+        "bottomOutForceSpec": 55,
+        "category": "리니어",
+        "lowerHousing": [
+          "NYLON"
+        ],
+        "mechanism": "magnetic",
+        "polarity": "N",
+        "startingForceSpec": 35,
+        "stem": "POM",
+        "totalTravelSpec": 3.5,
+        "upperHousing": [
+          "PC"
+        ]
       },
       "firstSeenAt": null,
       "testedAt": null
@@ -5072,11 +5680,18 @@
       "status": "testing",
       "saleStatus": "FOR_SALE",
       "aliUrl": null,
-      "image": null,
+      "image": "/images/10ea7e81-0469-4fa1-99b3-5351fc6fe324.avif",
       "values": {
+        "bottomOutForceSpec": 45,
         "category": "리니어",
         "mechanism": "magnetic",
-        "stem": "POM"
+        "springLength": 18,
+        "startingForceSpec": 25,
+        "stem": "POM",
+        "totalTravelSpec": 3.8,
+        "upperHousing": [
+          "PC"
+        ]
       },
       "firstSeenAt": null,
       "testedAt": null
@@ -5088,7 +5703,7 @@
         "ko": "TTC",
         "en": "TTC"
       },
-      "priceKrw": 2300,
+      "priceKrw": 2200,
       "status": "testing",
       "saleStatus": "FOR_SALE",
       "aliUrl": null,
@@ -5123,9 +5738,22 @@
       "aliUrl": null,
       "image": "/images/a3ca0107-4268-4a81-97ce-fbb07ed98170.avif",
       "values": {
+        "bottomOutForceSpec": 38,
         "bottomOutHarshness": false,
+        "category": "리니어",
         "eyejokerRating": "ANTICIPATING",
-        "mechanism": "magnetic"
+        "lowerHousing": [
+          "PC"
+        ],
+        "mechanism": "magnetic",
+        "spring": "싱글",
+        "springLength": 15,
+        "startingForceSpec": 30,
+        "stem": "LY",
+        "totalTravelSpec": 3.3,
+        "upperHousing": [
+          "PC"
+        ]
       },
       "firstSeenAt": null,
       "testedAt": null
@@ -5141,10 +5769,12 @@
       "status": "purchased",
       "saleStatus": "FOR_SALE",
       "aliUrl": null,
-      "image": null,
+      "image": "/images/f3529e35-7823-4f55-84bb-11d82cf84790.avif",
       "values": {
         "category": "리니어",
-        "mechanism": "magnetic"
+        "mechanism": "magnetic",
+        "startingForceSpec": 35,
+        "totalTravelSpec": 3.45
       },
       "firstSeenAt": null,
       "testedAt": null
@@ -5167,6 +5797,7 @@
         "lowerHousing": [
           "POM"
         ],
+        "mechanism": "magnetic",
         "polarity": "N",
         "spring": "SUS",
         "springLength": 21,
@@ -5190,7 +5821,7 @@
       "priceKrw": 2100,
       "status": "reviewed",
       "saleStatus": "FOR_SALE",
-      "aliUrl": null,
+      "aliUrl": "https://s.click.aliexpress.com/e/_c4UMQG73",
       "image": "/images/2b53f16b-a88d-423b-a0e8-1f4085981917.avif",
       "values": {
         "bottomOutForce": 51.47378,
@@ -5237,10 +5868,20 @@
       "status": "proposed",
       "saleStatus": "FOR_SALE",
       "aliUrl": null,
-      "image": null,
+      "image": "/images/f252fb84-28c0-4c9c-8a8b-45b07a5080b8.avif",
       "values": {
         "eyejokerRating": "ANTICIPATING",
-        "mechanism": "magnetic"
+        "lowerHousing": [
+          "PA12"
+        ],
+        "mechanism": "magnetic",
+        "springLength": 20,
+        "startingForceSpec": 35,
+        "stem": "POK",
+        "totalTravelSpec": 3.5,
+        "upperHousing": [
+          "PC"
+        ]
       },
       "firstSeenAt": null,
       "testedAt": null
@@ -5258,6 +5899,7 @@
       "aliUrl": null,
       "image": "/images/84d4b4b7-c95c-4f23-9c94-5931ea3c3af1.avif",
       "values": {
+        "bottomOutForceSpec": 45,
         "bottomOutHarshness": false,
         "category": "리니어",
         "lowerHousing": [
@@ -5289,18 +5931,30 @@
       "image": "/images/aec60f45-01d7-45d5-99f1-9ada33a13a69.avif",
       "values": {
         "bottomOutForce": 50.784254,
+        "bottomOutForceSpec": 50,
         "bottomOutHarshness": false,
         "category": "리니어",
         "earlyAccessAt": "2026-11-13T00:00:00.000Z",
         "eyejokerRating": "HIGHLY_RECOMMENDED",
+        "lowerHousing": [
+          "PA66"
+        ],
         "measurementDeviationSummary": "±3.4gf",
         "mechanism": "magnetic",
         "overallRatingKeyboardSwitch": "TIER_3",
         "polarity": "N",
         "publicReleaseAt": "2026-11-20T00:00:00.000Z",
+        "spring": "SUS",
+        "springLength": 23,
         "startingForce": 38.02758299999999,
+        "startingForceSpec": 40,
+        "stem": "POM",
+        "totalTravelSpec": 3.5,
         "travelDistance": 3.405198,
-        "travelMeasurementDeviationMm": 0.013219214651407985
+        "travelMeasurementDeviationMm": 0.013219214651407985,
+        "upperHousing": [
+          "PC"
+        ]
       },
       "firstSeenAt": null,
       "testedAt": "2026-11-23T20:50:02.736Z"
@@ -5313,31 +5967,49 @@
         "en": "Wooting"
       },
       "priceKrw": 700,
-      "status": "earlyAccess",
+      "status": "reviewed",
       "saleStatus": "DISCONTINUED",
       "aliUrl": null,
       "image": "/images/0de30a8e-bbd4-453a-8529-af3a20740e90.avif",
       "values": {
+        "bottomOutForce": 56.81316,
         "bottomOutForceSpec": 60,
         "bottomOutHarshness": false,
         "category": "리니어",
         "earlyAccessAt": "2026-11-23T00:00:00.000Z",
+        "eyejokerRating": "NO_RECOMMENDATION",
+        "hallPressedHorizontalVariationPercent": 2.599449587190399,
+        "hallPressedVerticalVariationPercent": 1.2883823468241669,
+        "hallResolutionSteps": 11993,
+        "hallWobbleVariationPercent": "2.1%",
+        "horizontalAverage": 0.114,
+        "horizontalDeviation": 0.013,
         "lowerHousing": [
           "NYLON"
         ],
+        "measurementDeviationSummary": "±1.0gf",
         "mechanism": "magnetic",
+        "overallAverage": 0.111,
+        "overallRatingKeyboardSwitch": "TIER_4",
         "polarity": "N",
         "publicReleaseAt": "2026-11-30T00:00:00.000Z",
+        "resolutionPerMm": 311,
         "spring": "싱글(비자성)",
+        "startingForce": 34.4951,
         "startingForceSpec": 40,
         "stem": "POM",
         "totalTravelSpec": 4,
+        "travelDistance": 3.8585464000000003,
+        "travelMeasurementDeviationMm": 0.056985787795203864,
         "upperHousing": [
           "PC"
-        ]
+        ],
+        "verticalAverage": 0.108,
+        "verticalDeviation": 0.002,
+        "wobble": "F"
       },
       "firstSeenAt": null,
-      "testedAt": null
+      "testedAt": "2026-12-11T16:26:09.676Z"
     },
     {
       "id": "d288bc29-b478-4aa4-9696-7c079a2d2772",
@@ -5367,7 +6039,7 @@
         "ko": "라텐포우",
         "en": "LATENPOW"
       },
-      "priceKrw": 500,
+      "priceKrw": 400,
       "status": "proposed",
       "saleStatus": "FOR_SALE",
       "aliUrl": null,
@@ -5396,31 +6068,47 @@
         "en": "TTC"
       },
       "priceKrw": 800,
-      "status": "earlyAccess",
+      "status": "reviewed",
       "saleStatus": "FOR_SALE",
       "aliUrl": "https://s.click.aliexpress.com/e/_olazJ9H",
       "image": "/images/fa1cca40-cbe1-420c-9e81-7e80deced4ef.avif",
       "values": {
+        "bottomOutForce": 50.92322,
         "bottomOutHarshness": true,
         "category": "리니어",
         "earlyAccessAt": "2026-11-19T00:00:00.000Z",
-        "eyejokerRating": "ANTICIPATING",
+        "eyejokerRating": "RECOMMENDED",
+        "hallPressedHorizontalVariationPercent": 0.3066720801191104,
+        "hallPressedVerticalVariationPercent": 0.36991924933459647,
+        "hallResolutionSteps": 11094,
+        "hallWobbleVariationPercent": "0.4%",
+        "horizontalAverage": 0.012,
+        "horizontalDeviation": 0.002,
         "lowerHousing": [
           "NYLON"
         ],
+        "measurementDeviationSummary": "±7.9gf",
         "mechanism": "magnetic",
+        "overallAverage": 0.011,
+        "overallRatingKeyboardSwitch": "UNRATED",
         "polarity": "N",
         "publicReleaseAt": "2026-11-26T00:00:00.000Z",
+        "resolutionPerMm": 319,
         "spring": "싱글",
         "springLength": 18,
+        "startingForce": 34.035650000000004,
         "startingForceSpec": 32,
         "totalTravelSpec": 3.5,
+        "travelDistance": 3.4732332,
+        "travelMeasurementDeviationMm": 0.056837909012911435,
         "upperHousing": [
           "PC"
-        ]
+        ],
+        "verticalAverage": 0.01,
+        "verticalDeviation": 0.002
       },
       "firstSeenAt": null,
-      "testedAt": null
+      "testedAt": "2026-12-11T16:26:09.676Z"
     },
     {
       "id": "d3e2d50d-8216-4396-8c67-6f242aaa3e16",
@@ -5433,7 +6121,7 @@
       "status": "testing",
       "saleStatus": "FOR_SALE",
       "aliUrl": null,
-      "image": null,
+      "image": "/images/8267c89f-1dbc-4b55-868e-f6434911c409.avif",
       "values": {
         "bottomOutForceSpec": 50,
         "category": "리니어",
@@ -5459,32 +6147,58 @@
         "en": "UR STUDIO"
       },
       "priceKrw": 1000,
-      "status": "testing",
+      "status": "reviewed",
       "saleStatus": "FOR_SALE",
       "aliUrl": null,
       "image": "/images/6b97b047-541b-47a6-b9e7-085da72d3ae6.avif",
       "values": {
         "actuationForceSpec": 35,
+        "bottomOutForce": 49.59575,
         "bottomOutForceSpec": 50,
         "bottomOutHarshness": false,
         "category": "리니어",
         "earlyAccessAt": "2026-11-30T00:00:00.000Z",
+        "eyejokerRating": "MILD_RECOMMENDATION",
+        "hallResolutionSteps": 11194,
+        "hallWobbleVariationPercent": "1.0%",
         "lowerHousing": [
           "PC"
         ],
+        "measurementDeviationSummary": "±4.3gf",
         "mechanism": "magnetic",
+        "overallRatingKeyboardSwitch": "TIER_4",
         "polarity": "N",
         "publicReleaseAt": "2026-12-07T00:00:00.000Z",
+        "resolutionPerMm": 333,
         "spring": "SUS",
         "springLength": 22,
+        "startingForce": 34.78416666666667,
         "startingForceSpec": 35,
         "stem": "POM",
         "totalTravelSpec": 3.5,
+        "travelDistance": 3.3662499999999995,
+        "travelMeasurementDeviationMm": 0.023040272712506332,
         "upperHousing": [
           "PC"
         ]
       },
       "firstSeenAt": null,
+      "testedAt": "2026-12-11T16:26:09.676Z"
+    },
+    {
+      "id": "d86bbfda-4d14-4b28-8bde-9c294a7809c0",
+      "name": "Melodic",
+      "manufacturer": {
+        "ko": "게이트론",
+        "en": "GATERON"
+      },
+      "priceKrw": 800,
+      "status": "proposed",
+      "saleStatus": "FOR_SALE",
+      "aliUrl": null,
+      "image": null,
+      "values": {},
+      "firstSeenAt": "2026-12-11T16:26:09.676Z",
       "testedAt": null
     },
     {
@@ -5506,6 +6220,7 @@
           "NYLON"
         ],
         "mechanism": "magnetic",
+        "spring": "싱글",
         "springLength": 18,
         "startingForceSpec": 35,
         "stem": "POM",
@@ -5532,7 +6247,9 @@
       "values": {
         "category": "리니어",
         "mechanism": "magnetic",
-        "polarity": "N"
+        "polarity": "N",
+        "startingForceSpec": 32,
+        "totalTravelSpec": 3.5
       },
       "firstSeenAt": null,
       "testedAt": null
@@ -5571,30 +6288,43 @@
         "en": "DUHUK"
       },
       "priceKrw": 600,
-      "status": "testing",
+      "status": "reviewed",
       "saleStatus": "FOR_SALE",
       "aliUrl": null,
       "image": "/images/5df8de7d-2148-40d2-a005-dc39929d6311.avif",
       "values": {
+        "actuationForceSpec": 35,
+        "bottomOutForce": 48.266639999999995,
         "bottomOutForceSpec": 42,
         "category": "리니어",
         "earlyAccessAt": "2026-11-28T00:00:00.000Z",
+        "eyejokerRating": "MILD_RECOMMENDATION",
+        "hallPressedHorizontalVariationPercent": 0.30265210608424986,
+        "hallPressedVerticalVariationPercent": 0.3571013975086092,
+        "hallResolutionSteps": 11199,
+        "hallWobbleVariationPercent": "0.3%",
         "lowerHousing": [
           "PA66"
         ],
+        "measurementDeviationSummary": "±1.7gf",
         "mechanism": "magnetic",
+        "overallRatingKeyboardSwitch": "TIER_1",
         "publicReleaseAt": "2026-12-05T00:00:00.000Z",
+        "resolutionPerMm": 325,
         "spring": "싱글(비자성)",
         "springLength": 15.5,
+        "startingForce": 30.4312,
         "startingForceSpec": 35,
         "stem": "POM",
         "totalTravelSpec": 3.3,
+        "travelDistance": 3.4437064,
+        "travelMeasurementDeviationMm": 0.02188643880214409,
         "upperHousing": [
           "PC"
         ]
       },
       "firstSeenAt": null,
-      "testedAt": null
+      "testedAt": "2026-12-11T16:26:09.676Z"
     },
     {
       "id": "e2952f94-44c8-4439-8b65-46e122ffdc8c",
@@ -5604,23 +6334,35 @@
         "en": "Kailh"
       },
       "priceKrw": 800,
-      "status": "testing",
+      "status": "reviewed",
       "saleStatus": "FOR_SALE",
       "aliUrl": null,
       "image": "/images/03b760da-6057-4760-b3df-bb4e9f6c68d6.avif",
       "values": {
+        "bottomOutForce": 54.32791999999999,
         "category": "리니어",
         "earlyAccessAt": "2026-11-25T00:00:00.000Z",
+        "eyejokerRating": "MILD_RECOMMENDATION",
+        "hallPressedHorizontalVariationPercent": 0.31662818597493014,
+        "hallPressedVerticalVariationPercent": 0.24654156964799342,
+        "hallResolutionSteps": 11003,
+        "hallWobbleVariationPercent": "0.3%",
+        "measurementDeviationSummary": "±4.9gf",
         "mechanism": "magnetic",
+        "overallRatingKeyboardSwitch": "TIER_4",
         "publicReleaseAt": "2026-12-02T00:00:00.000Z",
+        "resolutionPerMm": 311,
+        "startingForce": 42.431675,
         "startingForceSpec": 35,
         "totalTravelSpec": 3.5,
+        "travelDistance": 3.5362278,
+        "travelMeasurementDeviationMm": 0.03178847857573553,
         "upperHousing": [
           "PC"
         ]
       },
       "firstSeenAt": null,
-      "testedAt": null
+      "testedAt": "2026-12-11T16:26:09.676Z"
     },
     {
       "id": "e2c95b66-6a47-451f-832f-6a94889253a3",
@@ -5658,6 +6400,7 @@
         "startingForce": 32.978624999999994,
         "startingForceSpec": 35,
         "stem": "POM",
+        "stemLength": 10.8,
         "totalTravelSpec": 3.5,
         "travelDistance": 3.5298871999999997,
         "travelMeasurementDeviationMm": 0.009596971488964726,
@@ -5675,32 +6418,45 @@
         "ko": "게이트론",
         "en": "GATERON"
       },
-      "priceKrw": 3000,
-      "status": "testing",
+      "priceKrw": 2900,
+      "status": "reviewed",
       "saleStatus": "FOR_SALE",
       "aliUrl": null,
       "image": "/images/059ececc-6b9a-407b-bace-00878f7514e4.avif",
       "values": {
+        "bottomOutForce": 48.412180000000006,
         "bottomOutForceSpec": 45,
         "category": "리니어",
         "earlyAccessAt": "2026-11-24T00:00:00.000Z",
+        "eyejokerRating": "MILD_RECOMMENDATION",
+        "hallPressedHorizontalVariationPercent": 1.064558629776021,
+        "hallPressedVerticalVariationPercent": 1.2899264199883558,
+        "hallResolutionSteps": 9354,
+        "hallWobbleVariationPercent": "1.3%",
         "lowerHousing": [
           "PA66"
         ],
+        "measurementDeviationSummary": "±3.5gf",
         "mechanism": "magnetic",
+        "overallRatingKeyboardSwitch": "TIER_3",
         "polarity": "N",
         "publicReleaseAt": "2026-12-01T00:00:00.000Z",
+        "resolutionPerMm": 291,
         "spring": "싱글",
         "springLength": 22,
+        "startingForce": 31.22406666666667,
         "startingForceSpec": 33,
         "stem": "PC",
+        "stemLength": 11,
         "totalTravelSpec": 3.2,
+        "travelDistance": 3.2098851999999995,
+        "travelMeasurementDeviationMm": 0.04178666202222903,
         "upperHousing": [
           "PC"
         ]
       },
       "firstSeenAt": null,
-      "testedAt": null
+      "testedAt": "2026-12-11T16:26:09.676Z"
     },
     {
       "id": "e444b49f-5a45-4278-9404-370f85e0e16a",
@@ -5718,8 +6474,16 @@
         "bottomOutHarshness": false,
         "category": "리니어",
         "eyejokerRating": "ANTICIPATING",
+        "lowerHousing": [
+          "POM"
+        ],
         "mechanism": "magnetic",
-        "polarity": "N"
+        "polarity": "N",
+        "springLength": 21,
+        "stem": "POM",
+        "upperHousing": [
+          "POM"
+        ]
       },
       "firstSeenAt": null,
       "testedAt": null
@@ -5735,7 +6499,7 @@
       "status": "testing",
       "saleStatus": "FOR_SALE",
       "aliUrl": null,
-      "image": null,
+      "image": "/images/ca13dc1c-3da3-4f26-bd6f-a25d1365a2d3.avif",
       "values": {
         "mechanism": "magnetic"
       },
@@ -5749,27 +6513,45 @@
         "ko": "타이거 게이밍",
         "en": "ESPTiger"
       },
-      "priceKrw": 1000,
-      "status": "earlyAccess",
+      "priceKrw": 900,
+      "status": "reviewed",
       "saleStatus": "FOR_SALE",
-      "aliUrl": null,
+      "aliUrl": "https://s.click.aliexpress.com/e/_c4bv0Pff",
       "image": "/images/c3f20007-b291-453c-b13b-3b9b74b838c4.avif",
       "values": {
         "actuationForceSpec": 33,
+        "bottomOutForce": 47.46038,
         "bottomOutForceSpec": 50,
         "category": "리니어",
         "earlyAccessAt": "2026-11-17T00:00:00.000Z",
-        "eyejokerRating": "ANTICIPATING",
+        "eyejokerRating": "RECOMMENDED",
+        "hallPressedHorizontalVariationPercent": 0.582528592407999,
+        "hallPressedVerticalVariationPercent": 0.7743313604200971,
+        "hallResolutionSteps": 11140,
+        "hallWobbleVariationPercent": "0.8%",
+        "lowerHousing": [
+          "PA66"
+        ],
+        "measurementDeviationSummary": "±2.4gf",
         "mechanism": "magnetic",
+        "overallRatingKeyboardSwitch": "TIER_2",
         "polarity": "N",
         "publicReleaseAt": "2026-11-24T00:00:00.000Z",
+        "resolutionPerMm": 331,
         "spring": "싱글",
         "springLength": 16,
+        "startingForce": 31.23202,
         "startingForceSpec": 33,
-        "totalTravelSpec": 3.3
+        "stem": "POM",
+        "totalTravelSpec": 3.3,
+        "travelDistance": 3.3622538,
+        "travelMeasurementDeviationMm": 0.02749896025234414,
+        "upperHousing": [
+          "PC"
+        ]
       },
       "firstSeenAt": null,
-      "testedAt": null
+      "testedAt": "2026-12-11T16:26:09.676Z"
     },
     {
       "id": "ea58e639-4183-4ea4-8499-6163c42a4938",
@@ -5812,7 +6594,9 @@
         "spring": "싱글",
         "springLength": 15.8,
         "startingForce": 33.130375,
+        "startingForceSpec": 40,
         "stem": "POM",
+        "stemLength": 11,
         "totalTravelSpec": 3.8,
         "travelDistance": 3.8324816,
         "travelMeasurementDeviationMm": 0.019324998728072272,
@@ -5887,7 +6671,9 @@
       "values": {
         "bottomOutHarshness": false,
         "category": "리니어",
-        "mechanism": "magnetic"
+        "mechanism": "magnetic",
+        "startingForceSpec": 35,
+        "totalTravelSpec": 3.45
       },
       "firstSeenAt": null,
       "testedAt": null
@@ -5905,9 +6691,12 @@
       "aliUrl": null,
       "image": null,
       "values": {
+        "bottomOutForceSpec": 50,
         "bottomOutHarshness": false,
+        "category": "리니어",
         "eyejokerRating": "ANTICIPATING",
-        "mechanism": "magnetic"
+        "mechanism": "magnetic",
+        "totalTravelSpec": 3.5
       },
       "firstSeenAt": null,
       "testedAt": null
@@ -5929,6 +6718,7 @@
         "bottomOutHarshness": false,
         "category": "리니어",
         "mechanism": "magnetic",
+        "polarity": "N",
         "springLength": 18,
         "startingForceSpec": 30,
         "totalTravelSpec": 3.5
@@ -5947,11 +6737,13 @@
       "status": "proposed",
       "saleStatus": "FOR_SALE",
       "aliUrl": null,
-      "image": null,
+      "image": "/images/a23eacf9-775b-47aa-b4a8-8788d545cb2d.avif",
       "values": {
         "bottomOutHarshness": false,
+        "category": "리니어",
         "eyejokerRating": "ANTICIPATING",
-        "mechanism": "magnetic"
+        "mechanism": "magnetic",
+        "stem": "POM"
       },
       "firstSeenAt": null,
       "testedAt": null
@@ -5969,9 +6761,17 @@
       "aliUrl": null,
       "image": "/images/5d69806e-bc6a-4158-94d2-d6f25a21782a.avif",
       "values": {
+        "bottomOutForceSpec": 45,
         "bottomOutHarshness": false,
         "category": "리니어",
-        "mechanism": "magnetic"
+        "mechanism": "magnetic",
+        "springLength": 23,
+        "startingForceSpec": 35,
+        "stem": "PA12",
+        "totalTravelSpec": 3.5,
+        "upperHousing": [
+          "PC"
+        ]
       },
       "firstSeenAt": null,
       "testedAt": null
@@ -5989,6 +6789,7 @@
       "aliUrl": null,
       "image": null,
       "values": {
+        "actuationForceSpec": 42,
         "bottomOutForceSpec": 52,
         "bottomOutHarshness": true,
         "category": "리니어",
@@ -6077,7 +6878,18 @@
       "aliUrl": null,
       "image": "/images/93c03784-dbd4-4312-b80e-e2338dfd230f.avif",
       "values": {
-        "mechanism": "magnetic"
+        "category": "리니어",
+        "lowerHousing": [
+          "NYLON"
+        ],
+        "mechanism": "magnetic",
+        "spring": "SUS",
+        "startingForceSpec": 30,
+        "stem": "POM",
+        "totalTravelSpec": 3.5,
+        "upperHousing": [
+          "PC"
+        ]
       },
       "firstSeenAt": null,
       "testedAt": null
@@ -6118,8 +6930,17 @@
         "actuationForceSpec": 30,
         "bottomOutHarshness": false,
         "category": "리니어",
+        "lowerHousing": [
+          "PA66"
+        ],
         "mechanism": "magnetic",
-        "totalTravelSpec": 3.5
+        "polarity": "N",
+        "startingForceSpec": 30,
+        "stem": "POM",
+        "totalTravelSpec": 3.5,
+        "upperHousing": [
+          "PC"
+        ]
       },
       "firstSeenAt": null,
       "testedAt": null
@@ -6131,7 +6952,7 @@
         "ko": "에버글라이드",
         "en": "EVERGLIDE"
       },
-      "priceKrw": 15300,
+      "priceKrw": 15000,
       "status": "proposed",
       "saleStatus": "FOR_SALE",
       "aliUrl": null,
@@ -6155,7 +6976,7 @@
         "ko": "ugaming",
         "en": "ugaming"
       },
-      "priceKrw": 2500,
+      "priceKrw": 2400,
       "status": "testing",
       "saleStatus": "DISCONTINUED",
       "aliUrl": null,
@@ -6164,8 +6985,12 @@
         "bottomOutForceSpec": 47,
         "bottomOutHarshness": false,
         "category": "리니어",
+        "lowerHousing": [
+          "PC"
+        ],
         "mechanism": "magnetic",
         "polarity": "N",
+        "spring": "싱글",
         "springLength": 22,
         "startingForceSpec": 35,
         "totalTravelSpec": 3.5,
@@ -6183,13 +7008,25 @@
         "ko": "HMX",
         "en": "HMX"
       },
-      "priceKrw": 8900,
+      "priceKrw": 8800,
       "status": "testing",
       "saleStatus": "FOR_SALE",
       "aliUrl": null,
       "image": "/images/5d0e59cd-a1ef-4482-b437-2bb76a9c8654.avif",
       "values": {
-        "bottomOutHarshness": false
+        "actuationForceSpec": 40,
+        "actuationTravelSpec": 2,
+        "bottomOutForceSpec": 48,
+        "bottomOutHarshness": false,
+        "category": "리니어",
+        "mechanism": "mechanic",
+        "spring": "싱글",
+        "springLength": 22,
+        "stem": "LY",
+        "totalTravelSpec": 3.9,
+        "upperHousing": [
+          "PC"
+        ]
       },
       "firstSeenAt": null,
       "testedAt": null
