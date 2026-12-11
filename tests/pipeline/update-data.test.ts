@@ -1,4 +1,3 @@
-import { execFile } from "node:child_process";
 import { copyFile, mkdir, mkdtemp, readFile, readdir, rm, writeFile } from "node:fs/promises";
 import { tmpdir } from "node:os";
 import { join, relative } from "node:path";
@@ -15,11 +14,10 @@ import {
   newMouseId,
   newUntestedMouseId,
   snapshotPath,
-  startRecordedEyejokerServer,
   type RecordedRoutes,
 } from "./recorded-eyejoker-server.ts";
+import { runUpdateCli, type CliRun } from "./run-update-cli.ts";
 
-const updateCli = join(import.meta.dirname, "../../pipeline/update-data.ts");
 const fixturePhotos = join(import.meta.dirname, "fixtures/cdn");
 const goldenDir = join(import.meta.dirname, "golden");
 const keptPhoto = "6ff30934-3cd1-4ab8-9697-c774df386393.avif";
@@ -34,36 +32,6 @@ async function makeTempDir(): Promise<string> {
   const dir = await mkdtemp(join(tmpdir(), "eyejoker-update-"));
   tempDirs.push(dir);
   return dir;
-}
-
-type CliRun = { exitCode: number; stdout: string; stderr: string; requestedPaths: string[] };
-
-/** Runs `pipeline/update-data.ts` against the recorded Fonte, as `pnpm update-data` does. */
-async function runUpdateCli(
-  routes: RecordedRoutes,
-  outDir: string,
-  stepSummaryPath: string | null,
-): Promise<CliRun> {
-  const server = await startRecordedEyejokerServer(routes);
-  const env: NodeJS.ProcessEnv = {
-    ...process.env,
-    EYEJOKER_API_URL: server.apiUrl,
-    EYEJOKER_CDN_URL: server.cdnUrl,
-    FRANKFURTER_API_URL: server.frankfurterUrl,
-    EYEJOKER_OUT_DIR: outDir,
-  };
-  if (stepSummaryPath) env.GITHUB_STEP_SUMMARY = stepSummaryPath;
-  else delete env.GITHUB_STEP_SUMMARY;
-  try {
-    return await new Promise((resolve) => {
-      execFile(process.execPath, [updateCli], { env }, (error, stdout, stderr) => {
-        const exitCode = error ? (typeof error.code === "number" ? error.code : -1) : 0;
-        resolve({ exitCode, stdout, stderr, requestedPaths: server.requestedPaths });
-      });
-    });
-  } finally {
-    await server.close();
-  }
 }
 
 /** Every file under `dir` with its bytes, to prove a refused Atualização changed nothing. */

@@ -32,7 +32,11 @@ const eyejokerFieldSchema = z.object({
   dataType: z.enum(eyejokerDataTypes),
   names: eyejokerNamesSchema,
   suffix: z.string().nullable(),
-  decimalPlaces: z.int().nonnegative().nullable(),
+  /** Negative when the Fonte rounds to tens or hundreds; the app shows the exact value instead. */
+  decimalPlaces: z
+    .int()
+    .transform((places) => Math.max(places, 0))
+    .nullable(),
   multiSelect: z.boolean(),
   detailOrder: z.number(),
   dataList: z.array(z.object({ field: z.string().min(1), names: eyejokerNamesSchema })),
