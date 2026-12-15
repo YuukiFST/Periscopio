@@ -1,16 +1,16 @@
 {
-  "updatedAt": "2026-12-11T16:26:09.676Z",
+  "updatedAt": "2026-12-15T06:03:02.953Z",
   "counts": {
-    "mouse": 678,
+    "mouse": 693,
     "teclado": 663,
     "monitor": 496,
     "mousepad": 310,
     "switch": 179,
-    "fone": 343
+    "fone": 346
   },
   "krwBrl": {
-    "rate": 0.0043284,
-    "date": "2026-12-11",
+    "rate": 0.0043501,
+    "date": "2026-12-14",
     "source": "Frankfurter (Banco Central Europeu)"
   }
 }

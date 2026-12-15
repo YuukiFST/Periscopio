@@ -102,6 +102,13 @@
       "multiple": false,
       "options": [
         {
+          "value": "BUNDLE",
+          "label": {
+            "ko": "번들 동봉",
+            "en": "Included Bundle"
+          }
+        },
+        {
           "value": "DISCONTINUED",
           "label": {
             "ko": "단종",
@@ -1314,7 +1321,7 @@
         "ko": "Padsmith",
         "en": "Padsmith"
       },
-      "priceKrw": 39600,
+      "priceKrw": 39700,
       "status": "proposed",
       "saleStatus": "FOR_SALE",
       "aliUrl": null,
@@ -1473,7 +1480,7 @@
         "ko": "Padsmith",
         "en": "Padsmith"
       },
-      "priceKrw": 157000,
+      "priceKrw": 157700,
       "status": "proposed",
       "saleStatus": "FOR_SALE",
       "aliUrl": null,
@@ -1495,7 +1502,7 @@
         "ko": "하치와레",
         "en": "Hachiware"
       },
-      "priceKrw": 131900,
+      "priceKrw": 132500,
       "status": "proposed",
       "saleStatus": "FOR_SALE",
       "aliUrl": null,
@@ -1647,7 +1654,7 @@
         "ko": "디스포리아",
         "en": "DYSPHORIA"
       },
-      "priceKrw": 118700,
+      "priceKrw": 119300,
       "status": "proposed",
       "saleStatus": "FOR_SALE",
       "aliUrl": null,
@@ -1948,7 +1955,7 @@
         "ko": "디스포리아",
         "en": "DYSPHORIA"
       },
-      "priceKrw": 131900,
+      "priceKrw": 132500,
       "status": "proposed",
       "saleStatus": "FOR_SALE",
       "aliUrl": null,
@@ -2003,7 +2010,7 @@
         "ko": "테쿠사이",
         "en": "Tekkusai"
       },
-      "priceKrw": 157000,
+      "priceKrw": 157700,
       "status": "proposed",
       "saleStatus": "FOR_SALE",
       "aliUrl": null,
@@ -2025,7 +2032,7 @@
         "ko": "디스포리아",
         "en": "DYSPHORIA"
       },
-      "priceKrw": 118700,
+      "priceKrw": 119300,
       "status": "proposed",
       "saleStatus": "FOR_SALE",
       "aliUrl": null,
@@ -2293,7 +2300,7 @@
         "ko": "테쿠사이",
         "en": "Tekkusai"
       },
-      "priceKrw": 157000,
+      "priceKrw": 157700,
       "status": "proposed",
       "saleStatus": "DISCONTINUED",
       "aliUrl": null,
@@ -2315,7 +2322,7 @@
         "ko": "엉클판다",
         "en": "Uncle Panda"
       },
-      "priceKrw": 92300,
+      "priceKrw": 92800,
       "status": "proposed",
       "saleStatus": "FOR_SALE",
       "aliUrl": null,
@@ -2442,7 +2449,7 @@
         "ko": "Padsmith",
         "en": "Padsmith"
       },
-      "priceKrw": 39600,
+      "priceKrw": 39700,
       "status": "proposed",
       "saleStatus": "FOR_SALE",
       "aliUrl": null,
@@ -2593,7 +2600,7 @@
         "ko": "Padsmith",
         "en": "Padsmith"
       },
-      "priceKrw": 138500,
+      "priceKrw": 139200,
       "status": "proposed",
       "saleStatus": "FOR_SALE",
       "aliUrl": null,
@@ -2829,7 +2836,7 @@
         "ko": "텐타엑스",
         "en": "TentaX"
       },
-      "priceKrw": 157000,
+      "priceKrw": 157700,
       "status": "proposed",
       "saleStatus": "FOR_SALE",
       "aliUrl": null,
@@ -2919,7 +2926,7 @@
         "ko": "글라스웍스",
         "en": "GLSSWRKS"
       },
-      "priceKrw": 157000,
+      "priceKrw": 157700,
       "status": "proposed",
       "saleStatus": "FOR_SALE",
       "aliUrl": null,
@@ -3112,7 +3119,7 @@
         "ko": "카나미",
         "en": "Kanami"
       },
-      "priceKrw": 131900,
+      "priceKrw": 132500,
       "status": "proposed",
       "saleStatus": "FOR_SALE",
       "aliUrl": null,
@@ -3134,7 +3141,7 @@
         "ko": "텐타엑스",
         "en": "TentaX"
       },
-      "priceKrw": 104200,
+      "priceKrw": 104700,
       "status": "proposed",
       "saleStatus": "FOR_SALE",
       "aliUrl": null,
@@ -3220,7 +3227,7 @@
         "ko": "Padsmith",
         "en": "Padsmith"
       },
-      "priceKrw": 151700,
+      "priceKrw": 152400,
       "status": "proposed",
       "saleStatus": "FOR_SALE",
       "aliUrl": null,
@@ -3309,7 +3316,7 @@
         "ko": "탈론게임즈",
         "en": "TALONGAMES"
       },
-      "priceKrw": 131900,
+      "priceKrw": 132500,
       "status": "proposed",
       "saleStatus": "FOR_SALE",
       "aliUrl": null,
@@ -3438,7 +3445,7 @@
         "ko": "엉클판다",
         "en": "Uncle Panda"
       },
-      "priceKrw": 118700,
+      "priceKrw": 119300,
       "status": "proposed",
       "saleStatus": "FOR_SALE",
       "aliUrl": null,
@@ -3742,7 +3749,7 @@
         "ko": "펄사",
         "en": "Pulsar"
       },
-      "priceKrw": 131900,
+      "priceKrw": 132500,
       "status": "proposed",
       "saleStatus": "FOR_SALE",
       "aliUrl": null,
@@ -3863,7 +3870,7 @@
         "ko": "엉클판다",
         "en": "Uncle Panda"
       },
-      "priceKrw": 131900,
+      "priceKrw": 132500,
       "status": "proposed",
       "saleStatus": "FOR_SALE",
       "aliUrl": null,
@@ -3885,7 +3892,7 @@
         "ko": "하치와레",
         "en": "Hachiware"
       },
-      "priceKrw": 118700,
+      "priceKrw": 119300,
       "status": "proposed",
       "saleStatus": "FOR_SALE",
       "aliUrl": null,
@@ -4438,7 +4445,7 @@
         "ko": "락온기어",
         "en": "Lock-On Gear"
       },
-      "priceKrw": 117400,
+      "priceKrw": 118000,
       "status": "proposed",
       "saleStatus": "FOR_SALE",
       "aliUrl": null,
@@ -4915,7 +4922,7 @@
         "ko": "카나미",
         "en": "Kanami"
       },
-      "priceKrw": 98900,
+      "priceKrw": 99400,
       "status": "proposed",
       "saleStatus": "FOR_SALE",
       "aliUrl": null,
@@ -5478,7 +5485,7 @@
         "ko": "디스포리아",
         "en": "DYSPHORIA"
       },
-      "priceKrw": 131900,
+      "priceKrw": 132500,
       "status": "proposed",
       "saleStatus": "DISCONTINUED",
       "aliUrl": null,
@@ -5500,7 +5507,7 @@
         "ko": "테쿠사이",
         "en": "Tekkusai"
       },
-      "priceKrw": 157000,
+      "priceKrw": 157700,
       "status": "proposed",
       "saleStatus": "FOR_SALE",
       "aliUrl": null,
@@ -5522,7 +5529,7 @@
         "ko": "글라스웍스",
         "en": "GLSSWRKS"
       },
-      "priceKrw": 157000,
+      "priceKrw": 157700,
       "status": "proposed",
       "saleStatus": "FOR_SALE",
       "aliUrl": null,
@@ -5588,7 +5595,7 @@
         "ko": "TJ 익스클루시브",
         "en": "TJ Exclusives"
       },
-      "priceKrw": 171500,
+      "priceKrw": 172300,
       "status": "proposed",
       "saleStatus": "FOR_SALE",
       "aliUrl": null,
@@ -5632,7 +5639,7 @@
         "ko": "월핵(스카이패드)",
         "en": "WALLHACK(Skypad)"
       },
-      "priceKrw": 145100,
+      "priceKrw": 145800,
       "status": "proposed",
       "saleStatus": "FOR_SALE",
       "aliUrl": null,
@@ -5952,7 +5959,7 @@
         "ko": "텐타엑스",
         "en": "TentaX"
       },
-      "priceKrw": 52800,
+      "priceKrw": 53000,
       "status": "proposed",
       "saleStatus": "FOR_SALE",
       "aliUrl": null,
@@ -6058,7 +6065,7 @@
         "ko": "카나미",
         "en": "Kanami"
       },
-      "priceKrw": 145100,
+      "priceKrw": 145800,
       "status": "proposed",
       "saleStatus": "FOR_SALE",
       "aliUrl": null,
@@ -6203,7 +6210,7 @@
         "ko": "디스포리아",
         "en": "DYSPHORIA"
       },
-      "priceKrw": 118700,
+      "priceKrw": 119300,
       "status": "proposed",
       "saleStatus": "FOR_SALE",
       "aliUrl": null,
@@ -6225,7 +6232,7 @@
         "ko": "글라스웍스",
         "en": "GLSSWRKS"
       },
-      "priceKrw": 157000,
+      "priceKrw": 157700,
       "status": "proposed",
       "saleStatus": "FOR_SALE",
       "aliUrl": null,
@@ -6247,7 +6254,7 @@
         "ko": "키리사메",
         "en": "Kirisame"
       },
-      "priceKrw": 158300,
+      "priceKrw": 159000,
       "status": "proposed",
       "saleStatus": "FOR_SALE",
       "aliUrl": null,
@@ -6919,7 +6926,7 @@
         "ko": "디스포리아",
         "en": "DYSPHORIA"
       },
-      "priceKrw": 151700,
+      "priceKrw": 152400,
       "status": "proposed",
       "saleStatus": "FOR_SALE",
       "aliUrl": null,
@@ -6935,7 +6942,7 @@
         "ko": "쿄미",
         "en": "Kyomi"
       },
-      "priceKrw": 145100,
+      "priceKrw": 145800,
       "status": "unreleased",
       "saleStatus": "unreleased",
       "aliUrl": null,
@@ -7001,7 +7008,7 @@
         "ko": "Padsmith",
         "en": "Padsmith"
       },
-      "priceKrw": 125300,
+      "priceKrw": 125800,
       "status": "proposed",
       "saleStatus": "FOR_SALE",
       "aliUrl": null,
@@ -7393,7 +7400,7 @@
         "ko": "글라스웍스",
         "en": "GLSSWRKS"
       },
-      "priceKrw": 157000,
+      "priceKrw": 157700,
       "status": "proposed",
       "saleStatus": "DISCONTINUED",
       "aliUrl": null,
@@ -7563,7 +7570,7 @@
         "ko": "엉클판다",
         "en": "Uncle Panda"
       },
-      "priceKrw": 92300,
+      "priceKrw": 92800,
       "status": "proposed",
       "saleStatus": "FOR_SALE",
       "aliUrl": null,
@@ -7707,7 +7714,7 @@
         "ko": "판패드",
         "en": "PAN PAD"
       },
-      "priceKrw": 43800,
+      "priceKrw": 44000,
       "status": "reviewed",
       "saleStatus": "FOR_SALE",
       "aliUrl": null,
@@ -7799,7 +7806,7 @@
         "ko": "판패드",
         "en": "PAN PAD"
       },
-      "priceKrw": 54700,
+      "priceKrw": 54900,
       "status": "reviewed",
       "saleStatus": "FOR_SALE",
       "aliUrl": null,
@@ -8011,7 +8018,7 @@
         "ko": "락온기어",
         "en": "Lock-On Gear"
       },
-      "priceKrw": 130600,
+      "priceKrw": 131200,
       "status": "proposed",
       "saleStatus": "FOR_SALE",
       "aliUrl": null,
@@ -8033,7 +8040,7 @@
         "ko": "판패드",
         "en": "PAN PAD"
       },
-      "priceKrw": 54700,
+      "priceKrw": 54900,
       "status": "reviewed",
       "saleStatus": "FOR_SALE",
       "aliUrl": null,
@@ -8159,7 +8166,7 @@
         "ko": "텐타엑스",
         "en": "TentaX"
       },
-      "priceKrw": 117400,
+      "priceKrw": 118000,
       "status": "proposed",
       "saleStatus": "FOR_SALE",
       "aliUrl": null,
@@ -8429,7 +8436,7 @@
         "ko": "펄사",
         "en": "Pulsar"
       },
-      "priceKrw": 158200,
+      "priceKrw": 159000,
       "status": "proposed",
       "saleStatus": "FOR_SALE",
       "aliUrl": null,
@@ -8496,7 +8503,7 @@
         "ko": "판패드",
         "en": "PAN PAD"
       },
-      "priceKrw": 57600,
+      "priceKrw": 57900,
       "status": "reviewed",
       "saleStatus": "FOR_SALE",
       "aliUrl": null,
@@ -9252,7 +9259,7 @@
         "ko": "탈론게임즈",
         "en": "TALONGAMES"
       },
-      "priceKrw": 139800,
+      "priceKrw": 140500,
       "status": "proposed",
       "saleStatus": "FOR_SALE",
       "aliUrl": null,
@@ -9336,7 +9343,7 @@
         "ko": "텐타엑스",
         "en": "TentaX"
       },
-      "priceKrw": 52800,
+      "priceKrw": 53000,
       "status": "proposed",
       "saleStatus": "FOR_SALE",
       "aliUrl": null,

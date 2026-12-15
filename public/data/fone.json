@@ -102,6 +102,13 @@
       "multiple": false,
       "options": [
         {
+          "value": "BUNDLE",
+          "label": {
+            "ko": "번들 동봉",
+            "en": "Included Bundle"
+          }
+        },
+        {
           "value": "DISCONTINUED",
           "label": {
             "ko": "단종",
@@ -750,6 +757,15 @@
       "decimals": 0
     },
     {
+      "key": "earphoneValorantPostAutoeqFrTags",
+      "group": "bench",
+      "label": {
+        "ko": "발로 FR 태그 (EQ 보정 후)",
+        "en": "Valorant FR Tags (Post-AutoEQ)"
+      },
+      "type": "text"
+    },
+    {
       "key": "earphoneOverwatchFrMatch",
       "group": "bench",
       "label": {
@@ -779,6 +795,15 @@
         "en": "Overwatch FR Tags"
       },
       "type": "text"
+    },
+    {
+      "key": "earphoneOverwatchPostAutoeqFrTags",
+      "group": "bench",
+      "label": {
+        "ko": "옵치 FR 태그 (EQ 보정 후)",
+        "en": "Overwatch FR Tags (Post-AutoEQ)"
+      },
+      "type": "text"
     }
   ],
   "products": [
@@ -789,7 +814,7 @@
         "ko": "NiceHCK",
         "en": "NiceHCK"
       },
-      "priceKrw": 17100,
+      "priceKrw": 17200,
       "status": "proposed",
       "saleStatus": "FOR_SALE",
       "aliUrl": "https://s.click.aliexpress.com/e/_c4Nz6ZU1",
@@ -828,7 +853,7 @@
         "ko": "Jabra",
         "en": "Jabra"
       },
-      "priceKrw": 369400,
+      "priceKrw": 371100,
       "status": "proposed",
       "saleStatus": "FOR_SALE",
       "aliUrl": null,
@@ -857,7 +882,7 @@
         "ko": "Final Audio",
         "en": "Final Audio"
       },
-      "priceKrw": 170200,
+      "priceKrw": 171000,
       "status": "reviewed",
       "saleStatus": "FOR_SALE",
       "aliUrl": null,
@@ -874,13 +899,15 @@
           "WITH_MIC"
         ],
         "earphoneOverwatchFrMatch": 78.345,
-        "earphoneOverwatchFrTags": "저역 마스킹 주의",
+        "earphoneOverwatchFrTags": "BASS_MASKING",
+        "earphoneOverwatchPostAutoeqFrTags": "EQ_BASS_IMPROVED",
         "earphoneOverwatchPostAutoeqScore": 100,
         "earphoneShellMaterial": [
           "POLYMER"
         ],
         "earphoneValorantFrMatch": 62.831,
-        "earphoneValorantFrTags": "상단 대역 급감 주의 · 발소리 대역 약함",
+        "earphoneValorantFrTags": "UPPER_TREBLE_DROP · FOOTSTEP_CUE_WEAK · FOOTSTEP_CONTRAST_CAUTION",
+        "earphoneValorantPostAutoeqFrTags": "EQ_RELIANCE_HIGH · UPPER_TREBLE_DROP · EQ_FOOTSTEP_IMPROVED",
         "earphoneValorantPostAutoeqScore": 75.431,
         "earphoneWearType": "UNDER_EAR",
         "earphoneWeightG": 4.8,
@@ -930,7 +957,7 @@
         "ko": "아즈라",
         "en": "AZLA"
       },
-      "priceKrw": 26300,
+      "priceKrw": 26400,
       "status": "reviewed",
       "saleStatus": "FOR_SALE",
       "aliUrl": null,
@@ -953,7 +980,8 @@
           "WITHOUT_MIC"
         ],
         "earphoneOverwatchFrMatch": 68.091,
-        "earphoneOverwatchFrTags": "저역 마스킹 주의",
+        "earphoneOverwatchFrTags": "BASS_MASKING",
+        "earphoneOverwatchPostAutoeqFrTags": "EQ_BASS_IMPROVED",
         "earphoneOverwatchPostAutoeqScore": 100,
         "earphoneSensitivityDbSplMw": 104,
         "earphoneShellMaterial": [
@@ -964,7 +992,8 @@
           "USB_C_DAC"
         ],
         "earphoneValorantFrMatch": 33.343,
-        "earphoneValorantFrTags": "상단 대역 급감 주의 · 저역 마스킹 주의",
+        "earphoneValorantFrTags": "UPPER_TREBLE_DROP · LOW_MID_MASKING",
+        "earphoneValorantPostAutoeqFrTags": "UPPER_TREBLE_DROP · EQ_BASS_IMPROVED",
         "earphoneValorantPostAutoeqScore": 70.376,
         "earphoneWearType": "UNDER_EAR",
         "eyejokerRating": "MILD_RECOMMENDATION",
@@ -1141,7 +1170,8 @@
           "WITHOUT_MIC"
         ],
         "earphoneOverwatchFrMatch": 92.458,
-        "earphoneOverwatchFrTags": "저역 비중 높음",
+        "earphoneOverwatchFrTags": "BASS_HEAVY",
+        "earphoneOverwatchPostAutoeqFrTags": "EQ_BASS_IMPROVED",
         "earphoneOverwatchPostAutoeqScore": 100,
         "earphoneShellMaterial": [
           "POLYMER"
@@ -1150,6 +1180,7 @@
           "PLUG_35MM"
         ],
         "earphoneValorantFrMatch": 83.865,
+        "earphoneValorantPostAutoeqFrTags": "UPPER_TREBLE_DROP",
         "earphoneValorantPostAutoeqScore": 90.128,
         "earphoneWearType": "OVER_EAR",
         "eyejokerRating": "RECOMMENDED",
@@ -1189,7 +1220,8 @@
           "WITHOUT_MIC"
         ],
         "earphoneOverwatchFrMatch": 77.065,
-        "earphoneOverwatchFrTags": "저역 마스킹 주의",
+        "earphoneOverwatchFrTags": "BASS_MASKING",
+        "earphoneOverwatchPostAutoeqFrTags": "EQ_BASS_IMPROVED",
         "earphoneOverwatchPostAutoeqScore": 100,
         "earphoneShellMaterial": [
           "POLYMER"
@@ -1199,6 +1231,7 @@
           "PLUG_44MM"
         ],
         "earphoneValorantFrMatch": 78.719,
+        "earphoneValorantPostAutoeqFrTags": "EQ_RELIANCE_HIGH",
         "earphoneValorantPostAutoeqScore": 80.242,
         "earphoneWearType": "OVER_EAR",
         "eyejokerRating": "MILD_RECOMMENDATION",
@@ -1215,7 +1248,7 @@
         "ko": "RAPTGO",
         "en": "RAPTGO"
       },
-      "priceKrw": 209800,
+      "priceKrw": 210700,
       "status": "proposed",
       "saleStatus": "FOR_SALE",
       "aliUrl": null,
@@ -1298,7 +1331,7 @@
         "ko": "CrinEar",
         "en": "CrinEar"
       },
-      "priceKrw": 461700,
+      "priceKrw": 463800,
       "status": "reviewed",
       "saleStatus": "FOR_SALE",
       "aliUrl": "https://s.click.aliexpress.com/e/_c3EeN12B",
@@ -1330,7 +1363,8 @@
           "PLUG_44MM"
         ],
         "earphoneValorantFrMatch": 79.426,
-        "earphoneValorantFrTags": "저역 마스킹 주의",
+        "earphoneValorantFrTags": "BASS_LIGHT",
+        "earphoneValorantPostAutoeqFrTags": "EQ_RELIANCE_HIGH",
         "earphoneValorantPostAutoeqScore": 87.792,
         "earphoneWearType": "OVER_EAR",
         "eyejokerRating": "RECOMMENDED",
@@ -1471,7 +1505,8 @@
           "WITH_MIC"
         ],
         "earphoneOverwatchFrMatch": 71.621,
-        "earphoneOverwatchFrTags": "저역 마스킹 주의",
+        "earphoneOverwatchFrTags": "BASS_MASKING",
+        "earphoneOverwatchPostAutoeqFrTags": "EQ_BASS_IMPROVED",
         "earphoneOverwatchPostAutoeqScore": 100,
         "earphoneShellMaterial": [
           "POLYMER"
@@ -1481,7 +1516,8 @@
           "USB_C_DAC"
         ],
         "earphoneValorantFrMatch": 39.497,
-        "earphoneValorantFrTags": "고역 피크 주의 · 상단 대역 급감 주의",
+        "earphoneValorantFrTags": "TREBLE_PEAK_HARSH · UPPER_TREBLE_DROP · CUE_BAND_OVERBOOST · FOOTSTEP_CONTRAST_EXCESS",
+        "earphoneValorantPostAutoeqFrTags": "EQ_RELIANCE_HIGH · EQ_TREBLE_IMPROVED",
         "earphoneValorantPostAutoeqScore": 78.551,
         "earphoneWearType": "OVER_EAR",
         "eyejokerRating": "NO_RECOMMENDATION",
@@ -1567,7 +1603,8 @@
           "PLUG_35MM"
         ],
         "earphoneValorantFrMatch": 64.245,
-        "earphoneValorantFrTags": "상단 대역 급감 주의 · 발소리 대역 약함",
+        "earphoneValorantFrTags": "UPPER_TREBLE_DROP · FOOTSTEP_CUE_WEAK · FOOTSTEP_CONTRAST_CAUTION",
+        "earphoneValorantPostAutoeqFrTags": "EQ_RELIANCE_HIGH · UPPER_TREBLE_DROP · FOOTSTEP_CONTRAST_CAUTION",
         "earphoneValorantPostAutoeqScore": 71.165,
         "earphoneWearType": "UNDER_EAR",
         "earphoneWeightG": 2.5,
@@ -1607,7 +1644,8 @@
           "WITH_MIC"
         ],
         "earphoneOverwatchFrMatch": 80.507,
-        "earphoneOverwatchFrTags": "저역 비중 높음",
+        "earphoneOverwatchFrTags": "BASS_HEAVY",
+        "earphoneOverwatchPostAutoeqFrTags": "EQ_BASS_IMPROVED",
         "earphoneOverwatchPostAutoeqScore": 100,
         "earphoneSensitivityDbSplMw": 102,
         "earphoneShellMaterial": [
@@ -1618,6 +1656,7 @@
           "USB_C_DAC"
         ],
         "earphoneValorantFrMatch": 82.9,
+        "earphoneValorantPostAutoeqFrTags": "ULTRA_TREBLE_ROLLOFF",
         "earphoneValorantPostAutoeqScore": 87.324,
         "earphoneWearType": "UNDER_EAR",
         "eyejokerRating": "NO_RECOMMENDATION",
@@ -1634,7 +1673,7 @@
         "ko": "Bose",
         "en": "Bose"
       },
-      "priceKrw": 394500,
+      "priceKrw": 396300,
       "status": "proposed",
       "saleStatus": "FOR_SALE",
       "aliUrl": null,
@@ -1661,7 +1700,7 @@
         "ko": "BLON",
         "en": "BLON"
       },
-      "priceKrw": 52800,
+      "priceKrw": 53000,
       "status": "proposed",
       "saleStatus": "FOR_SALE",
       "aliUrl": null,
@@ -1698,8 +1737,8 @@
         "ko": "에이수스",
         "en": "ASUS"
       },
-      "priceKrw": 145100,
-      "status": "arrived",
+      "priceKrw": 145800,
+      "status": "testing",
       "saleStatus": "FOR_SALE",
       "aliUrl": null,
       "image": "/images/97f6f0c9-2d18-49ba-8a04-6072de99582b.avif",
@@ -1748,7 +1787,8 @@
           "WITHOUT_MIC"
         ],
         "earphoneOverwatchFrMatch": 78.955,
-        "earphoneOverwatchFrTags": "저역 마스킹 주의",
+        "earphoneOverwatchFrTags": "BASS_MASKING",
+        "earphoneOverwatchPostAutoeqFrTags": "EQ_BASS_IMPROVED",
         "earphoneOverwatchPostAutoeqScore": 100,
         "earphoneSensitivityDbSplMw": 113.5,
         "earphoneShellMaterial": [
@@ -1759,6 +1799,7 @@
           "USB_C_DAC"
         ],
         "earphoneValorantFrMatch": 86.549,
+        "earphoneValorantPostAutoeqFrTags": "EQ_RELIANCE_HIGH",
         "earphoneValorantPostAutoeqScore": 93.93,
         "earphoneWearType": "OVER_EAR",
         "eyejokerRating": "HIGHLY_RECOMMENDED",
@@ -1775,7 +1816,7 @@
         "ko": "Yincrow",
         "en": "Yincrow"
       },
-      "priceKrw": 13200,
+      "priceKrw": 13300,
       "status": "proposed",
       "saleStatus": "FOR_SALE",
       "aliUrl": "https://s.click.aliexpress.com/e/_c4spCqq1",
@@ -1812,7 +1853,7 @@
         "ko": "ZiiGaat",
         "en": "ZiiGaat"
       },
-      "priceKrw": 368100,
+      "priceKrw": 369800,
       "status": "proposed",
       "saleStatus": "FOR_SALE",
       "aliUrl": "https://s.click.aliexpress.com/e/_c4KfANBp",
@@ -1893,7 +1934,8 @@
           "WITHOUT_MIC"
         ],
         "earphoneOverwatchFrMatch": 72.932,
-        "earphoneOverwatchFrTags": "저역 비중 높음 · 좌우 밸런스 주의",
+        "earphoneOverwatchFrTags": "CHANNEL_IMBALANCE · BASS_HEAVY",
+        "earphoneOverwatchPostAutoeqFrTags": "CHANNEL_IMBALANCE · EQ_BASS_IMPROVED",
         "earphoneOverwatchPostAutoeqScore": 79.682,
         "earphoneSensitivityDbSplMw": 106,
         "earphoneShellMaterial": [
@@ -1903,7 +1945,8 @@
           "PLUG_35MM"
         ],
         "earphoneValorantFrMatch": 52.015,
-        "earphoneValorantFrTags": "좌우 밸런스 주의",
+        "earphoneValorantFrTags": "CHANNEL_IMBALANCE",
+        "earphoneValorantPostAutoeqFrTags": "CHANNEL_IMBALANCE · TREBLE_PEAK_HARSH",
         "earphoneValorantPostAutoeqScore": 48,
         "earphoneWearType": "OVER_EAR",
         "earphoneWeightG": 4.3,
@@ -1944,7 +1987,8 @@
           "WITH_MIC"
         ],
         "earphoneOverwatchFrMatch": 75.15,
-        "earphoneOverwatchFrTags": "저역 마스킹 주의",
+        "earphoneOverwatchFrTags": "BASS_MASKING",
+        "earphoneOverwatchPostAutoeqFrTags": "EQ_BASS_IMPROVED",
         "earphoneOverwatchPostAutoeqScore": 100,
         "earphoneShellMaterial": [
           "METAL"
@@ -1953,7 +1997,8 @@
           "USB_C_DAC"
         ],
         "earphoneValorantFrMatch": 77.619,
-        "earphoneValorantFrTags": "초고역 강조 주의",
+        "earphoneValorantFrTags": "ULTRA_TREBLE_HARSH",
+        "earphoneValorantPostAutoeqFrTags": "EQ_TREBLE_IMPROVED",
         "earphoneValorantPostAutoeqScore": 99.443,
         "earphoneWearType": "OVER_EAR",
         "eyejokerRating": "RECOMMENDED",
@@ -1995,7 +2040,8 @@
         "earphoneNozzleDiameterMaxMm": 5.81,
         "earphoneNozzleDiameterMm": 4.48,
         "earphoneOverwatchFrMatch": 64.198,
-        "earphoneOverwatchFrTags": "저역 마스킹 주의",
+        "earphoneOverwatchFrTags": "BASS_MASKING",
+        "earphoneOverwatchPostAutoeqFrTags": "EQ_BASS_IMPROVED",
         "earphoneOverwatchPostAutoeqScore": 94.525,
         "earphoneSensitivityDbSplMw": 106,
         "earphoneShellMaterial": [
@@ -2005,7 +2051,8 @@
           "PLUG_35MM"
         ],
         "earphoneValorantFrMatch": 41.671,
-        "earphoneValorantFrTags": "단서 대역 평탄화 주의 · 고역 피크 주의",
+        "earphoneValorantFrTags": "CUE_BAND_OVERBOOST · TREBLE_PEAK_HARSH · FOOTSTEP_CONTRAST_EXCESS · CHANNEL_IMBALANCE",
+        "earphoneValorantPostAutoeqFrTags": "EQ_RELIANCE_HIGH · EQ_TREBLE_IMPROVED · CHANNEL_IMBALANCE",
         "earphoneValorantPostAutoeqScore": 81.388,
         "earphoneWearType": "OVER_EAR",
         "eyejokerRating": "NO_RECOMMENDATION",
@@ -2050,7 +2097,7 @@
         "ko": "TANCHJIM",
         "en": "TANCHJIM"
       },
-      "priceKrw": 46200,
+      "priceKrw": 46400,
       "status": "proposed",
       "saleStatus": "DISCONTINUED",
       "aliUrl": "https://s.click.aliexpress.com/e/_c4akkTBr",
@@ -2087,7 +2134,7 @@
         "ko": "레이저",
         "en": "RAZER"
       },
-      "priceKrw": 263800,
+      "priceKrw": 265000,
       "status": "proposed",
       "saleStatus": "FOR_SALE",
       "aliUrl": null,
@@ -2140,7 +2187,8 @@
           "WITHOUT_MIC"
         ],
         "earphoneOverwatchFrMatch": 89.062,
-        "earphoneOverwatchFrTags": "저역 비중 높음",
+        "earphoneOverwatchFrTags": "BASS_HEAVY",
+        "earphoneOverwatchPostAutoeqFrTags": "EQ_BASS_IMPROVED",
         "earphoneOverwatchPostAutoeqScore": 100,
         "earphoneShellMaterial": [
           "METAL"
@@ -2149,7 +2197,8 @@
           "PLUG_35MM"
         ],
         "earphoneValorantFrMatch": 83.785,
-        "earphoneValorantFrTags": "단서 대역 대비 약함",
+        "earphoneValorantFrTags": "FOOTSTEP_CONTRAST_CAUTION",
+        "earphoneValorantPostAutoeqFrTags": "EQ_FOOTSTEP_IMPROVED",
         "earphoneValorantPostAutoeqScore": 95.758,
         "earphoneWearType": "OVER_EAR",
         "eyejokerRating": "RECOMMENDED",
@@ -2185,7 +2234,8 @@
           "WITH_MIC"
         ],
         "earphoneOverwatchFrMatch": 54.119,
-        "earphoneOverwatchFrTags": "저역 마스킹 주의 · 좌우 밸런스 주의",
+        "earphoneOverwatchFrTags": "BASS_MASKING · CHANNEL_IMBALANCE",
+        "earphoneOverwatchPostAutoeqFrTags": "CHANNEL_IMBALANCE · EQ_BASS_IMPROVED",
         "earphoneOverwatchPostAutoeqScore": 72.205,
         "earphoneShellMaterial": [
           "METAL"
@@ -2194,7 +2244,8 @@
           "PLUG_35MM"
         ],
         "earphoneValorantFrMatch": 38.707,
-        "earphoneValorantFrTags": "초고역 강조 주의 · 단서 대역 평탄화 주의",
+        "earphoneValorantFrTags": "ULTRA_TREBLE_HARSH · CUE_BAND_OVERBOOST · TREBLE_PEAK_HARSH · CHANNEL_IMBALANCE",
+        "earphoneValorantPostAutoeqFrTags": "CHANNEL_IMBALANCE · EQ_TREBLE_IMPROVED",
         "earphoneValorantPostAutoeqScore": 48.052,
         "earphoneWearType": "UNDER_EAR",
         "eyejokerRating": "MILD_RECOMMENDATION",
@@ -2211,7 +2262,7 @@
         "ko": "JBL",
         "en": "JBL"
       },
-      "priceKrw": 395700,
+      "priceKrw": 397500,
       "status": "arrived",
       "saleStatus": "FOR_SALE",
       "aliUrl": null,
@@ -2274,7 +2325,8 @@
           "USB_C_DAC"
         ],
         "earphoneValorantFrMatch": 61.696,
-        "earphoneValorantFrTags": "단서 대역 평탄화 주의 · 고역 피크 주의",
+        "earphoneValorantFrTags": "CUE_BAND_OVERBOOST · TREBLE_PEAK_HARSH",
+        "earphoneValorantPostAutoeqFrTags": "EQ_TREBLE_IMPROVED",
         "earphoneValorantPostAutoeqScore": 86.581,
         "earphoneWearType": "OVER_EAR",
         "eyejokerRating": "RECOMMENDED",
@@ -2291,7 +2343,7 @@
         "ko": "탕주",
         "en": "TANGZU"
       },
-      "priceKrw": 104200,
+      "priceKrw": 104700,
       "status": "proposed",
       "saleStatus": "FOR_SALE",
       "aliUrl": null,
@@ -2327,7 +2379,7 @@
         "ko": "TANCHJIM",
         "en": "TANCHJIM"
       },
-      "priceKrw": 15600,
+      "priceKrw": 15700,
       "status": "testing",
       "saleStatus": "FOR_SALE",
       "aliUrl": null,
@@ -2388,7 +2440,8 @@
           "WITHOUT_MIC"
         ],
         "earphoneOverwatchFrMatch": 82.5,
-        "earphoneOverwatchFrTags": "저역 비중 높음",
+        "earphoneOverwatchFrTags": "BASS_HEAVY",
+        "earphoneOverwatchPostAutoeqFrTags": "EQ_BASS_IMPROVED",
         "earphoneOverwatchPostAutoeqScore": 100,
         "earphoneShellMaterial": [
           "POLYMER"
@@ -2398,6 +2451,7 @@
           "USB_C_DAC"
         ],
         "earphoneValorantFrMatch": 88.034,
+        "earphoneValorantPostAutoeqFrTags": "EQ_RELIANCE_HIGH",
         "earphoneValorantPostAutoeqScore": 92.414,
         "earphoneWearType": "OVER_EAR",
         "earphoneWeightG": 3.9,
@@ -2471,7 +2525,8 @@
           "WITH_MIC"
         ],
         "earphoneOverwatchFrMatch": 67.339,
-        "earphoneOverwatchFrTags": "저역 마스킹 주의 · 고역 피크 주의",
+        "earphoneOverwatchFrTags": "BASS_MASKING · TREBLE_PEAK_HARSH",
+        "earphoneOverwatchPostAutoeqFrTags": "EQ_BASS_IMPROVED · EQ_TREBLE_IMPROVED",
         "earphoneOverwatchPostAutoeqScore": 100,
         "earphoneSensitivityDbSplMw": 108,
         "earphoneShellMaterial": [
@@ -2481,7 +2536,8 @@
           "PLUG_35MM"
         ],
         "earphoneValorantFrMatch": 27.059,
-        "earphoneValorantFrTags": "상단 대역 급감 주의 · 단서 대역 평탄화 주의",
+        "earphoneValorantFrTags": "UPPER_TREBLE_DROP · CUE_BAND_OVERBOOST · TREBLE_PEAK_HARSH",
+        "earphoneValorantPostAutoeqFrTags": "UPPER_TREBLE_DROP · EQ_TREBLE_IMPROVED",
         "earphoneValorantPostAutoeqScore": 83.615,
         "earphoneWearType": "OVER_EAR",
         "eyejokerRating": "RECOMMENDED",
@@ -2498,7 +2554,7 @@
         "ko": "SIVGA",
         "en": "SIVGA"
       },
-      "priceKrw": 216400,
+      "priceKrw": 217400,
       "status": "proposed",
       "saleStatus": "FOR_SALE",
       "aliUrl": null,
@@ -2558,7 +2614,8 @@
           "WITHOUT_MIC"
         ],
         "earphoneOverwatchFrMatch": 91.514,
-        "earphoneOverwatchFrTags": "저역 비중 높음",
+        "earphoneOverwatchFrTags": "BASS_HEAVY",
+        "earphoneOverwatchPostAutoeqFrTags": "EQ_BASS_IMPROVED",
         "earphoneOverwatchPostAutoeqScore": 100,
         "earphoneShellMaterial": [
           "METAL"
@@ -2567,6 +2624,7 @@
           "PLUG_35MM"
         ],
         "earphoneValorantFrMatch": 90.134,
+        "earphoneValorantPostAutoeqFrTags": "EQ_RELIANCE_HIGH",
         "earphoneValorantPostAutoeqScore": 96.063,
         "earphoneWearType": "OVER_EAR",
         "eyejokerRating": "MILD_RECOMMENDATION",
@@ -2622,7 +2680,7 @@
         "ko": "키위이어스",
         "en": "KiwiEars"
       },
-      "priceKrw": 157000,
+      "priceKrw": 157700,
       "status": "proposed",
       "saleStatus": "FOR_SALE",
       "aliUrl": null,
@@ -2681,7 +2739,8 @@
           "WITHOUT_MIC"
         ],
         "earphoneOverwatchFrMatch": 86.398,
-        "earphoneOverwatchFrTags": "저역 비중 높음",
+        "earphoneOverwatchFrTags": "BASS_HEAVY",
+        "earphoneOverwatchPostAutoeqFrTags": "EQ_BASS_IMPROVED",
         "earphoneOverwatchPostAutoeqScore": 100,
         "earphoneShellMaterial": [
           "METAL"
@@ -2782,7 +2841,7 @@
         "ko": "Huawei",
         "en": "Huawei"
       },
-      "priceKrw": 285900,
+      "priceKrw": 287100,
       "status": "proposed",
       "saleStatus": "FOR_SALE",
       "aliUrl": null,
@@ -2811,7 +2870,7 @@
         "ko": "Pula Audio",
         "en": "Pula Audio"
       },
-      "priceKrw": 26400,
+      "priceKrw": 26500,
       "status": "proposed",
       "saleStatus": "FOR_SALE",
       "aliUrl": "https://s.click.aliexpress.com/e/_c3sive5r",
@@ -2848,7 +2907,7 @@
         "ko": "소니",
         "en": "Sony"
       },
-      "priceKrw": 435300,
+      "priceKrw": 437300,
       "status": "proposed",
       "saleStatus": "FOR_SALE",
       "aliUrl": null,
@@ -2939,7 +2998,8 @@
           "PLUG_35MM"
         ],
         "earphoneValorantFrMatch": 66.204,
-        "earphoneValorantFrTags": "상단 대역 급감 주의",
+        "earphoneValorantFrTags": "UPPER_TREBLE_DROP",
+        "earphoneValorantPostAutoeqFrTags": "UPPER_TREBLE_DROP",
         "earphoneValorantPostAutoeqScore": 76.502,
         "earphoneWearType": "OVER_EAR",
         "earphoneWeightG": 3.1,
@@ -2957,7 +3017,7 @@
         "ko": "TANCHJIM",
         "en": "TANCHJIM"
       },
-      "priceKrw": 263800,
+      "priceKrw": 265000,
       "status": "proposed",
       "saleStatus": "FOR_SALE",
       "aliUrl": null,
@@ -3031,7 +3091,7 @@
         "ko": "QKZ",
         "en": "QKZ"
       },
-      "priceKrw": 51500,
+      "priceKrw": 51700,
       "status": "proposed",
       "saleStatus": "FOR_SALE",
       "aliUrl": null,
@@ -3091,7 +3151,8 @@
           "WITHOUT_MIC"
         ],
         "earphoneOverwatchFrMatch": 90.07,
-        "earphoneOverwatchFrTags": "저역 비중 높음",
+        "earphoneOverwatchFrTags": "BASS_HEAVY",
+        "earphoneOverwatchPostAutoeqFrTags": "EQ_BASS_IMPROVED",
         "earphoneOverwatchPostAutoeqScore": 100,
         "earphoneShellMaterial": [
           "METAL"
@@ -3100,7 +3161,8 @@
           "PLUG_35MM"
         ],
         "earphoneValorantFrMatch": 75.994,
-        "earphoneValorantFrTags": "단서 대역 대비 약함",
+        "earphoneValorantFrTags": "FOOTSTEP_CONTRAST_CAUTION",
+        "earphoneValorantPostAutoeqFrTags": "EQ_FOOTSTEP_IMPROVED",
         "earphoneValorantPostAutoeqScore": 90.569,
         "earphoneWearType": "OVER_EAR",
         "earphoneWeightG": 12.2,
@@ -3118,7 +3180,7 @@
         "ko": "ZiiGaat",
         "en": "ZiiGaat"
       },
-      "priceKrw": 46200,
+      "priceKrw": 46400,
       "status": "reviewed",
       "saleStatus": "FOR_SALE",
       "aliUrl": "https://s.click.aliexpress.com/e/_c3ZCdvKH",
@@ -3141,7 +3203,8 @@
           "WITHOUT_MIC"
         ],
         "earphoneOverwatchFrMatch": 76.927,
-        "earphoneOverwatchFrTags": "저역 마스킹 주의",
+        "earphoneOverwatchFrTags": "BASS_MASKING",
+        "earphoneOverwatchPostAutoeqFrTags": "EQ_BASS_IMPROVED",
         "earphoneOverwatchPostAutoeqScore": 100,
         "earphoneSensitivityDbSplMw": 109,
         "earphoneShellMaterial": [
@@ -3201,7 +3264,7 @@
         "ko": "SIVGA",
         "en": "SIVGA"
       },
-      "priceKrw": 117400,
+      "priceKrw": 118000,
       "status": "proposed",
       "saleStatus": "FOR_SALE",
       "aliUrl": null,
@@ -3239,7 +3302,7 @@
         "ko": "Binary Acoustics",
         "en": "Binary Acoustics"
       },
-      "priceKrw": 310000,
+      "priceKrw": 311400,
       "status": "proposed",
       "saleStatus": "FOR_SALE",
       "aliUrl": null,
@@ -3344,6 +3407,7 @@
           "PLUG_44MM"
         ],
         "earphoneValorantFrMatch": 89.388,
+        "earphoneValorantPostAutoeqFrTags": "FOOTSTEP_CONTRAST_CAUTION",
         "earphoneValorantPostAutoeqScore": 81.422,
         "eyejokerRating": "RECOMMENDED",
         "overallRatingEarphone": "TIER_1",
@@ -3359,7 +3423,7 @@
         "ko": "Juzear",
         "en": "Juzear"
       },
-      "priceKrw": 142500,
+      "priceKrw": 143100,
       "status": "testing",
       "saleStatus": "FOR_SALE",
       "aliUrl": null,
@@ -3396,7 +3460,7 @@
         "ko": "7Hz",
         "en": "7Hz"
       },
-      "priceKrw": 196600,
+      "priceKrw": 197500,
       "status": "proposed",
       "saleStatus": "FOR_SALE",
       "aliUrl": null,
@@ -3433,7 +3497,7 @@
         "ko": "DUNU",
         "en": "DUNU"
       },
-      "priceKrw": 329800,
+      "priceKrw": 331300,
       "status": "proposed",
       "saleStatus": "FOR_SALE",
       "aliUrl": null,
@@ -3472,7 +3536,7 @@
         "ko": "Nothing",
         "en": "Nothing"
       },
-      "priceKrw": 236100,
+      "priceKrw": 237200,
       "status": "proposed",
       "saleStatus": "FOR_SALE",
       "aliUrl": null,
@@ -3502,7 +3566,7 @@
         "ko": "Denon",
         "en": "Denon"
       },
-      "priceKrw": 460400,
+      "priceKrw": 462500,
       "status": "proposed",
       "saleStatus": "FOR_SALE",
       "aliUrl": null,
@@ -3603,7 +3667,8 @@
           "WITHOUT_MIC"
         ],
         "earphoneOverwatchFrMatch": 82.848,
-        "earphoneOverwatchFrTags": "저역 비중 높음",
+        "earphoneOverwatchFrTags": "BASS_HEAVY",
+        "earphoneOverwatchPostAutoeqFrTags": "EQ_BASS_IMPROVED",
         "earphoneOverwatchPostAutoeqScore": 100,
         "earphoneShellMaterial": [
           "POLYMER"
@@ -3678,7 +3743,7 @@
         "ko": "DUNU",
         "en": "DUNU"
       },
-      "priceKrw": 104200,
+      "priceKrw": 104700,
       "status": "proposed",
       "saleStatus": "FOR_SALE",
       "aliUrl": "https://s.click.aliexpress.com/e/_c3ZoswOZ",
@@ -3740,7 +3805,8 @@
           "WITHOUT_MIC"
         ],
         "earphoneOverwatchFrMatch": 90.097,
-        "earphoneOverwatchFrTags": "저역 비중 높음",
+        "earphoneOverwatchFrTags": "BASS_HEAVY",
+        "earphoneOverwatchPostAutoeqFrTags": "EQ_BASS_IMPROVED",
         "earphoneOverwatchPostAutoeqScore": 100,
         "earphoneShellMaterial": [
           "POLYMER"
@@ -3749,7 +3815,8 @@
           "PLUG_35MM"
         ],
         "earphoneValorantFrMatch": 81.328,
-        "earphoneValorantFrTags": "단서 대역 평탄화 주의",
+        "earphoneValorantFrTags": "CUE_BAND_OVERBOOST",
+        "earphoneValorantPostAutoeqFrTags": "EQ_TREBLE_IMPROVED",
         "earphoneValorantPostAutoeqScore": 99.106,
         "earphoneWearType": "OVER_EAR",
         "eyejokerRating": "HIGHLY_RECOMMENDED",
@@ -3796,7 +3863,8 @@
           "PLUG_35MM"
         ],
         "earphoneValorantFrMatch": 85.144,
-        "earphoneValorantFrTags": "단서 대역 대비 약함",
+        "earphoneValorantFrTags": "FOOTSTEP_CONTRAST_CAUTION",
+        "earphoneValorantPostAutoeqFrTags": "EQ_FOOTSTEP_IMPROVED",
         "earphoneValorantPostAutoeqScore": 96.491,
         "earphoneWearType": "OVER_EAR",
         "earphoneWeightG": 5.8,
@@ -3814,7 +3882,7 @@
         "ko": "ARTTI",
         "en": "ARTTI"
       },
-      "priceKrw": 88100,
+      "priceKrw": 88500,
       "status": "proposed",
       "saleStatus": "FOR_SALE",
       "aliUrl": null,
@@ -3909,7 +3977,8 @@
           "WITHOUT_MIC"
         ],
         "earphoneOverwatchFrMatch": 59.839,
-        "earphoneOverwatchFrTags": "저역 마스킹 주의",
+        "earphoneOverwatchFrTags": "BASS_MASKING",
+        "earphoneOverwatchPostAutoeqFrTags": "EQ_BASS_IMPROVED",
         "earphoneOverwatchPostAutoeqScore": 94.24,
         "earphoneShellMaterial": [
           "POLYMER"
@@ -3918,7 +3987,8 @@
           "PLUG_35MM"
         ],
         "earphoneValorantFrMatch": 40.454,
-        "earphoneValorantFrTags": "좌우 밸런스 주의 · 저역 마스킹 주의",
+        "earphoneValorantFrTags": "CHANNEL_IMBALANCE · BASS_MASKING · FOOTSTEP_CONTRAST_EXCESS",
+        "earphoneValorantPostAutoeqFrTags": "EQ_RELIANCE_HIGH · EQ_BASS_IMPROVED · CHANNEL_IMBALANCE",
         "earphoneValorantPostAutoeqScore": 58.386,
         "earphoneWearType": "OVER_EAR",
         "eyejokerRating": "MILD_RECOMMENDATION",
@@ -3935,7 +4005,7 @@
         "ko": "Juzear",
         "en": "Juzear"
       },
-      "priceKrw": 244100,
+      "priceKrw": 245200,
       "status": "testing",
       "saleStatus": "FOR_SALE",
       "aliUrl": null,
@@ -3997,7 +4067,8 @@
           "WITHOUT_MIC"
         ],
         "earphoneOverwatchFrMatch": 81.165,
-        "earphoneOverwatchFrTags": "저역 비중 높음",
+        "earphoneOverwatchFrTags": "BASS_HEAVY",
+        "earphoneOverwatchPostAutoeqFrTags": "EQ_BASS_IMPROVED",
         "earphoneOverwatchPostAutoeqScore": 100,
         "earphoneSensitivityDbSplMw": 109,
         "earphoneShellMaterial": [
@@ -4009,7 +4080,8 @@
           "USB_C_DAC"
         ],
         "earphoneValorantFrMatch": 88.859,
-        "earphoneValorantFrTags": "상단 단서 부족",
+        "earphoneValorantFrTags": "UPPER_CUE_WEAK",
+        "earphoneValorantPostAutoeqFrTags": "EQ_RELIANCE_HIGH",
         "earphoneValorantPostAutoeqScore": 100,
         "earphoneWearType": "OVER_EAR",
         "eyejokerRating": "HIGHLY_RECOMMENDED",
@@ -4049,7 +4121,8 @@
           "WITHOUT_MIC"
         ],
         "earphoneOverwatchFrMatch": 84.736,
-        "earphoneOverwatchFrTags": "저역 비중 높음",
+        "earphoneOverwatchFrTags": "BASS_HEAVY",
+        "earphoneOverwatchPostAutoeqFrTags": "EQ_BASS_IMPROVED",
         "earphoneOverwatchPostAutoeqScore": 100,
         "earphoneSensitivityDbSplMw": 110,
         "earphoneShellMaterial": [
@@ -4075,7 +4148,7 @@
         "ko": "LETSHUOER",
         "en": "LETSHUOER"
       },
-      "priceKrw": 249300,
+      "priceKrw": 250500,
       "status": "proposed",
       "saleStatus": "FOR_SALE",
       "aliUrl": null,
@@ -4113,7 +4186,7 @@
         "ko": "7Hz",
         "en": "7Hz"
       },
-      "priceKrw": 143800,
+      "priceKrw": 144500,
       "status": "proposed",
       "saleStatus": "FOR_SALE",
       "aliUrl": null,
@@ -4171,7 +4244,8 @@
           "WITHOUT_MIC"
         ],
         "earphoneOverwatchFrMatch": 88.92,
-        "earphoneOverwatchFrTags": "저역 비중 높음",
+        "earphoneOverwatchFrTags": "BASS_HEAVY",
+        "earphoneOverwatchPostAutoeqFrTags": "EQ_BASS_IMPROVED",
         "earphoneOverwatchPostAutoeqScore": 100,
         "earphoneSensitivityDbSplMw": 113.5,
         "earphoneShellMaterial": [
@@ -4235,7 +4309,7 @@
         "ko": "7Hz",
         "en": "7Hz"
       },
-      "priceKrw": 77800,
+      "priceKrw": 78200,
       "status": "proposed",
       "saleStatus": "FOR_SALE",
       "aliUrl": "https://s.click.aliexpress.com/e/_c4LqIE6p",
@@ -4330,7 +4404,8 @@
           "WITH_MIC"
         ],
         "earphoneOverwatchFrMatch": 88.888,
-        "earphoneOverwatchFrTags": "저역 비중 높음",
+        "earphoneOverwatchFrTags": "BASS_HEAVY",
+        "earphoneOverwatchPostAutoeqFrTags": "EQ_BASS_IMPROVED",
         "earphoneOverwatchPostAutoeqScore": 100,
         "earphoneSensitivityDbSplMw": 101,
         "earphoneShellMaterial": [
@@ -4416,7 +4491,8 @@
           "WITH_MIC"
         ],
         "earphoneOverwatchFrMatch": 79.532,
-        "earphoneOverwatchFrTags": "저역 마스킹 주의",
+        "earphoneOverwatchFrTags": "BASS_MASKING",
+        "earphoneOverwatchPostAutoeqFrTags": "EQ_BASS_IMPROVED",
         "earphoneOverwatchPostAutoeqScore": 100,
         "earphoneShellMaterial": [
           "METAL"
@@ -4426,7 +4502,8 @@
           "USB_C_DAC"
         ],
         "earphoneValorantFrMatch": 51.295,
-        "earphoneValorantFrTags": "고역 피크 주의 · 단서 대역 평탄화 주의",
+        "earphoneValorantFrTags": "TREBLE_PEAK_HARSH · CUE_BAND_OVERBOOST · FOOTSTEP_CONTRAST_EXCESS",
+        "earphoneValorantPostAutoeqFrTags": "EQ_RELIANCE_HIGH · EQ_TREBLE_IMPROVED",
         "earphoneValorantPostAutoeqScore": 100,
         "earphoneWearType": "OVER_EAR",
         "earphoneWeightG": 13,
@@ -4444,7 +4521,7 @@
         "ko": "NiceHCK",
         "en": "NiceHCK"
       },
-      "priceKrw": 38200,
+      "priceKrw": 38400,
       "status": "arrived",
       "saleStatus": "FOR_SALE",
       "aliUrl": null,
@@ -4481,7 +4558,7 @@
         "ko": "beyerdynamic",
         "en": "beyerdynamic"
       },
-      "priceKrw": 197900,
+      "priceKrw": 198800,
       "status": "proposed",
       "saleStatus": "FOR_SALE",
       "aliUrl": null,
@@ -4542,7 +4619,8 @@
           "WITH_MIC"
         ],
         "earphoneOverwatchFrMatch": 84.468,
-        "earphoneOverwatchFrTags": "저역 비중 높음",
+        "earphoneOverwatchFrTags": "BASS_HEAVY",
+        "earphoneOverwatchPostAutoeqFrTags": "EQ_BASS_IMPROVED",
         "earphoneOverwatchPostAutoeqScore": 100,
         "earphoneShellMaterial": [
           "POLYMER"
@@ -4551,6 +4629,7 @@
           "PLUG_35MM"
         ],
         "earphoneValorantFrMatch": 86.153,
+        "earphoneValorantPostAutoeqFrTags": "EQ_RELIANCE_HIGH",
         "earphoneValorantPostAutoeqScore": 97.137,
         "earphoneWearType": "OVER_EAR",
         "eyejokerRating": "RECOMMENDED",
@@ -4567,7 +4646,7 @@
         "ko": "심갓",
         "en": "SIMGOT"
       },
-      "priceKrw": 288900,
+      "priceKrw": 290200,
       "status": "proposed",
       "saleStatus": "FOR_SALE",
       "aliUrl": "https://s.click.aliexpress.com/e/_c36hJqbF",
@@ -4627,7 +4706,8 @@
           "WITHOUT_MIC"
         ],
         "earphoneOverwatchFrMatch": 74.451,
-        "earphoneOverwatchFrTags": "저역 마스킹 주의",
+        "earphoneOverwatchFrTags": "BASS_MASKING",
+        "earphoneOverwatchPostAutoeqFrTags": "EQ_BASS_IMPROVED",
         "earphoneOverwatchPostAutoeqScore": 100,
         "earphoneSensitivityDbSplMw": 106,
         "earphoneShellMaterial": [
@@ -4637,7 +4717,8 @@
           "PLUG_35MM"
         ],
         "earphoneValorantFrMatch": 39.8,
-        "earphoneValorantFrTags": "고역 피크 주의 · 단서 대역 평탄화 주의",
+        "earphoneValorantFrTags": "TREBLE_PEAK_HARSH · CUE_BAND_OVERBOOST · UPPER_TREBLE_DROP",
+        "earphoneValorantPostAutoeqFrTags": "HIGH_AIR_IMBALANCE · CUE_BAND_OVERBOOST · TREBLE_PEAK_HARSH",
         "earphoneValorantPostAutoeqScore": 68.948,
         "earphoneWearType": "OVER_EAR",
         "eyejokerRating": "MILD_RECOMMENDATION",
@@ -4678,7 +4759,8 @@
           "WITHOUT_MIC"
         ],
         "earphoneOverwatchFrMatch": 76.363,
-        "earphoneOverwatchFrTags": "저역 마스킹 주의",
+        "earphoneOverwatchFrTags": "BASS_MASKING",
+        "earphoneOverwatchPostAutoeqFrTags": "EQ_BASS_IMPROVED",
         "earphoneOverwatchPostAutoeqScore": 91.536,
         "earphoneShellMaterial": [
           "METAL"
@@ -4687,7 +4769,8 @@
           "PLUG_35MM"
         ],
         "earphoneValorantFrMatch": 64.282,
-        "earphoneValorantFrTags": "좌우 밸런스 주의",
+        "earphoneValorantFrTags": "CHANNEL_IMBALANCE",
+        "earphoneValorantPostAutoeqFrTags": "CHANNEL_IMBALANCE",
         "earphoneValorantPostAutoeqScore": 77.97,
         "earphoneWearType": "OVER_EAR",
         "eyejokerRating": "MILD_RECOMMENDATION",
@@ -4775,7 +4858,8 @@
           "WITHOUT_MIC"
         ],
         "earphoneOverwatchFrMatch": 75.07,
-        "earphoneOverwatchFrTags": "저역 마스킹 주의",
+        "earphoneOverwatchFrTags": "BASS_MASKING",
+        "earphoneOverwatchPostAutoeqFrTags": "EQ_BASS_IMPROVED",
         "earphoneOverwatchPostAutoeqScore": 100,
         "earphoneShellMaterial": [
           "POLYMER"
@@ -4825,7 +4909,8 @@
         ],
         "earphoneNozzleDiameterMm": 5,
         "earphoneOverwatchFrMatch": 80.589,
-        "earphoneOverwatchFrTags": "저역 비중 높음",
+        "earphoneOverwatchFrTags": "BASS_HEAVY",
+        "earphoneOverwatchPostAutoeqFrTags": "EQ_BASS_IMPROVED",
         "earphoneOverwatchPostAutoeqScore": 100,
         "earphoneShellMaterial": [
           "METAL"
@@ -4836,7 +4921,8 @@
           "PLUG_25MM"
         ],
         "earphoneValorantFrMatch": 82.956,
-        "earphoneValorantFrTags": "초고역 강조 주의",
+        "earphoneValorantFrTags": "ULTRA_TREBLE_HARSH",
+        "earphoneValorantPostAutoeqFrTags": "EQ_TREBLE_IMPROVED",
         "earphoneValorantPostAutoeqScore": 93.675,
         "earphoneWearType": "OVER_EAR",
         "earphoneWeightG": 5,
@@ -4854,7 +4940,7 @@
         "ko": "앤커",
         "en": "ANKER"
       },
-      "priceKrw": 131900,
+      "priceKrw": 132500,
       "status": "proposed",
       "saleStatus": "FOR_SALE",
       "aliUrl": null,
@@ -4916,7 +5002,7 @@
         "ko": "키위이어스",
         "en": "KiwiEars"
       },
-      "priceKrw": 354900,
+      "priceKrw": 356500,
       "status": "proposed",
       "saleStatus": "FOR_SALE",
       "aliUrl": null,
@@ -4954,7 +5040,7 @@
         "ko": "KZ",
         "en": "KZ"
       },
-      "priceKrw": 22400,
+      "priceKrw": 22500,
       "status": "reviewed",
       "saleStatus": "FOR_SALE",
       "aliUrl": "https://s.click.aliexpress.com/e/_c2IIgPF9",
@@ -4976,7 +5062,8 @@
           "WITH_MIC"
         ],
         "earphoneOverwatchFrMatch": 71.761,
-        "earphoneOverwatchFrTags": "저역 마스킹 주의",
+        "earphoneOverwatchFrTags": "BASS_MASKING",
+        "earphoneOverwatchPostAutoeqFrTags": "EQ_BASS_IMPROVED",
         "earphoneOverwatchPostAutoeqScore": 99.141,
         "earphoneShellMaterial": [
           "POLYMER"
@@ -4986,7 +5073,8 @@
           "USB_C_DAC"
         ],
         "earphoneValorantFrMatch": 57.472,
-        "earphoneValorantFrTags": "단서 대역 대비 약함",
+        "earphoneValorantFrTags": "FOOTSTEP_CONTRAST_CAUTION",
+        "earphoneValorantPostAutoeqFrTags": "EQ_FOOTSTEP_IMPROVED",
         "earphoneValorantPostAutoeqScore": 86.314,
         "earphoneWearType": "OVER_EAR",
         "eyejokerRating": "RECOMMENDED",
@@ -5027,7 +5115,8 @@
           "WITHOUT_MIC"
         ],
         "earphoneOverwatchFrMatch": 87.988,
-        "earphoneOverwatchFrTags": "저역 비중 높음",
+        "earphoneOverwatchFrTags": "BASS_HEAVY",
+        "earphoneOverwatchPostAutoeqFrTags": "EQ_BASS_IMPROVED",
         "earphoneOverwatchPostAutoeqScore": 100,
         "earphoneShellMaterial": [
           "POLYMER"
@@ -5036,7 +5125,8 @@
           "PLUG_35MM"
         ],
         "earphoneValorantFrMatch": 48.301,
-        "earphoneValorantFrTags": "고역 피크 주의 · 단서 대역 평탄화 주의",
+        "earphoneValorantFrTags": "TREBLE_PEAK_HARSH · CUE_BAND_OVERBOOST",
+        "earphoneValorantPostAutoeqFrTags": "EQ_TREBLE_IMPROVED",
         "earphoneValorantPostAutoeqScore": 94.411,
         "earphoneWearType": "UNDER_EAR",
         "eyejokerRating": "MILD_RECOMMENDATION",
@@ -5091,7 +5181,7 @@
         "ko": "FATfreq",
         "en": "FATfreq"
       },
-      "priceKrw": 315300,
+      "priceKrw": 316800,
       "status": "proposed",
       "saleStatus": "FOR_SALE",
       "aliUrl": null,
@@ -5188,7 +5278,8 @@
           "WITHOUT_MIC"
         ],
         "earphoneOverwatchFrMatch": 78.697,
-        "earphoneOverwatchFrTags": "저역 비중 높음",
+        "earphoneOverwatchFrTags": "BASS_HEAVY",
+        "earphoneOverwatchPostAutoeqFrTags": "EQ_BASS_IMPROVED",
         "earphoneOverwatchPostAutoeqScore": 100,
         "earphoneSensitivityDbSplMw": 106,
         "earphoneShellMaterial": [
@@ -5198,7 +5289,8 @@
           "PLUG_35MM"
         ],
         "earphoneValorantFrMatch": 49.836,
-        "earphoneValorantFrTags": "초고역 강조 주의 · 단서 대역 대비 약함",
+        "earphoneValorantFrTags": "ULTRA_TREBLE_HARSH · FOOTSTEP_CONTRAST_CAUTION · FOOTSTEP_CUE_WEAK",
+        "earphoneValorantPostAutoeqFrTags": "FOOTSTEP_CONTRAST_CAUTION · EQ_TREBLE_IMPROVED",
         "earphoneValorantPostAutoeqScore": 81.065,
         "earphoneWearType": "OVER_EAR",
         "earphoneWeightG": 4,
@@ -5238,7 +5330,8 @@
           "WITHOUT_MIC"
         ],
         "earphoneOverwatchFrMatch": 90.511,
-        "earphoneOverwatchFrTags": "저역 비중 높음",
+        "earphoneOverwatchFrTags": "BASS_HEAVY",
+        "earphoneOverwatchPostAutoeqFrTags": "EQ_BASS_IMPROVED",
         "earphoneOverwatchPostAutoeqScore": 100,
         "earphoneSensitivityDbSplMw": 103,
         "earphoneShellMaterial": [
@@ -5248,7 +5341,8 @@
           "PLUG_35MM"
         ],
         "earphoneValorantFrMatch": 80,
-        "earphoneValorantFrTags": "상단 단서 부족 · 발소리 대역 약함",
+        "earphoneValorantFrTags": "UPPER_CUE_WEAK · FOOTSTEP_CUE_WEAK",
+        "earphoneValorantPostAutoeqFrTags": "EQ_RELIANCE_HIGH · EQ_FOOTSTEP_IMPROVED",
         "earphoneValorantPostAutoeqScore": 87.212,
         "earphoneWearType": "OVER_EAR",
         "earphoneWeightG": 4.2,
@@ -5278,10 +5372,12 @@
         "earphoneFrSignature": "차분형",
         "earphoneFrTrebleRisk": "낮음",
         "earphoneOverwatchFrMatch": 30.998,
-        "earphoneOverwatchFrTags": "저중역 비중 높음 · 단서 대역 약함 · 좌우 밸런스 주의",
+        "earphoneOverwatchFrTags": "DARK_CUES_WEAK · CHANNEL_IMBALANCE · LOW_MID_HEAVY",
+        "earphoneOverwatchPostAutoeqFrTags": "DARK_CUES_WEAK · CHANNEL_IMBALANCE · EQ_BASS_IMPROVED",
         "earphoneOverwatchPostAutoeqScore": 57.337,
         "earphoneValorantFrMatch": 19.436,
-        "earphoneValorantFrTags": "상단 대역 급감 주의 · 단서 대역 대비 약함",
+        "earphoneValorantFrTags": "UPPER_TREBLE_DROP · FOOTSTEP_CONTRAST_EXCESS · FOOTSTEP_CUE_WEAK · CHANNEL_IMBALANCE",
+        "earphoneValorantPostAutoeqFrTags": "EQ_RELIANCE_HIGH · UPPER_TREBLE_DROP · FOOTSTEP_CONTRAST_EXCESS · FOOTSTEP_CUE_WEAK · CHANNEL_IMBALANCE",
         "earphoneValorantPostAutoeqScore": 21.915,
         "overallRatingEarphone": "TIER_4",
         "publicReleaseAt": "2026-07-21T15:00:00.000Z"
@@ -5318,7 +5414,8 @@
           "WITHOUT_MIC"
         ],
         "earphoneOverwatchFrMatch": 89.748,
-        "earphoneOverwatchFrTags": "저역 비중 높음",
+        "earphoneOverwatchFrTags": "BASS_HEAVY",
+        "earphoneOverwatchPostAutoeqFrTags": "EQ_BASS_IMPROVED",
         "earphoneOverwatchPostAutoeqScore": 100,
         "earphoneShellMaterial": [
           "POLYMER"
@@ -5327,7 +5424,8 @@
           "PLUG_35MM"
         ],
         "earphoneValorantFrMatch": 59.634,
-        "earphoneValorantFrTags": "단서 대역 대비 약함",
+        "earphoneValorantFrTags": "FOOTSTEP_CONTRAST_CAUTION",
+        "earphoneValorantPostAutoeqFrTags": "FOOTSTEP_CONTRAST_CAUTION",
         "earphoneValorantPostAutoeqScore": 73.983,
         "earphoneWearType": "OVER_EAR",
         "eyejokerRating": "RECOMMENDED",
@@ -5344,7 +5442,7 @@
         "ko": "수월우",
         "en": "Moondrop"
       },
-      "priceKrw": 143800,
+      "priceKrw": 144500,
       "status": "proposed",
       "saleStatus": "FOR_SALE",
       "aliUrl": null,
@@ -5380,7 +5478,7 @@
         "ko": "KZ",
         "en": "KZ"
       },
-      "priceKrw": 23700,
+      "priceKrw": 23800,
       "status": "reviewed",
       "saleStatus": "FOR_SALE",
       "aliUrl": "https://s.click.aliexpress.com/e/_c3I96SuP",
@@ -5403,7 +5501,8 @@
           "WITHOUT_MIC"
         ],
         "earphoneOverwatchFrMatch": 80.288,
-        "earphoneOverwatchFrTags": "저역 비중 높음",
+        "earphoneOverwatchFrTags": "BASS_HEAVY",
+        "earphoneOverwatchPostAutoeqFrTags": "EQ_BASS_IMPROVED",
         "earphoneOverwatchPostAutoeqScore": 100,
         "earphoneSensitivityDbSplMw": 107,
         "earphoneShellMaterial": [
@@ -5453,7 +5552,8 @@
           "WITHOUT_MIC"
         ],
         "earphoneOverwatchFrMatch": 83.703,
-        "earphoneOverwatchFrTags": "저역 비중 높음",
+        "earphoneOverwatchFrTags": "BASS_HEAVY",
+        "earphoneOverwatchPostAutoeqFrTags": "EQ_BASS_IMPROVED",
         "earphoneOverwatchPostAutoeqScore": 97.7,
         "earphoneShellMaterial": [
           "POLYMER"
@@ -5462,7 +5562,8 @@
           "PLUG_35MM"
         ],
         "earphoneValorantFrMatch": 68.409,
-        "earphoneValorantFrTags": "초고역 강조 주의 · 좌우 밸런스 주의",
+        "earphoneValorantFrTags": "ULTRA_TREBLE_HARSH · CHANNEL_IMBALANCE",
+        "earphoneValorantPostAutoeqFrTags": "EQ_TREBLE_IMPROVED · FOOTSTEP_CONTRAST_CAUTION · CHANNEL_IMBALANCE",
         "earphoneValorantPostAutoeqScore": 79.582,
         "earphoneWearType": "OVER_EAR",
         "earphoneWeightG": 4,
@@ -5506,7 +5607,8 @@
         "earphoneNozzleDiameterMaxMm": 5.94,
         "earphoneNozzleDiameterMm": 4.84,
         "earphoneOverwatchFrMatch": 80.091,
-        "earphoneOverwatchFrTags": "저역 비중 높음",
+        "earphoneOverwatchFrTags": "BASS_HEAVY",
+        "earphoneOverwatchPostAutoeqFrTags": "EQ_BASS_IMPROVED",
         "earphoneOverwatchPostAutoeqScore": 100,
         "earphoneShellMaterial": [
           "METAL"
@@ -5532,7 +5634,7 @@
         "ko": "ZiiGaat",
         "en": "ZiiGaat"
       },
-      "priceKrw": 328500,
+      "priceKrw": 330000,
       "status": "proposed",
       "saleStatus": "FOR_SALE",
       "aliUrl": "https://s.click.aliexpress.com/e/_c3ShBeRd",
@@ -5605,7 +5707,7 @@
         "ko": "FIIO",
         "en": "FIIO"
       },
-      "priceKrw": 26400,
+      "priceKrw": 26500,
       "status": "proposed",
       "saleStatus": "DISCONTINUED",
       "aliUrl": null,
@@ -5642,7 +5744,7 @@
         "ko": "DUNU",
         "en": "DUNU"
       },
-      "priceKrw": 157000,
+      "priceKrw": 157700,
       "status": "proposed",
       "saleStatus": "FOR_SALE",
       "aliUrl": "https://s.click.aliexpress.com/e/_c3rP36nj",
@@ -5680,7 +5782,7 @@
         "ko": "Juzear",
         "en": "Juzear"
       },
-      "priceKrw": 72500,
+      "priceKrw": 72900,
       "status": "testing",
       "saleStatus": "FOR_SALE",
       "aliUrl": null,
@@ -5742,7 +5844,8 @@
           "WITH_MIC"
         ],
         "earphoneOverwatchFrMatch": 72.838,
-        "earphoneOverwatchFrTags": "저역 마스킹 주의",
+        "earphoneOverwatchFrTags": "BASS_MASKING",
+        "earphoneOverwatchPostAutoeqFrTags": "EQ_BASS_IMPROVED",
         "earphoneOverwatchPostAutoeqScore": 100,
         "earphoneSensitivityDbSplMw": 97,
         "earphoneShellMaterial": [
@@ -5752,7 +5855,8 @@
           "PLUG_35MM"
         ],
         "earphoneValorantFrMatch": 32.571,
-        "earphoneValorantFrTags": "상단 대역 급감 주의 · 고역 피크 주의",
+        "earphoneValorantFrTags": "UPPER_TREBLE_DROP · TREBLE_PEAK_HARSH · CUE_BAND_OVERBOOST",
+        "earphoneValorantPostAutoeqFrTags": "EQ_RELIANCE_HIGH · UPPER_TREBLE_DROP · EQ_TREBLE_IMPROVED",
         "earphoneValorantPostAutoeqScore": 87.414,
         "earphoneWearType": "UNDER_EAR",
         "eyejokerRating": "MILD_RECOMMENDATION",
@@ -5894,7 +5998,7 @@
         "ko": "스틸시리즈",
         "en": "Steelseries"
       },
-      "priceKrw": 211100,
+      "priceKrw": 212000,
       "status": "reviewed",
       "saleStatus": "FOR_SALE",
       "aliUrl": null,
@@ -5911,10 +6015,12 @@
           "WITH_MIC"
         ],
         "earphoneOverwatchFrMatch": 77.261,
-        "earphoneOverwatchFrTags": "좌우 밸런스 주의",
+        "earphoneOverwatchFrTags": "CHANNEL_IMBALANCE",
+        "earphoneOverwatchPostAutoeqFrTags": "CHANNEL_IMBALANCE",
         "earphoneOverwatchPostAutoeqScore": 78.386,
         "earphoneValorantFrMatch": 52.331,
-        "earphoneValorantFrTags": "좌우 밸런스 주의 · 발소리 대역 약함",
+        "earphoneValorantFrTags": "CHANNEL_IMBALANCE · FOOTSTEP_CUE_WEAK",
+        "earphoneValorantPostAutoeqFrTags": "EQ_RELIANCE_HIGH · CHANNEL_IMBALANCE · EQ_FOOTSTEP_IMPROVED",
         "earphoneValorantPostAutoeqScore": 54.864,
         "earphoneWearType": "UNDER_EAR",
         "earphoneWeightG": 5.3,
@@ -5932,7 +6038,7 @@
         "ko": "ZiiGaat",
         "en": "ZiiGaat"
       },
-      "priceKrw": 236100,
+      "priceKrw": 237200,
       "status": "proposed",
       "saleStatus": "FOR_SALE",
       "aliUrl": "https://s.click.aliexpress.com/e/_c2yUzClt",
@@ -5968,7 +6074,7 @@
         "ko": "TINHIFI",
         "en": "TINHIFI"
       },
-      "priceKrw": 18300,
+      "priceKrw": 18400,
       "status": "testing",
       "saleStatus": "FOR_SALE",
       "aliUrl": "https://s.click.aliexpress.com/e/_c40yePRV",
@@ -6080,7 +6186,8 @@
           "WITHOUT_MIC"
         ],
         "earphoneOverwatchFrMatch": 85.373,
-        "earphoneOverwatchFrTags": "저역 비중 높음",
+        "earphoneOverwatchFrTags": "BASS_HEAVY",
+        "earphoneOverwatchPostAutoeqFrTags": "EQ_BASS_IMPROVED",
         "earphoneOverwatchPostAutoeqScore": 100,
         "earphoneShellMaterial": [
           "POLYMER"
@@ -6089,7 +6196,8 @@
           "PLUG_35MM"
         ],
         "earphoneValorantFrMatch": 82.712,
-        "earphoneValorantFrTags": "초고역 강조 주의",
+        "earphoneValorantFrTags": "ULTRA_TREBLE_HARSH",
+        "earphoneValorantPostAutoeqFrTags": "EQ_TREBLE_IMPROVED",
         "earphoneValorantPostAutoeqScore": 91.486,
         "earphoneWearType": "OVER_EAR",
         "eyejokerRating": "MILD_RECOMMENDATION",
@@ -6137,7 +6245,8 @@
           "USB_C_DAC"
         ],
         "earphoneValorantFrMatch": 47.065,
-        "earphoneValorantFrTags": "상단 대역 급감 주의 · 단서 대역 평탄화 주의",
+        "earphoneValorantFrTags": "UPPER_TREBLE_DROP · CUE_BAND_OVERBOOST · TREBLE_PEAK_HARSH · FOOTSTEP_CONTRAST_EXCESS",
+        "earphoneValorantPostAutoeqFrTags": "EQ_RELIANCE_HIGH · UPPER_TREBLE_DROP · CUE_BAND_OVERBOOST · TREBLE_PEAK_HARSH",
         "earphoneValorantPostAutoeqScore": 67.593,
         "earphoneWearType": "OVER_EAR",
         "eyejokerRating": "MILD_RECOMMENDATION",
@@ -6214,7 +6323,8 @@
           "WITHOUT_MIC"
         ],
         "earphoneOverwatchFrMatch": 83.821,
-        "earphoneOverwatchFrTags": "저역 비중 높음",
+        "earphoneOverwatchFrTags": "BASS_HEAVY",
+        "earphoneOverwatchPostAutoeqFrTags": "EQ_BASS_IMPROVED",
         "earphoneOverwatchPostAutoeqScore": 100,
         "earphoneShellMaterial": [
           "POLYMER"
@@ -6223,7 +6333,8 @@
           "PLUG_35MM"
         ],
         "earphoneValorantFrMatch": 76.3,
-        "earphoneValorantFrTags": "상단 대역 급감 주의",
+        "earphoneValorantFrTags": "UPPER_TREBLE_DROP",
+        "earphoneValorantPostAutoeqFrTags": "EQ_RELIANCE_HIGH · UPPER_TREBLE_DROP",
         "earphoneValorantPostAutoeqScore": 84.572,
         "earphoneWearType": "OVER_EAR",
         "eyejokerRating": "NO_RECOMMENDATION",
@@ -6240,7 +6351,7 @@
         "ko": "젠하이저",
         "en": "Sennheiser"
       },
-      "priceKrw": 395700,
+      "priceKrw": 397500,
       "status": "proposed",
       "saleStatus": "FOR_SALE",
       "aliUrl": null,
@@ -6331,7 +6442,8 @@
           "WITHOUT_MIC"
         ],
         "earphoneOverwatchFrMatch": 93.177,
-        "earphoneOverwatchFrTags": "저역 비중 높음",
+        "earphoneOverwatchFrTags": "BASS_HEAVY",
+        "earphoneOverwatchPostAutoeqFrTags": "EQ_BASS_IMPROVED",
         "earphoneOverwatchPostAutoeqScore": 100,
         "earphoneShellMaterial": [
           "METAL"
@@ -6341,7 +6453,8 @@
           "USB_C_DAC"
         ],
         "earphoneValorantFrMatch": 74.656,
-        "earphoneValorantFrTags": "상단 대역 급감 주의",
+        "earphoneValorantFrTags": "UPPER_TREBLE_DROP",
+        "earphoneValorantPostAutoeqFrTags": "UPPER_TREBLE_DROP",
         "earphoneValorantPostAutoeqScore": 89.05,
         "earphoneWearType": "OVER_EAR",
         "eyejokerRating": "MILD_RECOMMENDATION",
@@ -6380,7 +6493,8 @@
           "WITHOUT_MIC"
         ],
         "earphoneOverwatchFrMatch": 45.419,
-        "earphoneOverwatchFrTags": "저역 마스킹 주의",
+        "earphoneOverwatchFrTags": "BASS_MASKING",
+        "earphoneOverwatchPostAutoeqFrTags": "EQ_BASS_IMPROVED",
         "earphoneOverwatchPostAutoeqScore": 100,
         "earphoneSensitivityDbSplMw": 95,
         "earphoneShellMaterial": [
@@ -6390,7 +6504,8 @@
           "PLUG_35MM"
         ],
         "earphoneValorantFrMatch": 51.891,
-        "earphoneValorantFrTags": "상단 대역 급감 주의 · 저역 마스킹 주의",
+        "earphoneValorantFrTags": "UPPER_TREBLE_DROP · BASS_MASKING",
+        "earphoneValorantPostAutoeqFrTags": "EQ_RELIANCE_HIGH · UPPER_TREBLE_DROP · EQ_BASS_IMPROVED",
         "earphoneValorantPostAutoeqScore": 69.398,
         "earphoneWearType": "OVER_EAR",
         "eyejokerRating": "NO_RECOMMENDATION",
@@ -6407,7 +6522,7 @@
         "ko": "Final Audio",
         "en": "Final Audio"
       },
-      "priceKrw": 16200,
+      "priceKrw": 16300,
       "status": "testing",
       "saleStatus": "FOR_SALE",
       "aliUrl": null,
@@ -6480,7 +6595,7 @@
         "ko": "삼성전자",
         "en": "Samsung"
       },
-      "priceKrw": 329800,
+      "priceKrw": 331300,
       "status": "arrived",
       "saleStatus": "FOR_SALE",
       "aliUrl": null,
@@ -6541,7 +6656,8 @@
           "PLUG_44MM"
         ],
         "earphoneValorantFrMatch": 79.748,
-        "earphoneValorantFrTags": "초고역 강조 주의 · 단서 대역 대비 약함",
+        "earphoneValorantFrTags": "ULTRA_TREBLE_HARSH · FOOTSTEP_CONTRAST_CAUTION",
+        "earphoneValorantPostAutoeqFrTags": "EQ_TREBLE_IMPROVED · EQ_FOOTSTEP_IMPROVED",
         "earphoneValorantPostAutoeqScore": 93.309,
         "earphoneWearType": "OVER_EAR",
         "eyejokerRating": "RECOMMENDED",
@@ -6558,7 +6674,7 @@
         "ko": "TRZK",
         "en": "TRZK"
       },
-      "priceKrw": 72600,
+      "priceKrw": 72900,
       "status": "proposed",
       "saleStatus": "FOR_SALE",
       "aliUrl": null,
@@ -6652,7 +6768,7 @@
         "ko": "TINHIFI",
         "en": "TINHIFI"
       },
-      "priceKrw": 64600,
+      "priceKrw": 64900,
       "status": "proposed",
       "saleStatus": "FOR_SALE",
       "aliUrl": null,
@@ -6689,7 +6805,7 @@
         "ko": "TANCHJIM",
         "en": "TANCHJIM"
       },
-      "priceKrw": 369400,
+      "priceKrw": 371100,
       "status": "proposed",
       "saleStatus": "FOR_SALE",
       "aliUrl": null,
@@ -6752,7 +6868,8 @@
         "earphoneNozzleDiameterMaxMm": 5.75,
         "earphoneNozzleDiameterMm": 5.66,
         "earphoneOverwatchFrMatch": 90.239,
-        "earphoneOverwatchFrTags": "저역 비중 높음",
+        "earphoneOverwatchFrTags": "BASS_HEAVY",
+        "earphoneOverwatchPostAutoeqFrTags": "EQ_BASS_IMPROVED",
         "earphoneOverwatchPostAutoeqScore": 100,
         "earphoneShellMaterial": [
           "POLYMER"
@@ -6761,7 +6878,8 @@
           "PLUG_35MM"
         ],
         "earphoneValorantFrMatch": 78.832,
-        "earphoneValorantFrTags": "초고역 강조 주의 · 단서 대역 평탄화 주의",
+        "earphoneValorantFrTags": "ULTRA_TREBLE_HARSH · CUE_BAND_OVERBOOST",
+        "earphoneValorantPostAutoeqFrTags": "EQ_TREBLE_IMPROVED",
         "earphoneValorantPostAutoeqScore": 96.202,
         "earphoneWearType": "OVER_EAR",
         "earphoneWeightG": 5.7,
@@ -6779,7 +6897,7 @@
         "ko": "Kefine",
         "en": "Kefine"
       },
-      "priceKrw": 64600,
+      "priceKrw": 64900,
       "status": "proposed",
       "saleStatus": "FOR_SALE",
       "aliUrl": "https://s.click.aliexpress.com/e/_c391aA0P",
@@ -6857,7 +6975,7 @@
         "ko": "탕주",
         "en": "TANGZU"
       },
-      "priceKrw": 262500,
+      "priceKrw": 263700,
       "status": "proposed",
       "saleStatus": "FOR_SALE",
       "aliUrl": null,
@@ -6918,7 +7036,8 @@
           "WITH_MIC"
         ],
         "earphoneOverwatchFrMatch": 80.813,
-        "earphoneOverwatchFrTags": "저역 비중 높음",
+        "earphoneOverwatchFrTags": "BASS_HEAVY",
+        "earphoneOverwatchPostAutoeqFrTags": "EQ_BASS_IMPROVED",
         "earphoneOverwatchPostAutoeqScore": 100,
         "earphoneShellMaterial": [
           "METAL"
@@ -6927,6 +7046,7 @@
           "PLUG_35MM"
         ],
         "earphoneValorantFrMatch": 80.771,
+        "earphoneValorantPostAutoeqFrTags": "EQ_RELIANCE_HIGH",
         "earphoneValorantPostAutoeqScore": 93.42,
         "earphoneWearType": "OVER_EAR",
         "eyejokerRating": "MILD_RECOMMENDATION",
@@ -6943,7 +7063,7 @@
         "ko": "Bowers & Wilkins",
         "en": "Bowers & Wilkins"
       },
-      "priceKrw": 526400,
+      "priceKrw": 528800,
       "status": "proposed",
       "saleStatus": "FOR_SALE",
       "aliUrl": null,
@@ -6972,7 +7092,7 @@
         "ko": "GK",
         "en": "GK"
       },
-      "priceKrw": 26300,
+      "priceKrw": 26400,
       "status": "reviewed",
       "saleStatus": "FOR_SALE",
       "aliUrl": "https://s.click.aliexpress.com/e/_c3vZxT0f",
@@ -6994,7 +7114,8 @@
           "WITHOUT_MIC"
         ],
         "earphoneOverwatchFrMatch": 81.916,
-        "earphoneOverwatchFrTags": "저역 비중 높음",
+        "earphoneOverwatchFrTags": "BASS_HEAVY",
+        "earphoneOverwatchPostAutoeqFrTags": "EQ_BASS_IMPROVED",
         "earphoneOverwatchPostAutoeqScore": 100,
         "earphoneShellMaterial": [
           "POLYMER"
@@ -7004,6 +7125,7 @@
           "USB_C_DAC"
         ],
         "earphoneValorantFrMatch": 89.537,
+        "earphoneValorantPostAutoeqFrTags": "FOOTSTEP_CONTRAST_CAUTION",
         "earphoneValorantPostAutoeqScore": 90.339,
         "earphoneWearType": "OVER_EAR",
         "eyejokerRating": "RECOMMENDED",
@@ -7056,7 +7178,7 @@
         "ko": "트루스이어",
         "en": "TRUTHEAR"
       },
-      "priceKrw": 118700,
+      "priceKrw": 119300,
       "status": "proposed",
       "saleStatus": "FOR_SALE",
       "aliUrl": null,
@@ -7112,13 +7234,15 @@
           "WITH_MIC"
         ],
         "earphoneOverwatchFrMatch": 59.802,
-        "earphoneOverwatchFrTags": "저역 마스킹 주의",
+        "earphoneOverwatchFrTags": "BASS_MASKING",
+        "earphoneOverwatchPostAutoeqFrTags": "EQ_BASS_IMPROVED",
         "earphoneOverwatchPostAutoeqScore": 100,
         "earphoneSourceConnector": [
           "PLUG_35MM"
         ],
         "earphoneValorantFrMatch": 13.798,
-        "earphoneValorantFrTags": "상단 대역 급감 주의 · 저역 마스킹 주의",
+        "earphoneValorantFrTags": "UPPER_TREBLE_DROP · BASS_MASKING · TREBLE_PEAK_HARSH · CUE_BAND_OVERBOOST",
+        "earphoneValorantPostAutoeqFrTags": "EQ_RELIANCE_HIGH · UPPER_TREBLE_DROP · EQ_BASS_IMPROVED · EQ_TREBLE_IMPROVED",
         "earphoneValorantPostAutoeqScore": 76.849,
         "earphoneWearType": "UNDER_EAR",
         "eyejokerRating": "NO_RECOMMENDATION",
@@ -7135,7 +7259,7 @@
         "ko": "7Hz",
         "en": "7Hz"
       },
-      "priceKrw": 302100,
+      "priceKrw": 303500,
       "status": "testing",
       "saleStatus": "FOR_SALE",
       "aliUrl": null,
@@ -7165,6 +7289,22 @@
         "earphoneWeightG": 5
       },
       "firstSeenAt": null,
+      "testedAt": null
+    },
+    {
+      "id": "6c4780b0-609f-4097-b4af-d98c025573df",
+      "name": "S6000",
+      "manufacturer": {
+        "ko": "Final Audio",
+        "en": "Final Audio"
+      },
+      "priceKrw": 840000,
+      "status": "proposed",
+      "saleStatus": "FOR_SALE",
+      "aliUrl": null,
+      "image": null,
+      "values": {},
+      "firstSeenAt": "2026-12-15T06:03:02.953Z",
       "testedAt": null
     },
     {
@@ -7242,7 +7382,7 @@
         "ko": "Kefine",
         "en": "Kefine"
       },
-      "priceKrw": 98900,
+      "priceKrw": 99400,
       "status": "proposed",
       "saleStatus": "FOR_SALE",
       "aliUrl": null,
@@ -7279,7 +7419,7 @@
         "ko": "EPZ",
         "en": "EPZ"
       },
-      "priceKrw": 39000,
+      "priceKrw": 39100,
       "status": "reviewed",
       "saleStatus": "FOR_SALE",
       "aliUrl": "https://s.click.aliexpress.com/e/_c4MlJtl3",
@@ -7434,7 +7574,7 @@
         "ko": "Kefine",
         "en": "Kefine"
       },
-      "priceKrw": 71200,
+      "priceKrw": 71600,
       "status": "reviewed",
       "saleStatus": "FOR_SALE",
       "aliUrl": "https://s.click.aliexpress.com/e/_c3UkTXPF",
@@ -7457,7 +7597,8 @@
           "WITHOUT_MIC"
         ],
         "earphoneOverwatchFrMatch": 90.768,
-        "earphoneOverwatchFrTags": "저역 비중 높음",
+        "earphoneOverwatchFrTags": "BASS_HEAVY",
+        "earphoneOverwatchPostAutoeqFrTags": "EQ_BASS_IMPROVED",
         "earphoneOverwatchPostAutoeqScore": 100,
         "earphoneShellMaterial": [
           "METAL"
@@ -7468,7 +7609,8 @@
           "USB_C_DAC"
         ],
         "earphoneValorantFrMatch": 71.438,
-        "earphoneValorantFrTags": "상단 대역 급감 주의 · 단서 대역 대비 약함",
+        "earphoneValorantFrTags": "UPPER_TREBLE_DROP · FOOTSTEP_CONTRAST_CAUTION",
+        "earphoneValorantPostAutoeqFrTags": "UPPER_TREBLE_DROP · EQ_FOOTSTEP_IMPROVED",
         "earphoneValorantPostAutoeqScore": 82.122,
         "earphoneWearType": "OVER_EAR",
         "earphoneWeightG": 10,
@@ -7508,7 +7650,8 @@
           "WITHOUT_MIC"
         ],
         "earphoneOverwatchFrMatch": 76.957,
-        "earphoneOverwatchFrTags": "저역 비중 높음 · 좌우 밸런스 주의",
+        "earphoneOverwatchFrTags": "CHANNEL_IMBALANCE · BASS_HEAVY",
+        "earphoneOverwatchPostAutoeqFrTags": "CHANNEL_IMBALANCE · EQ_BASS_IMPROVED",
         "earphoneOverwatchPostAutoeqScore": 84.263,
         "earphoneSensitivityDbSplMw": 100,
         "earphoneShellMaterial": [
@@ -7520,7 +7663,8 @@
           "USB_C_DAC"
         ],
         "earphoneValorantFrMatch": 69.061,
-        "earphoneValorantFrTags": "좌우 밸런스 주의",
+        "earphoneValorantFrTags": "CHANNEL_IMBALANCE",
+        "earphoneValorantPostAutoeqFrTags": "CHANNEL_IMBALANCE",
         "earphoneValorantPostAutoeqScore": 77.546,
         "earphoneWearType": "OVER_EAR",
         "earphoneWeightG": 5,
@@ -7561,7 +7705,8 @@
           "WITHOUT_MIC"
         ],
         "earphoneOverwatchFrMatch": 81.466,
-        "earphoneOverwatchFrTags": "저역 비중 높음",
+        "earphoneOverwatchFrTags": "BASS_HEAVY",
+        "earphoneOverwatchPostAutoeqFrTags": "EQ_BASS_IMPROVED",
         "earphoneOverwatchPostAutoeqScore": 100,
         "earphoneShellMaterial": [
           "POLYMER"
@@ -7570,7 +7715,8 @@
           "PLUG_35MM"
         ],
         "earphoneValorantFrMatch": 78.187,
-        "earphoneValorantFrTags": "상단 대역 급감 주의",
+        "earphoneValorantFrTags": "UPPER_TREBLE_DROP",
+        "earphoneValorantPostAutoeqFrTags": "EQ_RELIANCE_HIGH · UPPER_TREBLE_DROP",
         "earphoneValorantPostAutoeqScore": 87.753,
         "earphoneWearType": "OVER_EAR",
         "eyejokerRating": "RECOMMENDED",
@@ -7610,7 +7756,8 @@
           "WITHOUT_MIC"
         ],
         "earphoneOverwatchFrMatch": 80.988,
-        "earphoneOverwatchFrTags": "저역 비중 높음",
+        "earphoneOverwatchFrTags": "BASS_HEAVY",
+        "earphoneOverwatchPostAutoeqFrTags": "EQ_BASS_IMPROVED",
         "earphoneOverwatchPostAutoeqScore": 100,
         "earphoneShellMaterial": [
           "METAL"
@@ -7674,7 +7821,7 @@
         "ko": "DITA Audio",
         "en": "DITA Audio"
       },
-      "priceKrw": 209800,
+      "priceKrw": 210700,
       "status": "proposed",
       "saleStatus": "FOR_SALE",
       "aliUrl": null,
@@ -7712,7 +7859,7 @@
         "ko": "FIIO",
         "en": "FIIO"
       },
-      "priceKrw": 23700,
+      "priceKrw": 23800,
       "status": "proposed",
       "saleStatus": "FOR_SALE",
       "aliUrl": null,
@@ -7784,7 +7931,7 @@
         "ko": "RAPTGO",
         "en": "RAPTGO"
       },
-      "priceKrw": 262500,
+      "priceKrw": 263700,
       "status": "proposed",
       "saleStatus": "FOR_SALE",
       "aliUrl": null,
@@ -7816,13 +7963,29 @@
       "testedAt": null
     },
     {
+      "id": "768e88fb-da4e-4637-950c-28a69020ec9f",
+      "name": "Yume IV",
+      "manufacturer": {
+        "ko": "Seeaudio",
+        "en": "Seeaudio"
+      },
+      "priceKrw": 287900,
+      "status": "proposed",
+      "saleStatus": "FOR_SALE",
+      "aliUrl": null,
+      "image": null,
+      "values": {},
+      "firstSeenAt": "2026-12-15T06:03:02.953Z",
+      "testedAt": null
+    },
+    {
       "id": "7701a5e0-1d8f-458f-a489-20bb6c177710",
       "name": "T-100",
       "manufacturer": {
         "ko": "하이디션 게이밍",
         "en": "Hidition Gaming"
       },
-      "priceKrw": 170200,
+      "priceKrw": 171000,
       "status": "reviewed",
       "saleStatus": "DISCONTINUED",
       "aliUrl": null,
@@ -7851,7 +8014,8 @@
           "PLUG_35MM"
         ],
         "earphoneValorantFrMatch": 53.062,
-        "earphoneValorantFrTags": "단서 대역 대비 약함",
+        "earphoneValorantFrTags": "FOOTSTEP_CONTRAST_CAUTION",
+        "earphoneValorantPostAutoeqFrTags": "EQ_FOOTSTEP_IMPROVED",
         "earphoneValorantPostAutoeqScore": 100,
         "earphoneWearType": "OVER_EAR",
         "eyejokerRating": "MILD_RECOMMENDATION",
@@ -7868,7 +8032,7 @@
         "ko": "심갓",
         "en": "SIMGOT"
       },
-      "priceKrw": 288900,
+      "priceKrw": 290200,
       "status": "proposed",
       "saleStatus": "FOR_SALE",
       "aliUrl": "https://s.click.aliexpress.com/e/_c382fysl",
@@ -7904,7 +8068,7 @@
         "ko": "HZSOUND",
         "en": "HZSOUND"
       },
-      "priceKrw": 105500,
+      "priceKrw": 106000,
       "status": "proposed",
       "saleStatus": "FOR_SALE",
       "aliUrl": null,
@@ -7943,7 +8107,7 @@
         "ko": "키위이어스",
         "en": "KiwiEars"
       },
-      "priceKrw": 223000,
+      "priceKrw": 224000,
       "status": "proposed",
       "saleStatus": "FOR_SALE",
       "aliUrl": null,
@@ -7981,7 +8145,7 @@
         "ko": "Fosi Audio",
         "en": "Fosi Audio"
       },
-      "priceKrw": 118700,
+      "priceKrw": 119300,
       "status": "proposed",
       "saleStatus": "FOR_SALE",
       "aliUrl": "https://s.click.aliexpress.com/e/_c3fvD8Qt",
@@ -8019,7 +8183,7 @@
         "ko": "DUNU",
         "en": "DUNU"
       },
-      "priceKrw": 382600,
+      "priceKrw": 384300,
       "status": "proposed",
       "saleStatus": "FOR_SALE",
       "aliUrl": null,
@@ -8080,7 +8244,8 @@
           "WITH_MIC"
         ],
         "earphoneOverwatchFrMatch": 79.401,
-        "earphoneOverwatchFrTags": "저역 비중 높음",
+        "earphoneOverwatchFrTags": "BASS_HEAVY",
+        "earphoneOverwatchPostAutoeqFrTags": "EQ_BASS_IMPROVED",
         "earphoneOverwatchPostAutoeqScore": 100,
         "earphoneSensitivityDbSplMw": 102,
         "earphoneShellMaterial": [
@@ -8106,7 +8271,7 @@
         "ko": "TRN",
         "en": "TRN"
       },
-      "priceKrw": 26400,
+      "priceKrw": 26500,
       "status": "reviewed",
       "saleStatus": "FOR_SALE",
       "aliUrl": null,
@@ -8129,7 +8294,8 @@
           "WITHOUT_MIC"
         ],
         "earphoneOverwatchFrMatch": 77.169,
-        "earphoneOverwatchFrTags": "저역 마스킹 주의",
+        "earphoneOverwatchFrTags": "BASS_MASKING",
+        "earphoneOverwatchPostAutoeqFrTags": "EQ_BASS_IMPROVED",
         "earphoneOverwatchPostAutoeqScore": 100,
         "earphoneShellMaterial": [
           "METAL"
@@ -8140,7 +8306,8 @@
           "USB_C_DAC"
         ],
         "earphoneValorantFrMatch": 66.203,
-        "earphoneValorantFrTags": "초고역 강조 주의 · 단서 대역 평탄화 주의",
+        "earphoneValorantFrTags": "ULTRA_TREBLE_HARSH · CUE_BAND_OVERBOOST · FOOTSTEP_CONTRAST_CAUTION",
+        "earphoneValorantPostAutoeqFrTags": "EQ_TREBLE_IMPROVED · EQ_FOOTSTEP_IMPROVED",
         "earphoneValorantPostAutoeqScore": 94.586,
         "earphoneWearType": "OVER_EAR",
         "eyejokerRating": "MILD_RECOMMENDATION",
@@ -8157,7 +8324,7 @@
         "ko": "Rose Technics",
         "en": "Rose Technics"
       },
-      "priceKrw": 96300,
+      "priceKrw": 96700,
       "status": "proposed",
       "saleStatus": "FOR_SALE",
       "aliUrl": "https://s.click.aliexpress.com/e/_c2xKBnK9",
@@ -8217,7 +8384,8 @@
           "WITH_MIC"
         ],
         "earphoneOverwatchFrMatch": 78.762,
-        "earphoneOverwatchFrTags": "저역 마스킹 주의",
+        "earphoneOverwatchFrTags": "BASS_MASKING",
+        "earphoneOverwatchPostAutoeqFrTags": "EQ_BASS_IMPROVED",
         "earphoneOverwatchPostAutoeqScore": 100,
         "earphoneShellMaterial": [
           "POLYMER"
@@ -8226,7 +8394,8 @@
           "PLUG_35MM"
         ],
         "earphoneValorantFrMatch": 82.067,
-        "earphoneValorantFrTags": "단서 대역 대비 약함",
+        "earphoneValorantFrTags": "FOOTSTEP_CONTRAST_CAUTION",
+        "earphoneValorantPostAutoeqFrTags": "EQ_FOOTSTEP_IMPROVED",
         "earphoneValorantPostAutoeqScore": 98.349,
         "earphoneWearType": "OVER_EAR",
         "eyejokerRating": "RECOMMENDED",
@@ -8280,7 +8449,7 @@
         "ko": "TANCHJIM",
         "en": "TANCHJIM"
       },
-      "priceKrw": 29000,
+      "priceKrw": 29100,
       "status": "reviewed",
       "saleStatus": "FOR_SALE",
       "aliUrl": null,
@@ -8302,7 +8471,8 @@
           "WITH_MIC"
         ],
         "earphoneOverwatchFrMatch": 87.51,
-        "earphoneOverwatchFrTags": "저역 비중 높음",
+        "earphoneOverwatchFrTags": "BASS_HEAVY",
+        "earphoneOverwatchPostAutoeqFrTags": "EQ_BASS_IMPROVED",
         "earphoneOverwatchPostAutoeqScore": 100,
         "earphoneShellMaterial": [
           "POLYMER"
@@ -8312,7 +8482,8 @@
           "USB_C_DAC"
         ],
         "earphoneValorantFrMatch": 58.08,
-        "earphoneValorantFrTags": "단서 대역 대비 약함",
+        "earphoneValorantFrTags": "FOOTSTEP_CONTRAST_CAUTION",
+        "earphoneValorantPostAutoeqFrTags": "UPPER_TREBLE_DROP · EQ_FOOTSTEP_IMPROVED",
         "earphoneValorantPostAutoeqScore": 78.043,
         "earphoneWearType": "OVER_EAR",
         "eyejokerRating": "MILD_RECOMMENDATION",
@@ -8329,7 +8500,7 @@
         "ko": "소니",
         "en": "Sony"
       },
-      "priceKrw": 263800,
+      "priceKrw": 265000,
       "status": "proposed",
       "saleStatus": "FOR_SALE",
       "aliUrl": null,
@@ -8357,7 +8528,7 @@
         "ko": "QKZ",
         "en": "QKZ"
       },
-      "priceKrw": 25100,
+      "priceKrw": 25200,
       "status": "reviewed",
       "saleStatus": "FOR_SALE",
       "aliUrl": "https://s.click.aliexpress.com/e/_c30cTNHb",
@@ -8380,7 +8551,8 @@
           "WITHOUT_MIC"
         ],
         "earphoneOverwatchFrMatch": 76.319,
-        "earphoneOverwatchFrTags": "저역 마스킹 주의",
+        "earphoneOverwatchFrTags": "BASS_MASKING",
+        "earphoneOverwatchPostAutoeqFrTags": "EQ_BASS_IMPROVED",
         "earphoneOverwatchPostAutoeqScore": 100,
         "earphoneShellMaterial": [
           "POLYMER"
@@ -8389,7 +8561,8 @@
           "PLUG_35MM"
         ],
         "earphoneValorantFrMatch": 69.565,
-        "earphoneValorantFrTags": "상단 대역 급감 주의 · 발소리 대역 약함",
+        "earphoneValorantFrTags": "UPPER_TREBLE_DROP · FOOTSTEP_CUE_WEAK",
+        "earphoneValorantPostAutoeqFrTags": "EQ_RELIANCE_HIGH · EQ_FOOTSTEP_IMPROVED",
         "earphoneValorantPostAutoeqScore": 88.384,
         "earphoneWearType": "OVER_EAR",
         "eyejokerRating": "MILD_RECOMMENDATION",
@@ -8397,6 +8570,40 @@
         "publicReleaseAt": "2026-09-16T11:22:00.000Z"
       },
       "firstSeenAt": null,
+      "testedAt": null
+    },
+    {
+      "id": "7f74a4ab-773a-4c6d-a7a4-b6b671a65dd4",
+      "name": "DETECT",
+      "manufacturer": {
+        "ko": "HID-Labs",
+        "en": "HID-Labs"
+      },
+      "priceKrw": 233000,
+      "status": "testing",
+      "saleStatus": "FOR_SALE",
+      "aliUrl": null,
+      "image": null,
+      "values": {
+        "earphoneAnc": false,
+        "earphoneCable": "estron Linum Music",
+        "earphoneCableConnector": [
+          "FIXED_CABLE"
+        ],
+        "earphoneConnection": "WIRED",
+        "earphoneDriverConfiguration": "1BA",
+        "earphoneDriverDiameter": "Knowles 1BA",
+        "earphoneImpedanceOhm": 101,
+        "earphoneMicrophone": [
+          "WITHOUT_MIC"
+        ],
+        "earphoneSensitivityDbSplMw": 110.5,
+        "earphoneSourceConnector": [
+          "PLUG_35MM"
+        ],
+        "earphoneWearType": "OVER_EAR"
+      },
+      "firstSeenAt": "2026-12-15T06:03:02.953Z",
       "testedAt": null
     },
     {
@@ -8437,7 +8644,7 @@
         "ko": "ZiiGaat",
         "en": "ZiiGaat"
       },
-      "priceKrw": 105500,
+      "priceKrw": 106000,
       "status": "proposed",
       "saleStatus": "FOR_SALE",
       "aliUrl": null,
@@ -8474,7 +8681,7 @@
         "ko": "Seeaudio",
         "en": "Seeaudio"
       },
-      "priceKrw": 486800,
+      "priceKrw": 489000,
       "status": "proposed",
       "saleStatus": "FOR_SALE",
       "aliUrl": "https://s.click.aliexpress.com/e/_c40TwCmZ",
@@ -8509,7 +8716,7 @@
         "ko": "NiceHCK",
         "en": "NiceHCK"
       },
-      "priceKrw": 38200,
+      "priceKrw": 38400,
       "status": "reviewed",
       "saleStatus": "FOR_SALE",
       "aliUrl": null,
@@ -8532,7 +8739,8 @@
           "WITHOUT_MIC"
         ],
         "earphoneOverwatchFrMatch": 80.631,
-        "earphoneOverwatchFrTags": "저역 비중 높음",
+        "earphoneOverwatchFrTags": "BASS_HEAVY",
+        "earphoneOverwatchPostAutoeqFrTags": "EQ_BASS_IMPROVED",
         "earphoneOverwatchPostAutoeqScore": 100,
         "earphoneShellMaterial": [
           "POLYMER"
@@ -8558,7 +8766,7 @@
         "ko": "마키나오디오",
         "en": "MAKINAaudio"
       },
-      "priceKrw": 183400,
+      "priceKrw": 184200,
       "status": "reviewed",
       "saleStatus": "FOR_SALE",
       "aliUrl": null,
@@ -8588,7 +8796,8 @@
           "PLUG_44MM"
         ],
         "earphoneValorantFrMatch": 88.807,
-        "earphoneValorantFrTags": "고역 피크 주의 · 상단 대역 급감 주의",
+        "earphoneValorantFrTags": "SHARP_LOW_CUE_SHAPE · UPPER_TREBLE_DROP · FOOTSTEP_CONTRAST_CAUTION",
+        "earphoneValorantPostAutoeqFrTags": "EQ_RELIANCE_HIGH · FOOTSTEP_CONTRAST_CAUTION",
         "earphoneValorantPostAutoeqScore": 88.76,
         "earphoneWearType": "OVER_EAR",
         "eyejokerRating": "RECOMMENDED",
@@ -8632,7 +8841,7 @@
         "ko": "캔퍼",
         "en": "Canpur"
       },
-      "priceKrw": 176800,
+      "priceKrw": 177600,
       "status": "reviewed",
       "saleStatus": "FOR_SALE",
       "aliUrl": null,
@@ -8654,7 +8863,8 @@
           "WITHOUT_MIC"
         ],
         "earphoneOverwatchFrMatch": 78.071,
-        "earphoneOverwatchFrTags": "저역 마스킹 주의",
+        "earphoneOverwatchFrTags": "BASS_MASKING",
+        "earphoneOverwatchPostAutoeqFrTags": "EQ_BASS_IMPROVED",
         "earphoneOverwatchPostAutoeqScore": 100,
         "earphoneShellMaterial": [
           "METAL"
@@ -8664,7 +8874,8 @@
           "USB_C_DAC"
         ],
         "earphoneValorantFrMatch": 68.341,
-        "earphoneValorantFrTags": "단서 대역 대비 약함",
+        "earphoneValorantFrTags": "FOOTSTEP_CONTRAST_CAUTION",
+        "earphoneValorantPostAutoeqFrTags": "EQ_FOOTSTEP_IMPROVED",
         "earphoneValorantPostAutoeqScore": 90.858,
         "earphoneWearType": "OVER_EAR",
         "eyejokerRating": "MILD_RECOMMENDATION",
@@ -8711,7 +8922,8 @@
           "PLUG_35MM"
         ],
         "earphoneValorantFrMatch": 67.92,
-        "earphoneValorantFrTags": "단서 대역 대비 약함",
+        "earphoneValorantFrTags": "FOOTSTEP_CONTRAST_CAUTION",
+        "earphoneValorantPostAutoeqFrTags": "EQ_FOOTSTEP_IMPROVED",
         "earphoneValorantPostAutoeqScore": 96.881,
         "earphoneWearType": "OVER_EAR",
         "eyejokerRating": "NO_RECOMMENDATION",
@@ -8728,7 +8940,7 @@
         "ko": "TRN",
         "en": "TRN"
       },
-      "priceKrw": 171500,
+      "priceKrw": 172300,
       "status": "proposed",
       "saleStatus": "FOR_SALE",
       "aliUrl": "https://s.click.aliexpress.com/e/_c3aOktmd",
@@ -8794,7 +9006,7 @@
         "ko": "Shanling",
         "en": "Shanling"
       },
-      "priceKrw": 60700,
+      "priceKrw": 60900,
       "status": "proposed",
       "saleStatus": "FOR_SALE",
       "aliUrl": null,
@@ -8832,7 +9044,7 @@
         "ko": "OnePlus",
         "en": "OnePlus"
       },
-      "priceKrw": 237500,
+      "priceKrw": 238500,
       "status": "proposed",
       "saleStatus": "FOR_SALE",
       "aliUrl": null,
@@ -8861,7 +9073,7 @@
         "ko": "Juzear",
         "en": "Juzear"
       },
-      "priceKrw": 395800,
+      "priceKrw": 397600,
       "status": "proposed",
       "saleStatus": "FOR_SALE",
       "aliUrl": null,
@@ -8900,7 +9112,7 @@
         "ko": "TANCHJIM",
         "en": "TANCHJIM"
       },
-      "priceKrw": 171500,
+      "priceKrw": 172300,
       "status": "proposed",
       "saleStatus": "FOR_SALE",
       "aliUrl": null,
@@ -8969,7 +9181,8 @@
           "PLUG_35MM"
         ],
         "earphoneValorantFrMatch": 61.389,
-        "earphoneValorantFrTags": "단서 대역 대비 약함",
+        "earphoneValorantFrTags": "FOOTSTEP_CONTRAST_CAUTION",
+        "earphoneValorantPostAutoeqFrTags": "UPPER_TREBLE_DROP · EQ_FOOTSTEP_IMPROVED",
         "earphoneValorantPostAutoeqScore": 74.827,
         "earphoneWearType": "OVER_EAR",
         "earphoneWeightG": 9.6,
@@ -8987,8 +9200,8 @@
         "ko": "레이저",
         "en": "RAZER"
       },
-      "priceKrw": 171500,
-      "status": "arrived",
+      "priceKrw": 172300,
+      "status": "testing",
       "saleStatus": "FOR_SALE",
       "aliUrl": null,
       "image": "/images/96c144d9-29e6-46d3-9f53-64e382196b78.avif",
@@ -9035,7 +9248,7 @@
         "ko": "삼성전자",
         "en": "Samsung"
       },
-      "priceKrw": 329800,
+      "priceKrw": 331300,
       "status": "arrived",
       "saleStatus": "FOR_SALE",
       "aliUrl": null,
@@ -9082,7 +9295,7 @@
         "ko": "GEEK WOLD",
         "en": "GEEK WOLD"
       },
-      "priceKrw": 72500,
+      "priceKrw": 72900,
       "status": "proposed",
       "saleStatus": "FOR_SALE",
       "aliUrl": null,
@@ -9149,7 +9362,7 @@
         "ko": "Feaulle",
         "en": "Feaulle"
       },
-      "priceKrw": 37100,
+      "priceKrw": 37300,
       "status": "reviewed",
       "saleStatus": "FOR_SALE",
       "aliUrl": "https://s.click.aliexpress.com/e/_c35TNRYp",
@@ -9173,7 +9386,8 @@
           "WITHOUT_MIC"
         ],
         "earphoneOverwatchFrMatch": 84.932,
-        "earphoneOverwatchFrTags": "저역 비중 높음",
+        "earphoneOverwatchFrTags": "BASS_HEAVY",
+        "earphoneOverwatchPostAutoeqFrTags": "EQ_BASS_IMPROVED",
         "earphoneOverwatchPostAutoeqScore": 100,
         "earphoneShellMaterial": [
           "METAL"
@@ -9183,7 +9397,8 @@
           "USB_C_DAC"
         ],
         "earphoneValorantFrMatch": 40.757,
-        "earphoneValorantFrTags": "상단 대역 급감 주의 · 단서 대역 평탄화 주의",
+        "earphoneValorantFrTags": "UPPER_TREBLE_DROP · CUE_BAND_OVERBOOST · TREBLE_PEAK_HARSH",
+        "earphoneValorantPostAutoeqFrTags": "UPPER_TREBLE_DROP · EQ_TREBLE_IMPROVED",
         "earphoneValorantPostAutoeqScore": 89.836,
         "earphoneWearType": "OVER_EAR",
         "eyejokerRating": "RECOMMENDED",
@@ -9221,14 +9436,16 @@
           "WITHOUT_MIC"
         ],
         "earphoneOverwatchFrMatch": 79.628,
-        "earphoneOverwatchFrTags": "저역 비중 높음",
+        "earphoneOverwatchFrTags": "BASS_HEAVY",
+        "earphoneOverwatchPostAutoeqFrTags": "EQ_BASS_IMPROVED",
         "earphoneOverwatchPostAutoeqScore": 100,
         "earphoneSensitivityDbSplMw": 106,
         "earphoneSourceConnector": [
           "PLUG_35MM"
         ],
         "earphoneValorantFrMatch": 55.493,
-        "earphoneValorantFrTags": "단서 대역 평탄화 주의 · 상단 대역 급감 주의",
+        "earphoneValorantFrTags": "CUE_BAND_OVERBOOST · UPPER_TREBLE_DROP · TREBLE_PEAK_HARSH",
+        "earphoneValorantPostAutoeqFrTags": "UPPER_TREBLE_DROP · EQ_TREBLE_IMPROVED",
         "earphoneValorantPostAutoeqScore": 85.248,
         "earphoneWearType": "OVER_EAR",
         "eyejokerRating": "MILD_RECOMMENDATION",
@@ -9273,7 +9490,7 @@
         "ko": "Technics",
         "en": "Technics"
       },
-      "priceKrw": 395800,
+      "priceKrw": 397600,
       "status": "proposed",
       "saleStatus": "FOR_SALE",
       "aliUrl": null,
@@ -9300,7 +9517,7 @@
         "en": "Shure"
       },
       "priceKrw": 151000,
-      "status": "arrived",
+      "status": "proposed",
       "saleStatus": "FOR_SALE",
       "aliUrl": null,
       "image": "/images/24d55472-c575-42f4-96aa-779f3e0fd41b.avif",
@@ -9336,7 +9553,7 @@
         "ko": "Questyle",
         "en": "Questyle"
       },
-      "priceKrw": 55100,
+      "priceKrw": 55300,
       "status": "reviewed",
       "saleStatus": "FOR_SALE",
       "aliUrl": null,
@@ -9354,7 +9571,8 @@
           "WITHOUT_MIC"
         ],
         "earphoneOverwatchFrMatch": 61.183,
-        "earphoneOverwatchFrTags": "저역 마스킹 주의",
+        "earphoneOverwatchFrTags": "BASS_MASKING",
+        "earphoneOverwatchPostAutoeqFrTags": "EQ_BASS_IMPROVED",
         "earphoneOverwatchPostAutoeqScore": 100,
         "earphoneShellMaterial": [
           "METAL"
@@ -9363,7 +9581,8 @@
           "PLUG_35MM"
         ],
         "earphoneValorantFrMatch": 26.905,
-        "earphoneValorantFrTags": "상단 대역 급감 주의 · 저역 마스킹 주의",
+        "earphoneValorantFrTags": "UPPER_TREBLE_DROP · BASS_MASKING",
+        "earphoneValorantPostAutoeqFrTags": "EQ_RELIANCE_HIGH · UPPER_TREBLE_DROP · EQ_BASS_IMPROVED",
         "earphoneValorantPostAutoeqScore": 69.598,
         "earphoneWearType": "OVER_EAR",
         "eyejokerRating": "NO_RECOMMENDATION",
@@ -9380,7 +9599,7 @@
         "ko": "Google",
         "en": "Google"
       },
-      "priceKrw": 302100,
+      "priceKrw": 303500,
       "status": "proposed",
       "saleStatus": "FOR_SALE",
       "aliUrl": null,
@@ -9409,7 +9628,7 @@
         "ko": "ZiiGaat",
         "en": "ZiiGaat"
       },
-      "priceKrw": 302100,
+      "priceKrw": 303500,
       "status": "proposed",
       "saleStatus": "FOR_SALE",
       "aliUrl": "https://s.click.aliexpress.com/e/_c4lUyEIx",
@@ -9475,7 +9694,7 @@
         "ko": "Tripowin",
         "en": "Tripowin"
       },
-      "priceKrw": 38300,
+      "priceKrw": 38400,
       "status": "reviewed",
       "saleStatus": "FOR_SALE",
       "aliUrl": "https://s.click.aliexpress.com/e/_c3PR5vpl",
@@ -9498,7 +9717,8 @@
           "WITHOUT_MIC"
         ],
         "earphoneOverwatchFrMatch": 79.164,
-        "earphoneOverwatchFrTags": "저역 마스킹 주의",
+        "earphoneOverwatchFrTags": "BASS_MASKING",
+        "earphoneOverwatchPostAutoeqFrTags": "EQ_BASS_IMPROVED",
         "earphoneOverwatchPostAutoeqScore": 100,
         "earphoneSensitivityDbSplMw": 106,
         "earphoneShellMaterial": [
@@ -9508,7 +9728,8 @@
           "PLUG_35MM"
         ],
         "earphoneValorantFrMatch": 80.611,
-        "earphoneValorantFrTags": "단서 대역 대비 약함",
+        "earphoneValorantFrTags": "FOOTSTEP_CONTRAST_CAUTION",
+        "earphoneValorantPostAutoeqFrTags": "EQ_FOOTSTEP_IMPROVED",
         "earphoneValorantPostAutoeqScore": 95.013,
         "earphoneWearType": "OVER_EAR",
         "earphoneWeightG": 4.1,
@@ -9526,7 +9747,7 @@
         "ko": "qdc × FitEar",
         "en": "qdc × FitEar"
       },
-      "priceKrw": 321900,
+      "priceKrw": 323400,
       "status": "reviewed",
       "saleStatus": "FOR_SALE",
       "aliUrl": null,
@@ -9548,7 +9769,8 @@
           "WITHOUT_MIC"
         ],
         "earphoneOverwatchFrMatch": 78.708,
-        "earphoneOverwatchFrTags": "저역 마스킹 주의",
+        "earphoneOverwatchFrTags": "BASS_MASKING",
+        "earphoneOverwatchPostAutoeqFrTags": "EQ_BASS_IMPROVED",
         "earphoneOverwatchPostAutoeqScore": 100,
         "earphoneSensitivityDbSplMw": 100,
         "earphoneShellMaterial": [
@@ -9558,6 +9780,7 @@
           "PLUG_35MM"
         ],
         "earphoneValorantFrMatch": 89.129,
+        "earphoneValorantPostAutoeqFrTags": "EQ_RELIANCE_HIGH",
         "earphoneValorantPostAutoeqScore": 91.56,
         "earphoneWearType": "OVER_EAR",
         "eyejokerRating": "RECOMMENDED",
@@ -9574,7 +9797,7 @@
         "ko": "XENNS",
         "en": "XENNS"
       },
-      "priceKrw": 473600,
+      "priceKrw": 475800,
       "status": "reviewed",
       "saleStatus": "FOR_SALE",
       "aliUrl": "https://s.click.aliexpress.com/e/_c4ag2jFp",
@@ -9607,7 +9830,7 @@
           "PLUG_44MM"
         ],
         "earphoneValorantFrMatch": 90.877,
-        "earphoneValorantFrTags": "고역 피크 주의",
+        "earphoneValorantFrTags": "SHARP_LOW_CUE_SHAPE",
         "earphoneValorantPostAutoeqScore": 96.106,
         "earphoneWearType": "OVER_EAR",
         "eyejokerRating": "HIGHLY_RECOMMENDED",
@@ -9625,7 +9848,7 @@
         "en": "Samsung"
       },
       "priceKrw": 12000,
-      "status": "arrived",
+      "status": "proposed",
       "saleStatus": "FOR_SALE",
       "aliUrl": null,
       "image": "/images/4b042c06-34c0-466f-8371-eb3b3526c7db.avif",
@@ -9657,7 +9880,7 @@
         "ko": "애플",
         "en": "Apple"
       },
-      "priceKrw": 328500,
+      "priceKrw": 330000,
       "status": "proposed",
       "saleStatus": "FOR_SALE",
       "aliUrl": null,
@@ -9704,7 +9927,8 @@
           "WITH_MIC"
         ],
         "earphoneOverwatchFrMatch": 87.203,
-        "earphoneOverwatchFrTags": "좌우 밸런스 주의",
+        "earphoneOverwatchFrTags": "CHANNEL_IMBALANCE",
+        "earphoneOverwatchPostAutoeqFrTags": "CHANNEL_IMBALANCE",
         "earphoneOverwatchPostAutoeqScore": 87.749,
         "earphoneShellMaterial": [
           "POLYMER"
@@ -9714,7 +9938,8 @@
           "USB_C_DAC"
         ],
         "earphoneValorantFrMatch": 74.963,
-        "earphoneValorantFrTags": "좌우 밸런스 주의 · 단서 대역 대비 약함",
+        "earphoneValorantFrTags": "CHANNEL_IMBALANCE · FOOTSTEP_CONTRAST_CAUTION",
+        "earphoneValorantPostAutoeqFrTags": "HIGH_AIR_IMBALANCE · EQ_FOOTSTEP_IMPROVED · CHANNEL_IMBALANCE",
         "earphoneValorantPostAutoeqScore": 77.598,
         "earphoneWearType": "OVER_EAR",
         "eyejokerRating": "MILD_RECOMMENDATION",
@@ -9768,7 +9993,7 @@
         "ko": "TRN",
         "en": "TRN"
       },
-      "priceKrw": 277000,
+      "priceKrw": 278300,
       "status": "proposed",
       "saleStatus": "FOR_SALE",
       "aliUrl": "https://s.click.aliexpress.com/e/_c2ybK5Kd",
@@ -9806,7 +10031,7 @@
         "ko": "Shure",
         "en": "Shure"
       },
-      "priceKrw": 1317900,
+      "priceKrw": 1324000,
       "status": "reviewed",
       "saleStatus": "DISCONTINUED",
       "aliUrl": null,
@@ -9837,7 +10062,8 @@
           "PLUG_35MM"
         ],
         "earphoneValorantFrMatch": 35.237,
-        "earphoneValorantFrTags": "상단 대역 급감 주의 · 발소리 대역 약함",
+        "earphoneValorantFrTags": "UPPER_TREBLE_DROP · FOOTSTEP_CUE_WEAK",
+        "earphoneValorantPostAutoeqFrTags": "EQ_RELIANCE_HIGH · UPPER_TREBLE_DROP · EQ_FOOTSTEP_IMPROVED",
         "earphoneValorantPostAutoeqScore": 67.823,
         "earphoneWearType": "OVER_EAR",
         "earphoneWeightG": 4.3,
@@ -9892,7 +10118,7 @@
         "ko": "DUNU",
         "en": "DUNU"
       },
-      "priceKrw": 131900,
+      "priceKrw": 132500,
       "status": "proposed",
       "saleStatus": "FOR_SALE",
       "aliUrl": null,
@@ -9929,7 +10155,7 @@
         "ko": "Devialet",
         "en": "Devialet"
       },
-      "priceKrw": 592400,
+      "priceKrw": 595100,
       "status": "proposed",
       "saleStatus": "FOR_SALE",
       "aliUrl": null,
@@ -9958,7 +10184,7 @@
         "ko": "SuperTFZ",
         "en": "SuperTFZ"
       },
-      "priceKrw": 104200,
+      "priceKrw": 104700,
       "status": "proposed",
       "saleStatus": "FOR_SALE",
       "aliUrl": null,
@@ -9994,7 +10220,7 @@
         "ko": "7Hz",
         "en": "7Hz"
       },
-      "priceKrw": 196600,
+      "priceKrw": 197500,
       "status": "proposed",
       "saleStatus": "FOR_SALE",
       "aliUrl": "https://s.click.aliexpress.com/e/_c3oXXNuv",
@@ -10053,7 +10279,8 @@
           "WITHOUT_MIC"
         ],
         "earphoneOverwatchFrMatch": 69.738,
-        "earphoneOverwatchFrTags": "저역 마스킹 주의",
+        "earphoneOverwatchFrTags": "BASS_MASKING",
+        "earphoneOverwatchPostAutoeqFrTags": "EQ_BASS_IMPROVED",
         "earphoneOverwatchPostAutoeqScore": 100,
         "earphoneShellMaterial": [
           "METAL"
@@ -10064,7 +10291,8 @@
           "USB_C_DAC"
         ],
         "earphoneValorantFrMatch": 47.657,
-        "earphoneValorantFrTags": "단서 대역 대비 약함",
+        "earphoneValorantFrTags": "FOOTSTEP_CONTRAST_EXCESS",
+        "earphoneValorantPostAutoeqFrTags": "EQ_RELIANCE_HIGH",
         "earphoneValorantPostAutoeqScore": 97.603,
         "earphoneWearType": "OVER_EAR",
         "eyejokerRating": "RECOMMENDED",
@@ -10081,7 +10309,7 @@
         "ko": "ZiiGaat",
         "en": "ZiiGaat"
       },
-      "priceKrw": 30300,
+      "priceKrw": 30500,
       "status": "proposed",
       "saleStatus": "DISCONTINUED",
       "aliUrl": null,
@@ -10118,7 +10346,7 @@
         "ko": "NF ACOUS",
         "en": "NF ACOUS"
       },
-      "priceKrw": 104200,
+      "priceKrw": 104700,
       "status": "proposed",
       "saleStatus": "FOR_SALE",
       "aliUrl": null,
@@ -10177,7 +10405,8 @@
           "WITHOUT_MIC"
         ],
         "earphoneOverwatchFrMatch": 82.549,
-        "earphoneOverwatchFrTags": "저역 비중 높음",
+        "earphoneOverwatchFrTags": "BASS_HEAVY",
+        "earphoneOverwatchPostAutoeqFrTags": "EQ_BASS_IMPROVED",
         "earphoneOverwatchPostAutoeqScore": 100,
         "earphoneSensitivityDbSplMw": 112,
         "earphoneShellMaterial": [
@@ -10188,7 +10417,8 @@
           "PLUG_44MM"
         ],
         "earphoneValorantFrMatch": 82.324,
-        "earphoneValorantFrTags": "초고역 강조 주의",
+        "earphoneValorantFrTags": "ULTRA_TREBLE_HARSH",
+        "earphoneValorantPostAutoeqFrTags": "UPPER_TREBLE_DROP",
         "earphoneValorantPostAutoeqScore": 75.967,
         "earphoneWearType": "OVER_EAR",
         "eyejokerRating": "RECOMMENDED",
@@ -10205,7 +10435,7 @@
         "ko": "Technics",
         "en": "Technics"
       },
-      "priceKrw": 395800,
+      "priceKrw": 397600,
       "status": "proposed",
       "saleStatus": "FOR_SALE",
       "aliUrl": null,
@@ -10234,7 +10464,7 @@
         "ko": "Tipsy",
         "en": "Tipsy"
       },
-      "priceKrw": 249300,
+      "priceKrw": 250500,
       "status": "proposed",
       "saleStatus": "FOR_SALE",
       "aliUrl": null,
@@ -10370,7 +10600,7 @@
         "ko": "SOFTEARS",
         "en": "SOFTEARS"
       },
-      "priceKrw": 369400,
+      "priceKrw": 371100,
       "status": "proposed",
       "saleStatus": "FOR_SALE",
       "aliUrl": "https://s.click.aliexpress.com/e/_c3hJqoOt",
@@ -10406,7 +10636,7 @@
         "ko": "HiBy",
         "en": "HiBy"
       },
-      "priceKrw": 64600,
+      "priceKrw": 64900,
       "status": "proposed",
       "saleStatus": "FOR_SALE",
       "aliUrl": null,
@@ -10481,7 +10711,7 @@
         "ko": "에이수스",
         "en": "ASUS"
       },
-      "priceKrw": 303400,
+      "priceKrw": 304800,
       "status": "proposed",
       "saleStatus": "FOR_SALE",
       "aliUrl": null,
@@ -10509,7 +10739,7 @@
         "ko": "JBL",
         "en": "JBL"
       },
-      "priceKrw": 131900,
+      "priceKrw": 132500,
       "status": "proposed",
       "saleStatus": "FOR_SALE",
       "aliUrl": null,
@@ -10538,7 +10768,7 @@
         "ko": "LETSHUOER",
         "en": "LETSHUOER"
       },
-      "priceKrw": 249300,
+      "priceKrw": 250500,
       "status": "proposed",
       "saleStatus": "FOR_SALE",
       "aliUrl": null,
@@ -10598,7 +10828,8 @@
           "WITHOUT_MIC"
         ],
         "earphoneOverwatchFrMatch": 75.935,
-        "earphoneOverwatchFrTags": "저역 마스킹 주의",
+        "earphoneOverwatchFrTags": "BASS_MASKING",
+        "earphoneOverwatchPostAutoeqFrTags": "EQ_BASS_IMPROVED",
         "earphoneOverwatchPostAutoeqScore": 100,
         "earphoneSensitivityDbSplMw": 112,
         "earphoneShellMaterial": [
@@ -10608,7 +10839,8 @@
           "PLUG_35MM"
         ],
         "earphoneValorantFrMatch": 61.288,
-        "earphoneValorantFrTags": "단서 대역 평탄화 주의 · 단서 대역 대비 약함",
+        "earphoneValorantFrTags": "CUE_BAND_OVERBOOST · FOOTSTEP_CONTRAST_CAUTION · TREBLE_PEAK_HARSH",
+        "earphoneValorantPostAutoeqFrTags": "EQ_TREBLE_IMPROVED · EQ_FOOTSTEP_IMPROVED",
         "earphoneValorantPostAutoeqScore": 92.335,
         "earphoneWearType": "OVER_EAR",
         "eyejokerRating": "MILD_RECOMMENDATION",
@@ -10687,7 +10919,7 @@
         "ko": "Creative",
         "en": "Creative"
       },
-      "priceKrw": 92300,
+      "priceKrw": 92800,
       "status": "arrived",
       "saleStatus": "FOR_SALE",
       "aliUrl": null,
@@ -10767,7 +10999,7 @@
         "ko": "Meze Audio",
         "en": "Meze Audio"
       },
-      "priceKrw": 209800,
+      "priceKrw": 210700,
       "status": "proposed",
       "saleStatus": "FOR_SALE",
       "aliUrl": null,
@@ -10843,7 +11075,7 @@
         "ko": "DUNU",
         "en": "DUNU"
       },
-      "priceKrw": 250600,
+      "priceKrw": 251800,
       "status": "proposed",
       "saleStatus": "FOR_SALE",
       "aliUrl": null,
@@ -10907,7 +11139,7 @@
         "ko": "ZiiGaat",
         "en": "ZiiGaat"
       },
-      "priceKrw": 434000,
+      "priceKrw": 436000,
       "status": "proposed",
       "saleStatus": "FOR_SALE",
       "aliUrl": "https://s.click.aliexpress.com/e/_c4PWulsj",
@@ -10981,7 +11213,7 @@
         "ko": "DUNU",
         "en": "DUNU"
       },
-      "priceKrw": 105500,
+      "priceKrw": 106000,
       "status": "proposed",
       "saleStatus": "FOR_SALE",
       "aliUrl": null,
@@ -11019,7 +11251,7 @@
         "en": "Philips"
       },
       "priceKrw": null,
-      "status": "arrived",
+      "status": "testing",
       "saleStatus": "FOR_SALE",
       "aliUrl": null,
       "image": "/images/06f73a7d-fcc4-48ae-8558-146f6161b2ec.avif",
@@ -11084,7 +11316,7 @@
         "ko": "키위이어스",
         "en": "KiwiEars"
       },
-      "priceKrw": 117400,
+      "priceKrw": 118000,
       "status": "proposed",
       "saleStatus": "FOR_SALE",
       "aliUrl": null,
@@ -11121,7 +11353,7 @@
         "ko": "Kefine",
         "en": "Kefine"
       },
-      "priceKrw": 117400,
+      "priceKrw": 118000,
       "status": "proposed",
       "saleStatus": "FOR_SALE",
       "aliUrl": "https://s.click.aliexpress.com/e/_c3TdqDwd",
@@ -11160,7 +11392,7 @@
         "ko": "Punch Audio",
         "en": "Punch Audio"
       },
-      "priceKrw": 434000,
+      "priceKrw": 436000,
       "status": "proposed",
       "saleStatus": "FOR_SALE",
       "aliUrl": null,
@@ -11198,7 +11430,7 @@
         "en": "Sennheiser"
       },
       "priceKrw": 120000,
-      "status": "arrived",
+      "status": "proposed",
       "saleStatus": "FOR_SALE",
       "aliUrl": null,
       "image": "/images/cfe57725-fe8b-4cc2-9f4e-431d84626118.avif",
@@ -11234,7 +11466,7 @@
         "ko": "트루스이어",
         "en": "TRUTHEAR"
       },
-      "priceKrw": 104200,
+      "priceKrw": 104700,
       "status": "proposed",
       "saleStatus": "FOR_SALE",
       "aliUrl": null,
@@ -11293,7 +11525,8 @@
           "WITHOUT_MIC"
         ],
         "earphoneOverwatchFrMatch": 89.806,
-        "earphoneOverwatchFrTags": "저역 비중 높음",
+        "earphoneOverwatchFrTags": "BASS_HEAVY",
+        "earphoneOverwatchPostAutoeqFrTags": "EQ_BASS_IMPROVED",
         "earphoneOverwatchPostAutoeqScore": 100,
         "earphoneSensitivityDbSplMw": 101,
         "earphoneShellMaterial": [
@@ -11303,7 +11536,8 @@
           "PLUG_35MM"
         ],
         "earphoneValorantFrMatch": 75.089,
-        "earphoneValorantFrTags": "상단 대역 급감 주의",
+        "earphoneValorantFrTags": "UPPER_TREBLE_DROP",
+        "earphoneValorantPostAutoeqFrTags": "EQ_RELIANCE_HIGH · UPPER_TREBLE_DROP",
         "earphoneValorantPostAutoeqScore": 84.923,
         "earphoneWearType": "OVER_EAR",
         "earphoneWeightG": 4.82,
@@ -11321,7 +11555,7 @@
         "ko": "CVJ",
         "en": "CVJ"
       },
-      "priceKrw": 105500,
+      "priceKrw": 106000,
       "status": "proposed",
       "saleStatus": "FOR_SALE",
       "aliUrl": null,
@@ -11358,7 +11592,7 @@
         "ko": "AFUL",
         "en": "AFUL"
       },
-      "priceKrw": 288900,
+      "priceKrw": 290200,
       "status": "proposed",
       "saleStatus": "FOR_SALE",
       "aliUrl": "https://s.click.aliexpress.com/e/_c4p4nutP",
@@ -11417,7 +11651,8 @@
           "WITHOUT_MIC"
         ],
         "earphoneOverwatchFrMatch": 83.822,
-        "earphoneOverwatchFrTags": "저역 비중 높음",
+        "earphoneOverwatchFrTags": "BASS_HEAVY",
+        "earphoneOverwatchPostAutoeqFrTags": "EQ_BASS_IMPROVED",
         "earphoneOverwatchPostAutoeqScore": 100,
         "earphoneShellMaterial": [
           "POLYMER"
@@ -11426,7 +11661,8 @@
           "PLUG_35MM"
         ],
         "earphoneValorantFrMatch": 88.006,
-        "earphoneValorantFrTags": "초고역 강조 주의",
+        "earphoneValorantFrTags": "ULTRA_TREBLE_HARSH",
+        "earphoneValorantPostAutoeqFrTags": "FOOTSTEP_CONTRAST_CAUTION",
         "earphoneValorantPostAutoeqScore": 87.324,
         "earphoneWearType": "OVER_EAR",
         "eyejokerRating": "RECOMMENDED",
@@ -11443,7 +11679,7 @@
         "ko": "심갓",
         "en": "SIMGOT"
       },
-      "priceKrw": 63100,
+      "priceKrw": 63400,
       "status": "reviewed",
       "saleStatus": "FOR_SALE",
       "aliUrl": "https://s.click.aliexpress.com/e/_c3uhYQsP",
@@ -11465,7 +11701,8 @@
           "WITH_MIC"
         ],
         "earphoneOverwatchFrMatch": 78.391,
-        "earphoneOverwatchFrTags": "저역 마스킹 주의",
+        "earphoneOverwatchFrTags": "BASS_MASKING",
+        "earphoneOverwatchPostAutoeqFrTags": "EQ_BASS_IMPROVED",
         "earphoneOverwatchPostAutoeqScore": 100,
         "earphoneShellMaterial": [
           "POLYMER"
@@ -11475,6 +11712,7 @@
           "USB_C_DAC"
         ],
         "earphoneValorantFrMatch": 77.39,
+        "earphoneValorantPostAutoeqFrTags": "UPPER_TREBLE_DROP",
         "earphoneValorantPostAutoeqScore": 74.571,
         "earphoneWearType": "OVER_EAR",
         "eyejokerRating": "MILD_RECOMMENDATION",
@@ -11491,7 +11729,7 @@
         "ko": "NiceHCK",
         "en": "NiceHCK"
       },
-      "priceKrw": 35600,
+      "priceKrw": 35800,
       "status": "proposed",
       "saleStatus": "FOR_SALE",
       "aliUrl": null,
@@ -11529,7 +11767,7 @@
         "ko": "키위이어스",
         "en": "KiwiEars"
       },
-      "priceKrw": 394500,
+      "priceKrw": 396300,
       "status": "proposed",
       "saleStatus": "FOR_SALE",
       "aliUrl": null,
@@ -11566,7 +11804,7 @@
         "ko": "Binary Acoustics",
         "en": "Binary Acoustics"
       },
-      "priceKrw": 262500,
+      "priceKrw": 263700,
       "status": "proposed",
       "saleStatus": "FOR_SALE",
       "aliUrl": null,
@@ -11603,7 +11841,7 @@
         "ko": "AFUL",
         "en": "AFUL"
       },
-      "priceKrw": 315300,
+      "priceKrw": 316800,
       "status": "proposed",
       "saleStatus": "FOR_SALE",
       "aliUrl": "https://s.click.aliexpress.com/e/_c3BFSQ3T",
@@ -11640,7 +11878,7 @@
         "ko": "ZiiGaat",
         "en": "ZiiGaat"
       },
-      "priceKrw": 262500,
+      "priceKrw": 263700,
       "status": "proposed",
       "saleStatus": "FOR_SALE",
       "aliUrl": null,
@@ -11702,7 +11940,8 @@
         "earphoneNozzleDiameterMaxMm": 5.94,
         "earphoneNozzleDiameterMm": 5.25,
         "earphoneOverwatchFrMatch": 86.198,
-        "earphoneOverwatchFrTags": "저역 비중 높음",
+        "earphoneOverwatchFrTags": "BASS_HEAVY",
+        "earphoneOverwatchPostAutoeqFrTags": "EQ_BASS_IMPROVED",
         "earphoneOverwatchPostAutoeqScore": 100,
         "earphoneShellMaterial": [
           "POLYMER"
@@ -11711,6 +11950,7 @@
           "PLUG_35MM"
         ],
         "earphoneValorantFrMatch": 92.151,
+        "earphoneValorantPostAutoeqFrTags": "EQ_RELIANCE_HIGH",
         "earphoneValorantPostAutoeqScore": 94.127,
         "earphoneWearType": "OVER_EAR",
         "earphoneWeightG": 4.2,
@@ -11765,7 +12005,7 @@
         "ko": "KZ",
         "en": "KZ"
       },
-      "priceKrw": 54100,
+      "priceKrw": 54300,
       "status": "proposed",
       "saleStatus": "FOR_SALE",
       "aliUrl": "https://s.click.aliexpress.com/e/_c4k0YkB5",
@@ -11799,7 +12039,7 @@
         "ko": "Juzear",
         "en": "Juzear"
       },
-      "priceKrw": 145100,
+      "priceKrw": 145800,
       "status": "testing",
       "saleStatus": "FOR_SALE",
       "aliUrl": null,
@@ -11859,7 +12099,8 @@
         ],
         "earphoneNozzleDiameterMm": 4.4,
         "earphoneOverwatchFrMatch": 92.15,
-        "earphoneOverwatchFrTags": "저역 비중 높음",
+        "earphoneOverwatchFrTags": "BASS_HEAVY",
+        "earphoneOverwatchPostAutoeqFrTags": "EQ_BASS_IMPROVED",
         "earphoneOverwatchPostAutoeqScore": 100,
         "earphoneSensitivityDbSplMw": 106,
         "earphoneShellMaterial": [
@@ -11869,6 +12110,7 @@
           "PLUG_35MM"
         ],
         "earphoneValorantFrMatch": 76.058,
+        "earphoneValorantPostAutoeqFrTags": "HIGH_AIR_IMBALANCE",
         "earphoneValorantPostAutoeqScore": 86.178,
         "earphoneWearType": "OVER_EAR",
         "eyejokerRating": "MILD_RECOMMENDATION",
@@ -11946,7 +12188,8 @@
           "WITHOUT_MIC"
         ],
         "earphoneOverwatchFrMatch": 75.185,
-        "earphoneOverwatchFrTags": "저역 마스킹 주의",
+        "earphoneOverwatchFrTags": "BASS_MASKING",
+        "earphoneOverwatchPostAutoeqFrTags": "EQ_BASS_IMPROVED",
         "earphoneOverwatchPostAutoeqScore": 100,
         "earphoneSensitivityDbSplMw": 103,
         "earphoneShellMaterial": [
@@ -12048,7 +12291,7 @@
         "ko": "Hidizs",
         "en": "Hidizs"
       },
-      "priceKrw": 249300,
+      "priceKrw": 250500,
       "status": "proposed",
       "saleStatus": "FOR_SALE",
       "aliUrl": null,
@@ -12085,7 +12328,7 @@
         "ko": "EPZ",
         "en": "EPZ"
       },
-      "priceKrw": 684700,
+      "priceKrw": 687800,
       "status": "testing",
       "saleStatus": "FOR_SALE",
       "aliUrl": null,
@@ -12141,7 +12384,7 @@
         "ko": "TANCHJIM",
         "en": "TANCHJIM"
       },
-      "priceKrw": 47000,
+      "priceKrw": 47200,
       "status": "reviewed",
       "saleStatus": "FOR_SALE",
       "aliUrl": "https://s.click.aliexpress.com/e/_c3xrZV5N",
@@ -12164,7 +12407,8 @@
           "WITHOUT_MIC"
         ],
         "earphoneOverwatchFrMatch": 76.795,
-        "earphoneOverwatchFrTags": "저역 마스킹 주의",
+        "earphoneOverwatchFrTags": "BASS_MASKING",
+        "earphoneOverwatchPostAutoeqFrTags": "EQ_BASS_IMPROVED",
         "earphoneOverwatchPostAutoeqScore": 100,
         "earphoneShellMaterial": [
           "POLYMER",
@@ -12176,7 +12420,8 @@
           "USB_C_DAC"
         ],
         "earphoneValorantFrMatch": 64.113,
-        "earphoneValorantFrTags": "단서 대역 대비 약함 · 발소리 대역 약함",
+        "earphoneValorantFrTags": "FOOTSTEP_CONTRAST_CAUTION · FOOTSTEP_CUE_WEAK",
+        "earphoneValorantPostAutoeqFrTags": "EQ_FOOTSTEP_IMPROVED",
         "earphoneValorantPostAutoeqScore": 94.35,
         "earphoneWearType": "OVER_EAR",
         "eyejokerRating": "RECOMMENDED",
@@ -12193,7 +12438,7 @@
         "ko": "CCA",
         "en": "CCA"
       },
-      "priceKrw": 64600,
+      "priceKrw": 64900,
       "status": "proposed",
       "saleStatus": "FOR_SALE",
       "aliUrl": null,
@@ -12230,7 +12475,7 @@
         "ko": "HE",
         "en": "HE"
       },
-      "priceKrw": 104200,
+      "priceKrw": 104700,
       "status": "reviewed",
       "saleStatus": "FOR_SALE",
       "aliUrl": null,
@@ -12252,7 +12497,8 @@
           "WITHOUT_MIC"
         ],
         "earphoneOverwatchFrMatch": 70.678,
-        "earphoneOverwatchFrTags": "저역 마스킹 주의",
+        "earphoneOverwatchFrTags": "BASS_MASKING",
+        "earphoneOverwatchPostAutoeqFrTags": "EQ_BASS_IMPROVED",
         "earphoneOverwatchPostAutoeqScore": 100,
         "earphoneShellMaterial": [
           "POLYMER",
@@ -12263,7 +12509,8 @@
           "PLUG_44MM"
         ],
         "earphoneValorantFrMatch": 49.473,
-        "earphoneValorantFrTags": "발소리 대역 약함 · 단서 대역 대비 약함",
+        "earphoneValorantFrTags": "FOOTSTEP_CUE_WEAK · FOOTSTEP_CONTRAST_CAUTION",
+        "earphoneValorantPostAutoeqFrTags": "EQ_RELIANCE_HIGH · EQ_FOOTSTEP_IMPROVED",
         "earphoneValorantPostAutoeqScore": 95.39,
         "earphoneWearType": "OVER_EAR",
         "eyejokerRating": "MILD_RECOMMENDATION",
@@ -12317,7 +12564,7 @@
         "ko": "Kefine",
         "en": "Kefine"
       },
-      "priceKrw": 170200,
+      "priceKrw": 171000,
       "status": "proposed",
       "saleStatus": "FOR_SALE",
       "aliUrl": "https://s.click.aliexpress.com/e/_c4Delojd",
@@ -12354,7 +12601,7 @@
         "ko": "Noble Audio",
         "en": "Noble Audio"
       },
-      "priceKrw": 592400,
+      "priceKrw": 595100,
       "status": "proposed",
       "saleStatus": "FOR_SALE",
       "aliUrl": null,
@@ -12382,7 +12629,7 @@
         "ko": "수월우",
         "en": "Moondrop"
       },
-      "priceKrw": 130600,
+      "priceKrw": 131200,
       "status": "proposed",
       "saleStatus": "FOR_SALE",
       "aliUrl": "https://s.click.aliexpress.com/e/_c4Os4ilX",
@@ -12456,8 +12703,8 @@
         "ko": "Sound Rhyme",
         "en": "Sound Rhyme"
       },
-      "priceKrw": 236100,
-      "status": "arrived",
+      "priceKrw": 237200,
+      "status": "testing",
       "saleStatus": "FOR_SALE",
       "aliUrl": null,
       "image": "/images/55dcd0de-31a0-4d25-8e98-64bc8d04ca15.avif",
@@ -12494,7 +12741,7 @@
         "ko": "OnePlus",
         "en": "OnePlus"
       },
-      "priceKrw": 158300,
+      "priceKrw": 159000,
       "status": "proposed",
       "saleStatus": "FOR_SALE",
       "aliUrl": null,
@@ -12524,7 +12771,7 @@
         "ko": "AFUL",
         "en": "AFUL"
       },
-      "priceKrw": 157000,
+      "priceKrw": 157700,
       "status": "proposed",
       "saleStatus": "FOR_SALE",
       "aliUrl": "https://s.click.aliexpress.com/e/_c3k436NP",
@@ -12562,7 +12809,7 @@
         "ko": "Juzear",
         "en": "Juzear"
       },
-      "priceKrw": 154300,
+      "priceKrw": 155000,
       "status": "testing",
       "saleStatus": "FOR_SALE",
       "aliUrl": null,
@@ -12632,7 +12879,8 @@
           "PLUG_35MM"
         ],
         "earphoneValorantFrMatch": 80.665,
-        "earphoneValorantFrTags": "단서 대역 대비 약함",
+        "earphoneValorantFrTags": "FOOTSTEP_CONTRAST_CAUTION",
+        "earphoneValorantPostAutoeqFrTags": "EQ_FOOTSTEP_IMPROVED",
         "earphoneValorantPostAutoeqScore": 93.335,
         "earphoneWearType": "OVER_EAR",
         "earphoneWeightG": 5,
@@ -12650,7 +12898,7 @@
         "ko": "EPZ",
         "en": "EPZ"
       },
-      "priceKrw": 461700,
+      "priceKrw": 463800,
       "status": "testing",
       "saleStatus": "FOR_SALE",
       "aliUrl": null,
@@ -12718,7 +12966,8 @@
           "PLUG_44MM"
         ],
         "earphoneValorantFrMatch": 69.008,
-        "earphoneValorantFrTags": "단서 대역 대비 약함",
+        "earphoneValorantFrTags": "FOOTSTEP_CONTRAST_CAUTION",
+        "earphoneValorantPostAutoeqFrTags": "EQ_FOOTSTEP_IMPROVED",
         "earphoneValorantPostAutoeqScore": 92.867,
         "earphoneWearType": "OVER_EAR",
         "eyejokerRating": "RECOMMENDED",
@@ -12757,7 +13006,8 @@
           "WITHOUT_MIC"
         ],
         "earphoneOverwatchFrMatch": 87.924,
-        "earphoneOverwatchFrTags": "저역 비중 높음",
+        "earphoneOverwatchFrTags": "BASS_HEAVY",
+        "earphoneOverwatchPostAutoeqFrTags": "EQ_BASS_IMPROVED",
         "earphoneOverwatchPostAutoeqScore": 100,
         "earphoneSensitivityDbSplMw": 110,
         "earphoneShellMaterial": [
@@ -12913,7 +13163,8 @@
           "WITHOUT_MIC"
         ],
         "earphoneOverwatchFrMatch": 75.059,
-        "earphoneOverwatchFrTags": "저역 마스킹 주의",
+        "earphoneOverwatchFrTags": "BASS_MASKING",
+        "earphoneOverwatchPostAutoeqFrTags": "EQ_BASS_IMPROVED",
         "earphoneOverwatchPostAutoeqScore": 100,
         "earphoneSensitivityDbSplMw": 103,
         "earphoneShellMaterial": [
@@ -12940,7 +13191,7 @@
         "ko": "7Hz",
         "en": "7Hz"
       },
-      "priceKrw": 46200,
+      "priceKrw": 46400,
       "status": "reviewed",
       "saleStatus": "FOR_SALE",
       "aliUrl": "https://s.click.aliexpress.com/e/_c3kPFa3h",
@@ -12963,7 +13214,8 @@
           "WITHOUT_MIC"
         ],
         "earphoneOverwatchFrMatch": 80.909,
-        "earphoneOverwatchFrTags": "저역 비중 높음",
+        "earphoneOverwatchFrTags": "BASS_HEAVY",
+        "earphoneOverwatchPostAutoeqFrTags": "EQ_BASS_IMPROVED",
         "earphoneOverwatchPostAutoeqScore": 100,
         "earphoneShellMaterial": [
           "METAL"
@@ -13027,7 +13279,7 @@
         "ko": "Bose",
         "en": "Bose"
       },
-      "priceKrw": 394500,
+      "priceKrw": 396300,
       "status": "proposed",
       "saleStatus": "FOR_SALE",
       "aliUrl": null,
@@ -13055,7 +13307,7 @@
         "ko": "EPZ",
         "en": "EPZ"
       },
-      "priceKrw": 97800,
+      "priceKrw": 98200,
       "status": "reviewed",
       "saleStatus": "FOR_SALE",
       "aliUrl": null,
@@ -13078,7 +13330,8 @@
           "WITH_MIC"
         ],
         "earphoneOverwatchFrMatch": 93.153,
-        "earphoneOverwatchFrTags": "저역 비중 높음",
+        "earphoneOverwatchFrTags": "BASS_HEAVY",
+        "earphoneOverwatchPostAutoeqFrTags": "EQ_BASS_IMPROVED",
         "earphoneOverwatchPostAutoeqScore": 100,
         "earphoneShellMaterial": [
           "POLYMER"
@@ -13088,6 +13341,7 @@
           "USB_C_DAC"
         ],
         "earphoneValorantFrMatch": 76.548,
+        "earphoneValorantPostAutoeqFrTags": "HIGH_AIR_IMBALANCE",
         "earphoneValorantPostAutoeqScore": 95.16,
         "earphoneWearType": "OVER_EAR",
         "earphoneWeightG": 4.4,
@@ -13135,10 +13389,12 @@
         "earphoneFrSignature": "차분한 저음형",
         "earphoneFrTrebleRisk": "주의",
         "earphoneOverwatchFrMatch": 54.343,
-        "earphoneOverwatchFrTags": "저역 마스킹 주의",
+        "earphoneOverwatchFrTags": "BASS_MASKING",
+        "earphoneOverwatchPostAutoeqFrTags": "EQ_BASS_IMPROVED",
         "earphoneOverwatchPostAutoeqScore": 100,
         "earphoneValorantFrMatch": 5.44,
-        "earphoneValorantFrTags": "상단 대역 급감 주의 · 저역 마스킹 주의",
+        "earphoneValorantFrTags": "UPPER_TREBLE_DROP · BASS_MASKING · TREBLE_PEAK_HARSH · CUE_BAND_OVERBOOST",
+        "earphoneValorantPostAutoeqFrTags": "EQ_RELIANCE_HIGH · UPPER_TREBLE_DROP · EQ_BASS_IMPROVED · EQ_TREBLE_IMPROVED",
         "earphoneValorantPostAutoeqScore": 53.568,
         "earphoneWearType": "OVER_EAR",
         "earphoneWeightG": 4.4,
@@ -13156,7 +13412,7 @@
         "ko": "심갓",
         "en": "SIMGOT"
       },
-      "priceKrw": 288900,
+      "priceKrw": 290200,
       "status": "proposed",
       "saleStatus": "FOR_SALE",
       "aliUrl": "https://s.click.aliexpress.com/e/_c3ovGFeV",
@@ -13193,7 +13449,7 @@
         "ko": "Kefine",
         "en": "Kefine"
       },
-      "priceKrw": 249300,
+      "priceKrw": 250500,
       "status": "proposed",
       "saleStatus": "FOR_SALE",
       "aliUrl": "https://s.click.aliexpress.com/e/_c3bzPMqv",
@@ -13252,7 +13508,8 @@
           "WITH_MIC"
         ],
         "earphoneOverwatchFrMatch": 62.655,
-        "earphoneOverwatchFrTags": "저역 마스킹 주의 · 좌우 밸런스 주의",
+        "earphoneOverwatchFrTags": "BASS_MASKING · CHANNEL_IMBALANCE",
+        "earphoneOverwatchPostAutoeqFrTags": "CHANNEL_IMBALANCE · EQ_BASS_IMPROVED",
         "earphoneOverwatchPostAutoeqScore": 79.303,
         "earphoneShellMaterial": [
           "METAL"
@@ -13261,7 +13518,8 @@
           "PLUG_35MM"
         ],
         "earphoneValorantFrMatch": 49.01,
-        "earphoneValorantFrTags": "좌우 밸런스 주의",
+        "earphoneValorantFrTags": "CHANNEL_IMBALANCE",
+        "earphoneValorantPostAutoeqFrTags": "EQ_RELIANCE_HIGH · CHANNEL_IMBALANCE",
         "earphoneValorantPostAutoeqScore": 59.065,
         "earphoneWearType": "OVER_EAR",
         "eyejokerRating": "NO_RECOMMENDATION",
@@ -13352,7 +13610,7 @@
         "ko": "키위이어스",
         "en": "KiwiEars"
       },
-      "priceKrw": 66000,
+      "priceKrw": 66300,
       "status": "proposed",
       "saleStatus": "FOR_SALE",
       "aliUrl": null,
@@ -13411,7 +13669,8 @@
           "WITHOUT_MIC"
         ],
         "earphoneOverwatchFrMatch": 79.496,
-        "earphoneOverwatchFrTags": "저역 마스킹 주의",
+        "earphoneOverwatchFrTags": "BASS_MASKING",
+        "earphoneOverwatchPostAutoeqFrTags": "EQ_BASS_IMPROVED",
         "earphoneOverwatchPostAutoeqScore": 100,
         "earphoneShellMaterial": [
           "POLYMER"
@@ -13420,7 +13679,8 @@
           "PLUG_44MM"
         ],
         "earphoneValorantFrMatch": 68.455,
-        "earphoneValorantFrTags": "단서 대역 대비 약함",
+        "earphoneValorantFrTags": "FOOTSTEP_CONTRAST_CAUTION",
+        "earphoneValorantPostAutoeqFrTags": "EQ_FOOTSTEP_IMPROVED",
         "earphoneValorantPostAutoeqScore": 96.17,
         "earphoneWearType": "OVER_EAR",
         "eyejokerRating": "HIGHLY_RECOMMENDED",
@@ -13459,7 +13719,8 @@
           "WITH_MIC"
         ],
         "earphoneOverwatchFrMatch": 72.093,
-        "earphoneOverwatchFrTags": "저역 마스킹 주의",
+        "earphoneOverwatchFrTags": "BASS_MASKING",
+        "earphoneOverwatchPostAutoeqFrTags": "EQ_BASS_IMPROVED",
         "earphoneOverwatchPostAutoeqScore": 100,
         "earphoneShellMaterial": [
           "METAL"
@@ -13468,7 +13729,8 @@
           "PLUG_35MM"
         ],
         "earphoneValorantFrMatch": 57.559,
-        "earphoneValorantFrTags": "상단 대역 급감 주의",
+        "earphoneValorantFrTags": "UPPER_TREBLE_DROP",
+        "earphoneValorantPostAutoeqFrTags": "EQ_RELIANCE_HIGH · UPPER_TREBLE_DROP",
         "earphoneValorantPostAutoeqScore": 82.989,
         "earphoneWearType": "UNDER_EAR",
         "eyejokerRating": "MILD_RECOMMENDATION",
@@ -13508,7 +13770,8 @@
           "WITHOUT_MIC"
         ],
         "earphoneOverwatchFrMatch": 82.72,
-        "earphoneOverwatchFrTags": "저역 비중 높음",
+        "earphoneOverwatchFrTags": "BASS_HEAVY",
+        "earphoneOverwatchPostAutoeqFrTags": "EQ_BASS_IMPROVED",
         "earphoneOverwatchPostAutoeqScore": 100,
         "earphoneShellMaterial": [
           "METAL"
@@ -13517,7 +13780,8 @@
           "PLUG_35MM"
         ],
         "earphoneValorantFrMatch": 73.292,
-        "earphoneValorantFrTags": "초고역 강조 주의 · 단서 대역 평탄화 주의",
+        "earphoneValorantFrTags": "ULTRA_TREBLE_HARSH · CUE_BAND_OVERBOOST · FOOTSTEP_CONTRAST_CAUTION · TREBLE_PEAK_HARSH",
+        "earphoneValorantPostAutoeqFrTags": "EQ_TREBLE_IMPROVED · EQ_FOOTSTEP_IMPROVED",
         "earphoneValorantPostAutoeqScore": 91.348,
         "earphoneWearType": "OVER_EAR",
         "eyejokerRating": "RECOMMENDED",
@@ -13607,7 +13871,7 @@
         "ko": "Padsmith",
         "en": "Padsmith"
       },
-      "priceKrw": 151700,
+      "priceKrw": 152400,
       "status": "proposed",
       "saleStatus": "FOR_SALE",
       "aliUrl": null,
@@ -13633,7 +13897,7 @@
         "ko": "키위이어스",
         "en": "KiwiEars"
       },
-      "priceKrw": 262500,
+      "priceKrw": 263700,
       "status": "proposed",
       "saleStatus": "FOR_SALE",
       "aliUrl": null,
@@ -13706,7 +13970,7 @@
         "ko": "ZiiGaat",
         "en": "ZiiGaat"
       },
-      "priceKrw": 368100,
+      "priceKrw": 369800,
       "status": "proposed",
       "saleStatus": "FOR_SALE",
       "aliUrl": "https://s.click.aliexpress.com/e/_c39bsw8r",
@@ -13863,7 +14127,7 @@
         "ko": "로지텍",
         "en": "Logitech"
       },
-      "priceKrw": 303400,
+      "priceKrw": 304800,
       "status": "proposed",
       "saleStatus": "FOR_SALE",
       "aliUrl": null,
@@ -13893,7 +14157,7 @@
         "ko": "애플",
         "en": "Apple"
       },
-      "priceKrw": 328500,
+      "priceKrw": 330000,
       "status": "proposed",
       "saleStatus": "FOR_SALE",
       "aliUrl": null,
@@ -13921,7 +14185,7 @@
         "ko": "Temperament",
         "en": "Temperament"
       },
-      "priceKrw": 64900,
+      "priceKrw": 65200,
       "status": "proposed",
       "saleStatus": "FOR_SALE",
       "aliUrl": null,
@@ -13958,7 +14222,7 @@
         "ko": "소니",
         "en": "Sony"
       },
-      "priceKrw": 395800,
+      "priceKrw": 397600,
       "status": "proposed",
       "saleStatus": "FOR_SALE",
       "aliUrl": null,
@@ -13987,7 +14251,7 @@
         "ko": "LETSHUOER",
         "en": "LETSHUOER"
       },
-      "priceKrw": 130600,
+      "priceKrw": 131200,
       "status": "proposed",
       "saleStatus": "FOR_SALE",
       "aliUrl": "https://s.click.aliexpress.com/e/_c2QOery1",
@@ -14054,7 +14318,8 @@
           "PLUG_44MM"
         ],
         "earphoneValorantFrMatch": 68.87,
-        "earphoneValorantFrTags": "발소리 대역 약함",
+        "earphoneValorantFrTags": "FOOTSTEP_CUE_WEAK",
+        "earphoneValorantPostAutoeqFrTags": "EQ_RELIANCE_HIGH · EQ_FOOTSTEP_IMPROVED",
         "earphoneValorantPostAutoeqScore": 81.434,
         "earphoneWearType": "OVER_EAR",
         "eyejokerRating": "MILD_RECOMMENDATION",
@@ -14093,7 +14358,8 @@
           "WITH_MIC"
         ],
         "earphoneOverwatchFrMatch": 81.065,
-        "earphoneOverwatchFrTags": "저역 비중 높음",
+        "earphoneOverwatchFrTags": "BASS_HEAVY",
+        "earphoneOverwatchPostAutoeqFrTags": "EQ_BASS_IMPROVED",
         "earphoneOverwatchPostAutoeqScore": 100,
         "earphoneShellMaterial": [
           "POLYMER"
@@ -14102,6 +14368,7 @@
           "USB_C_DAC"
         ],
         "earphoneValorantFrMatch": 67.398,
+        "earphoneValorantPostAutoeqFrTags": "HIGH_AIR_IMBALANCE",
         "earphoneValorantPostAutoeqScore": 88.637,
         "earphoneWearType": "OVER_EAR",
         "eyejokerRating": "MILD_RECOMMENDATION",
@@ -14118,7 +14385,7 @@
         "ko": "Binary Acoustics",
         "en": "Binary Acoustics"
       },
-      "priceKrw": 368100,
+      "priceKrw": 369700,
       "status": "proposed",
       "saleStatus": "FOR_SALE",
       "aliUrl": null,

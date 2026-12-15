@@ -102,6 +102,13 @@
       "multiple": false,
       "options": [
         {
+          "value": "BUNDLE",
+          "label": {
+            "ko": "번들 동봉",
+            "en": "Included Bundle"
+          }
+        },
+        {
           "value": "DISCONTINUED",
           "label": {
             "ko": "단종",
@@ -1018,7 +1025,11 @@
         "mechanism": "magnetic",
         "polarity": "N",
         "startingForceSpec": 50,
-        "totalTravelSpec": 4
+        "stem": "POM",
+        "totalTravelSpec": 4,
+        "upperHousing": [
+          "PC"
+        ]
       },
       "firstSeenAt": null,
       "testedAt": null
@@ -1750,7 +1761,7 @@
         "ko": "게이트론",
         "en": "GATERON"
       },
-      "priceKrw": 78500,
+      "priceKrw": 78900,
       "status": "testing",
       "saleStatus": "FOR_SALE",
       "aliUrl": null,
@@ -2319,7 +2330,11 @@
         "polarity": "N",
         "springLength": 21,
         "startingForceSpec": 35,
-        "totalTravelSpec": 3.5
+        "stem": "POM",
+        "totalTravelSpec": 3.5,
+        "upperHousing": [
+          "PC"
+        ]
       },
       "firstSeenAt": null,
       "testedAt": null
@@ -2743,10 +2758,17 @@
         "bottomOutForceSpec": 50,
         "bottomOutHarshness": false,
         "category": "리니어",
+        "lowerHousing": [
+          "NYLON"
+        ],
         "mechanism": "magnetic",
         "polarity": "N",
         "startingForceSpec": 35,
-        "totalTravelSpec": 4
+        "stem": "POM",
+        "totalTravelSpec": 4,
+        "upperHousing": [
+          "PC"
+        ]
       },
       "firstSeenAt": null,
       "testedAt": null
@@ -3209,6 +3231,8 @@
           "PA66"
         ],
         "mechanism": "magnetic",
+        "spring": "싱글",
+        "springLength": 15,
         "startingForceSpec": 43,
         "stem": "POM",
         "totalTravelSpec": 3.5,
@@ -3495,7 +3519,7 @@
         "ko": "우큐 스튜디오",
         "en": "Wuque Studio"
       },
-      "priceKrw": 2600,
+      "priceKrw": 2700,
       "status": "testing",
       "saleStatus": "FOR_SALE",
       "aliUrl": null,
@@ -3651,7 +3675,7 @@
         "ko": "에버글라이드",
         "en": "EVERGLIDE"
       },
-      "priceKrw": 26400,
+      "priceKrw": 26600,
       "status": "proposed",
       "saleStatus": "FOR_SALE",
       "aliUrl": null,
@@ -3660,10 +3684,17 @@
         "bottomOutForceSpec": 48,
         "bottomOutHarshness": false,
         "category": "리니어",
+        "lowerHousing": [
+          "PA66"
+        ],
         "mechanism": "magnetic",
         "polarity": "N",
         "startingForceSpec": 37,
-        "totalTravelSpec": 3.7
+        "stem": "POM",
+        "totalTravelSpec": 3.7,
+        "upperHousing": [
+          "PC"
+        ]
       },
       "firstSeenAt": null,
       "testedAt": null
@@ -3812,9 +3843,17 @@
         "bottomOutForceSpec": 60,
         "bottomOutHarshness": false,
         "category": "리니어",
+        "lowerHousing": [
+          "PA66"
+        ],
         "mechanism": "magnetic",
+        "springLength": 12.5,
         "startingForceSpec": 30,
-        "totalTravelSpec": 3.6
+        "stem": "POM",
+        "totalTravelSpec": 3.6,
+        "upperHousing": [
+          "PC"
+        ]
       },
       "firstSeenAt": null,
       "testedAt": null
@@ -4998,11 +5037,18 @@
       "values": {
         "bottomOutHarshness": true,
         "category": "리니어",
+        "lowerHousing": [
+          "NYLON"
+        ],
         "mechanism": "magnetic",
         "polarity": "N",
         "springLength": 21,
         "startingForceSpec": 35,
-        "totalTravelSpec": 3.5
+        "stem": "POM",
+        "totalTravelSpec": 3.5,
+        "upperHousing": [
+          "PC"
+        ]
       },
       "firstSeenAt": null,
       "testedAt": null
@@ -6479,6 +6525,7 @@
         ],
         "mechanism": "magnetic",
         "polarity": "N",
+        "spring": "싱글(비자성)",
         "springLength": 21,
         "stem": "POM",
         "upperHousing": [
@@ -6650,8 +6697,15 @@
         "bottomOutHarshness": false,
         "category": "리니어",
         "eyejokerRating": "ANTICIPATING",
+        "lowerHousing": [
+          "PC"
+        ],
         "mechanism": "magnetic",
-        "polarity": "N"
+        "polarity": "N",
+        "stem": "POM",
+        "upperHousing": [
+          "PC"
+        ]
       },
       "firstSeenAt": null,
       "testedAt": null
@@ -6952,7 +7006,7 @@
         "ko": "에버글라이드",
         "en": "EVERGLIDE"
       },
-      "priceKrw": 15000,
+      "priceKrw": 15100,
       "status": "proposed",
       "saleStatus": "FOR_SALE",
       "aliUrl": null,

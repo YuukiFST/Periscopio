@@ -102,6 +102,13 @@
       "multiple": false,
       "options": [
         {
+          "value": "BUNDLE",
+          "label": {
+            "ko": "번들 동봉",
+            "en": "Included Bundle"
+          }
+        },
+        {
           "value": "DISCONTINUED",
           "label": {
             "ko": "단종",
@@ -1725,7 +1732,7 @@
         "ko": "에이수스",
         "en": "ASUS"
       },
-      "priceKrw": 618700,
+      "priceKrw": 621600,
       "status": "proposed",
       "saleStatus": "FOR_SALE",
       "aliUrl": null,
@@ -2000,7 +2007,7 @@
         "ko": "애즈락",
         "en": "ASRock"
       },
-      "priceKrw": 922200,
+      "priceKrw": 926400,
       "status": "unreleased",
       "saleStatus": "unreleased",
       "aliUrl": null,
@@ -2697,7 +2704,7 @@
         "ko": "레노버",
         "en": "Lenovo"
       },
-      "priceKrw": 395800,
+      "priceKrw": 397600,
       "status": "unreleased",
       "saleStatus": "unreleased",
       "aliUrl": null,
@@ -2731,7 +2738,7 @@
         "ko": "삼성전자",
         "en": "Samsung"
       },
-      "priceKrw": 395800,
+      "priceKrw": 397600,
       "status": "proposed",
       "saleStatus": "FOR_SALE",
       "aliUrl": null,
@@ -2897,7 +2904,7 @@
         "ko": "알파스캔",
         "en": "Alphascan"
       },
-      "priceKrw": 1095000,
+      "priceKrw": 1100000,
       "status": "unreleased",
       "saleStatus": "unreleased",
       "aliUrl": null,
@@ -3048,7 +3055,7 @@
         "ko": "TCL",
         "en": "TCL"
       },
-      "priceKrw": 263800,
+      "priceKrw": 265000,
       "status": "proposed",
       "saleStatus": "FOR_SALE",
       "aliUrl": null,
@@ -3768,7 +3775,7 @@
         "ko": "MINISFORUM",
         "en": "MINISFORUM"
       },
-      "priceKrw": 284800,
+      "priceKrw": 286100,
       "status": "proposed",
       "saleStatus": "FOR_SALE",
       "aliUrl": null,
@@ -4434,7 +4441,7 @@
         "ko": "애즈락",
         "en": "ASRock"
       },
-      "priceKrw": 922200,
+      "priceKrw": 926400,
       "status": "unreleased",
       "saleStatus": "unreleased",
       "aliUrl": null,
@@ -4504,7 +4511,7 @@
         "ko": "EHOMEWEI",
         "en": "EHOMEWEI"
       },
-      "priceKrw": 883800,
+      "priceKrw": 887800,
       "status": "proposed",
       "saleStatus": "FOR_SALE",
       "aliUrl": null,
@@ -5433,7 +5440,7 @@
         "ko": "에이서",
         "en": "ACER"
       },
-      "priceKrw": 1713700,
+      "priceKrw": 1721600,
       "status": "unreleased",
       "saleStatus": "unreleased",
       "aliUrl": null,
@@ -5813,7 +5820,7 @@
         "ko": "에이서",
         "en": "ACER"
       },
-      "priceKrw": 923500,
+      "priceKrw": 927700,
       "status": "unreleased",
       "saleStatus": "unreleased",
       "aliUrl": null,
@@ -5879,7 +5886,7 @@
         "ko": "알파스캔",
         "en": "Alphascan"
       },
-      "priceKrw": 1374800,
+      "priceKrw": 1368200,
       "status": "unreleased",
       "saleStatus": "unreleased",
       "aliUrl": null,
@@ -6098,7 +6105,7 @@
         "ko": "TCL",
         "en": "TCL"
       },
-      "priceKrw": 789100,
+      "priceKrw": 792500,
       "status": "proposed",
       "saleStatus": "FOR_SALE",
       "aliUrl": null,
@@ -6261,7 +6268,7 @@
         "ko": "에이수스",
         "en": "ASUS"
       },
-      "priceKrw": 394500,
+      "priceKrw": 396300,
       "status": "proposed",
       "saleStatus": "FOR_SALE",
       "aliUrl": "https://s.click.aliexpress.com/e/_c3ICSe9P",
@@ -6709,7 +6716,7 @@
         "ko": "델",
         "en": "Dell"
       },
-      "priceKrw": 1451200,
+      "priceKrw": 1457800,
       "status": "unreleased",
       "saleStatus": "unreleased",
       "aliUrl": null,
@@ -6928,7 +6935,7 @@
         "ko": "델",
         "en": "Dell"
       },
-      "priceKrw": 3957800,
+      "priceKrw": 3975900,
       "status": "proposed",
       "saleStatus": "FOR_SALE",
       "aliUrl": null,
@@ -7427,7 +7434,7 @@
         "ko": "에이수스",
         "en": "ASUS"
       },
-      "priceKrw": 3560700,
+      "priceKrw": 3577000,
       "status": "unreleased",
       "saleStatus": "unreleased",
       "aliUrl": null,
@@ -8118,7 +8125,7 @@
         "ko": "ARZOPA",
         "en": "ARZOPA"
       },
-      "priceKrw": 244000,
+      "priceKrw": 243100,
       "status": "proposed",
       "saleStatus": "FOR_SALE",
       "aliUrl": null,
@@ -8221,7 +8228,7 @@
         "ko": "TCL",
         "en": "TCL"
       },
-      "priceKrw": 295600,
+      "priceKrw": 296900,
       "status": "proposed",
       "saleStatus": "FOR_SALE",
       "aliUrl": null,
@@ -8502,7 +8509,7 @@
         "ko": "레노버",
         "en": "Lenovo"
       },
-      "priceKrw": 831100,
+      "priceKrw": 834900,
       "status": "proposed",
       "saleStatus": "FOR_SALE",
       "aliUrl": null,
@@ -9272,7 +9279,7 @@
     },
     {
       "id": "635a2441-6fd1-42bc-a7dc-a072c442a3dd",
-      "name": "MAG 272F800",
+      "name": "MAG 272F800 / 272F700 / 272F900 X24",
       "manufacturer": {
         "ko": "MSI",
         "en": "MSI"
@@ -9518,7 +9525,7 @@
         "ko": "MSI",
         "en": "MSI"
       },
-      "priceKrw": 724300,
+      "priceKrw": 727600,
       "status": "unreleased",
       "saleStatus": "unreleased",
       "aliUrl": null,
@@ -9591,7 +9598,7 @@
         "ko": "Intehill",
         "en": "Intehill"
       },
-      "priceKrw": 579200,
+      "priceKrw": 581800,
       "status": "proposed",
       "saleStatus": "FOR_SALE",
       "aliUrl": null,
@@ -9722,7 +9729,7 @@
         "ko": "애플",
         "en": "Apple"
       },
-      "priceKrw": 4352300,
+      "priceKrw": 4372200,
       "status": "proposed",
       "saleStatus": "FOR_SALE",
       "aliUrl": null,
@@ -9757,7 +9764,7 @@
         "ko": "애즈락",
         "en": "ASRock"
       },
-      "priceKrw": 1226600,
+      "priceKrw": 1230100,
       "status": "unreleased",
       "saleStatus": "unreleased",
       "aliUrl": null,
@@ -9931,7 +9938,7 @@
         "ko": "알파스캔",
         "en": "Alphascan"
       },
-      "priceKrw": 369400,
+      "priceKrw": 371100,
       "status": "proposed",
       "saleStatus": "FOR_SALE",
       "aliUrl": null,
@@ -10026,7 +10033,7 @@
         "ko": "에이서",
         "en": "ACER"
       },
-      "priceKrw": 1055400,
+      "priceKrw": 1060200,
       "status": "proposed",
       "saleStatus": "FOR_SALE",
       "aliUrl": null,
@@ -10134,7 +10141,7 @@
         "ko": "벤큐",
         "en": "BenQ"
       },
-      "priceKrw": 1187300,
+      "priceKrw": 1192800,
       "status": "proposed",
       "saleStatus": "FOR_SALE",
       "aliUrl": null,
@@ -10996,7 +11003,7 @@
         "ko": "벤큐",
         "en": "BenQ"
       },
-      "priceKrw": 1121400,
+      "priceKrw": 1126500,
       "status": "proposed",
       "saleStatus": "FOR_SALE",
       "aliUrl": null,
@@ -11031,7 +11038,7 @@
         "ko": "TCL",
         "en": "TCL"
       },
-      "priceKrw": 631300,
+      "priceKrw": 633900,
       "status": "proposed",
       "saleStatus": "FOR_SALE",
       "aliUrl": null,
@@ -11329,7 +11336,7 @@
         "ko": "에이수스",
         "en": "ASUS"
       },
-      "priceKrw": 1234400,
+      "priceKrw": 1229600,
       "status": "unreleased",
       "saleStatus": "unreleased",
       "aliUrl": null,
@@ -11412,7 +11419,7 @@
         "ko": "에이서",
         "en": "ACER"
       },
-      "priceKrw": 923500,
+      "priceKrw": 927700,
       "status": "unreleased",
       "saleStatus": "unreleased",
       "aliUrl": null,
@@ -11634,7 +11641,7 @@
         "ko": "ARZOPA",
         "en": "ARZOPA"
       },
-      "priceKrw": 191300,
+      "priceKrw": 192200,
       "status": "proposed",
       "saleStatus": "FOR_SALE",
       "aliUrl": null,
@@ -11746,7 +11753,7 @@
         "ko": "아오공",
         "en": "Aogong"
       },
-      "priceKrw": 216900,
+      "priceKrw": 217800,
       "status": "testing",
       "saleStatus": "FOR_SALE",
       "aliUrl": null,
@@ -11888,7 +11895,7 @@
         "ko": "뷰소닉",
         "en": "ViewSonic"
       },
-      "priceKrw": 369400,
+      "priceKrw": 371100,
       "status": "proposed",
       "saleStatus": "FOR_SALE",
       "aliUrl": null,
@@ -12070,7 +12077,7 @@
         "ko": "TCL",
         "en": "TCL"
       },
-      "priceKrw": 1282500,
+      "priceKrw": 1287900,
       "status": "proposed",
       "saleStatus": "FOR_SALE",
       "aliUrl": null,
@@ -12247,7 +12254,7 @@
         "ko": "ZEUSLAP",
         "en": "ZEUSLAP"
       },
-      "priceKrw": 237500,
+      "priceKrw": 238500,
       "status": "testing",
       "saleStatus": "FOR_SALE",
       "aliUrl": null,
@@ -12424,7 +12431,7 @@
         "ko": "벤큐",
         "en": "BenQ"
       },
-      "priceKrw": 1583100,
+      "priceKrw": 1590400,
       "status": "proposed",
       "saleStatus": "FOR_SALE",
       "aliUrl": null,
@@ -12890,7 +12897,7 @@
         "ko": "에이서",
         "en": "ACER"
       },
-      "priceKrw": 1715000,
+      "priceKrw": 1722900,
       "status": "unreleased",
       "saleStatus": "unreleased",
       "aliUrl": null,
@@ -12958,7 +12965,7 @@
         "ko": "알파스캔",
         "en": "Alphascan"
       },
-      "priceKrw": 651000,
+      "priceKrw": 653700,
       "status": "proposed",
       "saleStatus": "FOR_SALE",
       "aliUrl": null,
@@ -13012,7 +13019,7 @@
         "ko": "알파스캔",
         "en": "Alphascan"
       },
-      "priceKrw": 722700,
+      "priceKrw": 719200,
       "status": "unreleased",
       "saleStatus": "unreleased",
       "aliUrl": null,
@@ -13432,7 +13439,7 @@
         "ko": "MSI",
         "en": "MSI"
       },
-      "priceKrw": 207000,
+      "priceKrw": 207900,
       "status": "proposed",
       "saleStatus": "FOR_SALE",
       "aliUrl": null,
@@ -14231,7 +14238,7 @@
         "ko": "에이서",
         "en": "ACER"
       },
-      "priceKrw": 1055400,
+      "priceKrw": 1060200,
       "status": "proposed",
       "saleStatus": "FOR_SALE",
       "aliUrl": null,
@@ -14477,7 +14484,7 @@
         "ko": "WIMAXIT",
         "en": "WIMAXIT"
       },
-      "priceKrw": 275700,
+      "priceKrw": 277000,
       "status": "proposed",
       "saleStatus": "FOR_SALE",
       "aliUrl": null,
@@ -14762,7 +14769,7 @@
         "ko": "엘지전자",
         "en": "LGE"
       },
-      "priceKrw": 1978900,
+      "priceKrw": 1988000,
       "status": "proposed",
       "saleStatus": "FOR_SALE",
       "aliUrl": null,
@@ -15660,7 +15667,7 @@
         "ko": "애즈락",
         "en": "ASRock"
       },
-      "priceKrw": 526400,
+      "priceKrw": 528800,
       "status": "unreleased",
       "saleStatus": "unreleased",
       "aliUrl": null,
@@ -15802,7 +15809,7 @@
         "ko": "KYY",
         "en": "KYY"
       },
-      "priceKrw": 168900,
+      "priceKrw": 169600,
       "status": "proposed",
       "saleStatus": "FOR_SALE",
       "aliUrl": null,
@@ -15828,7 +15835,7 @@
         "ko": "MSI",
         "en": "MSI"
       },
-      "priceKrw": 831100,
+      "priceKrw": 834900,
       "status": "proposed",
       "saleStatus": "FOR_SALE",
       "aliUrl": null,
@@ -16723,7 +16730,7 @@
         "ko": "에이서",
         "en": "ACER"
       },
-      "priceKrw": 1187300,
+      "priceKrw": 1192800,
       "status": "unreleased",
       "saleStatus": "unreleased",
       "aliUrl": null,
@@ -16756,7 +16763,7 @@
         "ko": "에이서",
         "en": "ACER"
       },
-      "priceKrw": 1187300,
+      "priceKrw": 1192800,
       "status": "unreleased",
       "saleStatus": "unreleased",
       "aliUrl": null,
@@ -16889,7 +16896,7 @@
         "maxBrightnessSdrMeasured": 328,
         "maxBrightnessSdrSpec": 300,
         "overallRatingMonitor": "FLAWLESS",
-        "overshootAverage": 0.86,
+        "overshootAverage": 0.78,
         "overshootMax": 13.22,
         "panelMaker": "LG Display",
         "panelType": "TANDEM_WOLED",
@@ -17032,7 +17039,7 @@
         "ko": "필립스",
         "en": "Philips"
       },
-      "priceKrw": 1183800,
+      "priceKrw": 1188800,
       "status": "unreleased",
       "saleStatus": "unreleased",
       "aliUrl": null,
@@ -17067,7 +17074,7 @@
         "ko": "에이서",
         "en": "ACER"
       },
-      "priceKrw": 1978900,
+      "priceKrw": 1988000,
       "status": "proposed",
       "saleStatus": "FOR_SALE",
       "aliUrl": null,
@@ -17318,7 +17325,7 @@
         "ko": "알파스캔",
         "en": "Alphascan"
       },
-      "priceKrw": 1218700,
+      "priceKrw": 1213900,
       "status": "unreleased",
       "saleStatus": "unreleased",
       "aliUrl": null,
@@ -17569,7 +17576,7 @@
         "ko": "TCL",
         "en": "TCL"
       },
-      "priceKrw": 729900,
+      "priceKrw": 733000,
       "status": "proposed",
       "saleStatus": "FOR_SALE",
       "aliUrl": null,
@@ -17948,7 +17955,7 @@
         "ko": "에이수스",
         "en": "ASUS"
       },
-      "priceKrw": 2901100,
+      "priceKrw": 2914400,
       "status": "unreleased",
       "saleStatus": "unreleased",
       "aliUrl": null,
@@ -17989,7 +17996,7 @@
         "ko": "삼성전자",
         "en": "Samsung"
       },
-      "priceKrw": 1715000,
+      "priceKrw": 1722900,
       "status": "proposed",
       "saleStatus": "FOR_SALE",
       "aliUrl": null,
@@ -18271,7 +18278,7 @@
         "ko": "ARZOPA",
         "en": "ARZOPA"
       },
-      "priceKrw": 105500,
+      "priceKrw": 106000,
       "status": "proposed",
       "saleStatus": "FOR_SALE",
       "aliUrl": null,
@@ -18375,7 +18382,7 @@
         "ko": "에이수스",
         "en": "ASUS"
       },
-      "priceKrw": 1713700,
+      "priceKrw": 1721600,
       "status": "unreleased",
       "saleStatus": "unreleased",
       "aliUrl": null,
@@ -18516,7 +18523,7 @@
         "ko": "MSI",
         "en": "MSI"
       },
-      "priceKrw": 1374800,
+      "priceKrw": 1368200,
       "status": "proposed",
       "saleStatus": "FOR_SALE",
       "aliUrl": null,
@@ -18884,7 +18891,7 @@
         "ko": "ARZOPA",
         "en": "ARZOPA"
       },
-      "priceKrw": 171500,
+      "priceKrw": 172300,
       "status": "proposed",
       "saleStatus": "FOR_SALE",
       "aliUrl": null,
@@ -18961,7 +18968,7 @@
         "ko": "에이수스",
         "en": "ASUS"
       },
-      "priceKrw": 1449900,
+      "priceKrw": 1456500,
       "status": "unreleased",
       "saleStatus": "unreleased",
       "aliUrl": null,
@@ -19332,7 +19339,7 @@
         "ko": "삼성전자",
         "en": "Samsung"
       },
-      "priceKrw": 2770400,
+      "priceKrw": 2783100,
       "status": "proposed",
       "saleStatus": "FOR_SALE",
       "aliUrl": null,
@@ -19377,7 +19384,7 @@
         "ko": "에이수스",
         "en": "ASUS"
       },
-      "priceKrw": 1040900,
+      "priceKrw": 1045700,
       "status": "proposed",
       "saleStatus": "FOR_SALE",
       "aliUrl": null,
@@ -19475,7 +19482,7 @@
         "ko": "NexiGo",
         "en": "NexiGo"
       },
-      "priceKrw": 618700,
+      "priceKrw": 621600,
       "status": "proposed",
       "saleStatus": "FOR_SALE",
       "aliUrl": null,
@@ -19551,7 +19558,7 @@
         "ko": "에이서",
         "en": "ACER"
       },
-      "priceKrw": 1451200,
+      "priceKrw": 1457800,
       "status": "unreleased",
       "saleStatus": "unreleased",
       "aliUrl": null,
@@ -20122,7 +20129,7 @@
         "ko": "레노버",
         "en": "Lenovo"
       },
-      "priceKrw": 659600,
+      "priceKrw": 662600,
       "status": "unreleased",
       "saleStatus": "unreleased",
       "aliUrl": null,
@@ -20258,7 +20265,7 @@
         "ko": "TCL",
         "en": "TCL"
       },
-      "priceKrw": 789100,
+      "priceKrw": 792500,
       "status": "proposed",
       "saleStatus": "FOR_SALE",
       "aliUrl": null,

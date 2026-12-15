@@ -102,6 +102,13 @@
       "multiple": false,
       "options": [
         {
+          "value": "BUNDLE",
+          "label": {
+            "ko": "번들 동봉",
+            "en": "Included Bundle"
+          }
+        },
+        {
           "value": "DISCONTINUED",
           "label": {
             "ko": "단종",
@@ -4559,6 +4566,17 @@
       "type": "boolean"
     },
     {
+      "key": "measuredWeight",
+      "group": "bench",
+      "label": {
+        "ko": "실측 무게",
+        "en": "Measured Weight"
+      },
+      "type": "number",
+      "unit": "g",
+      "decimals": 1
+    },
+    {
       "key": "slamClickPrevention",
       "group": "bench",
       "label": {
@@ -5359,7 +5377,7 @@
         "ko": "라푸",
         "en": "RAPOO"
       },
-      "priceKrw": 78700,
+      "priceKrw": 79100,
       "status": "proposed",
       "saleStatus": "FOR_SALE",
       "aliUrl": null,
@@ -5493,7 +5511,7 @@
         "ko": "VGN",
         "en": "VGN"
       },
-      "priceKrw": 27400,
+      "priceKrw": 27500,
       "status": "reviewed",
       "saleStatus": "FOR_SALE",
       "aliUrl": "https://s.click.aliexpress.com/e/_c4UrtAu7",
@@ -5632,8 +5650,8 @@
         "en": "RAPOO"
       },
       "priceKrw": null,
-      "status": "unreleased",
-      "saleStatus": "unreleased",
+      "status": "proposed",
+      "saleStatus": "FOR_SALE",
       "aliUrl": null,
       "image": "/images/d65f95f7-e29b-4a65-b95f-2af8fbaf244b.avif",
       "values": {
@@ -5667,7 +5685,7 @@
         "ko": "글로리어스",
         "en": "Glorious"
       },
-      "priceKrw": 211100,
+      "priceKrw": 212000,
       "status": "proposed",
       "saleStatus": "FOR_SALE",
       "aliUrl": null,
@@ -6005,7 +6023,7 @@
         "ko": "엠초스",
         "en": "MCHOSE"
       },
-      "priceKrw": 55200,
+      "priceKrw": 55400,
       "status": "testing",
       "saleStatus": "FOR_SALE",
       "aliUrl": null,
@@ -6047,7 +6065,7 @@
         "ko": "어택샤크",
         "en": "AttackShark"
       },
-      "priceKrw": 48200,
+      "priceKrw": 48400,
       "status": "proposed",
       "saleStatus": "FOR_SALE",
       "aliUrl": null,
@@ -6160,7 +6178,7 @@
         "ko": "아우라",
         "en": "AULA"
       },
-      "priceKrw": 29400,
+      "priceKrw": 29500,
       "status": "proposed",
       "saleStatus": "FOR_SALE",
       "aliUrl": null,
@@ -6221,7 +6239,7 @@
         "ko": "ATK",
         "en": "ATK"
       },
-      "priceKrw": 138500,
+      "priceKrw": 139100,
       "status": "proposed",
       "saleStatus": "FOR_SALE",
       "aliUrl": null,
@@ -6381,6 +6399,38 @@
       "testedAt": null
     },
     {
+      "id": "0c3a4915-339a-4715-945d-264b1822f1ca",
+      "name": "SABRE v3 PRO Ultralight Ergo",
+      "manufacturer": {
+        "ko": "커세어",
+        "en": "CORSAIR"
+      },
+      "priceKrw": 249500,
+      "status": "proposed",
+      "saleStatus": "FOR_SALE",
+      "aliUrl": null,
+      "image": null,
+      "values": {
+        "acceleration": 70,
+        "dpiMax": 42000,
+        "height": 41,
+        "housingMouse": [
+          "비대칭"
+        ],
+        "length": 119,
+        "maxPollingRate": "8000",
+        "maxWidth": 64.5,
+        "mouseConnection": "유무선",
+        "mouseMaterial": [
+          "POLYMER"
+        ],
+        "port": "usbTypeC",
+        "weight": 41
+      },
+      "firstSeenAt": "2026-12-15T06:03:02.953Z",
+      "testedAt": null
+    },
+    {
       "id": "0c4068d8-b81c-421b-a413-504ac73a0fac",
       "name": "ZywOo The Chosen",
       "manufacturer": {
@@ -6452,7 +6502,7 @@
         "ko": "에임원",
         "en": "AIM1"
       },
-      "priceKrw": 139000,
+      "priceKrw": 139400,
       "status": "proposed",
       "saleStatus": "FOR_SALE",
       "aliUrl": null,
@@ -6547,7 +6597,7 @@
         "ko": "Mivix",
         "en": "Mivix"
       },
-      "priceKrw": 64600,
+      "priceKrw": 64900,
       "status": "unreleased",
       "saleStatus": "unreleased",
       "aliUrl": null,
@@ -6993,8 +7043,8 @@
         "en": "Thunderobot"
       },
       "priceKrw": null,
-      "status": "unreleased",
-      "saleStatus": "unreleased",
+      "status": "proposed",
+      "saleStatus": "FOR_SALE",
       "aliUrl": null,
       "image": "/images/d9bfd05c-3c08-4d8b-a549-87db0293bd28.avif",
       "values": {
@@ -7224,7 +7274,7 @@
         "ko": "NovelKeys",
         "en": "NovelKeys"
       },
-      "priceKrw": 112100,
+      "priceKrw": 112700,
       "status": "unreleased",
       "saleStatus": "unreleased",
       "aliUrl": null,
@@ -7261,8 +7311,8 @@
         "en": "RAPOO"
       },
       "priceKrw": null,
-      "status": "unreleased",
-      "saleStatus": "unreleased",
+      "status": "proposed",
+      "saleStatus": "FOR_SALE",
       "aliUrl": null,
       "image": "/images/b93edf55-c27e-4d0a-9bf3-c6b43095fc44.avif",
       "values": {
@@ -7441,7 +7491,7 @@
         "length": 126,
         "lodMin": 0.7,
         "maxPollingRate": "8000",
-        "maxWidth": 58,
+        "maxWidth": 68,
         "mouseConnection": "유무선",
         "mouseMcu": "nordicnrf52840",
         "optimalResponseSpeed": 2.82,
@@ -7477,7 +7527,7 @@
         "ko": "KYSONA",
         "en": "KYSONA"
       },
-      "priceKrw": 60700,
+      "priceKrw": 61000,
       "status": "reviewed",
       "saleStatus": "FOR_SALE",
       "aliUrl": "https://s.click.aliexpress.com/e/_c3dvATT1",
@@ -7600,7 +7650,7 @@
         "ko": "엠초스",
         "en": "MCHOSE"
       },
-      "priceKrw": 45200,
+      "priceKrw": 45400,
       "status": "reviewed",
       "saleStatus": "FOR_SALE",
       "aliUrl": null,
@@ -7841,7 +7891,7 @@
         "ko": "어택샤크",
         "en": "AttackShark"
       },
-      "priceKrw": 105500,
+      "priceKrw": 106000,
       "status": "proposed",
       "saleStatus": "FOR_SALE",
       "aliUrl": null,
@@ -7930,8 +7980,8 @@
         "ko": "펄사",
         "en": "Pulsar"
       },
-      "priceKrw": 184600,
-      "status": "arrived",
+      "priceKrw": 185500,
+      "status": "testing",
       "saleStatus": "FOR_SALE",
       "aliUrl": null,
       "image": "/images/956b4c0d-b808-4f94-9231-4d3501733c08.avif",
@@ -8264,7 +8314,7 @@
         "ko": "산와 서플라이",
         "en": "Sanwa Supply"
       },
-      "priceKrw": 45000,
+      "priceKrw": 45200,
       "status": "proposed",
       "saleStatus": "FOR_SALE",
       "aliUrl": null,
@@ -8436,7 +8486,7 @@
         "ko": "키크론",
         "en": "Keychron"
       },
-      "priceKrw": 122500,
+      "priceKrw": 122800,
       "status": "proposed",
       "saleStatus": "FOR_SALE",
       "aliUrl": null,
@@ -8729,8 +8779,8 @@
         "en": "ATK"
       },
       "priceKrw": null,
-      "status": "unreleased",
-      "saleStatus": "unreleased",
+      "status": "proposed",
+      "saleStatus": "FOR_SALE",
       "aliUrl": null,
       "image": "/images/71d67be8-cdc8-4039-9eaf-503bca7c476e.avif",
       "values": {
@@ -8769,7 +8819,7 @@
         "ko": "머신아이크",
         "en": "Machenike"
       },
-      "priceKrw": 39300,
+      "priceKrw": 39400,
       "status": "purchased",
       "saleStatus": "FOR_SALE",
       "aliUrl": null,
@@ -8785,7 +8835,7 @@
         "ko": "간스",
         "en": "GANSS"
       },
-      "priceKrw": 39300,
+      "priceKrw": 39400,
       "status": "proposed",
       "saleStatus": "FOR_SALE",
       "aliUrl": null,
@@ -8819,7 +8869,7 @@
         "ko": "ATK",
         "en": "ATK"
       },
-      "priceKrw": 69500,
+      "priceKrw": 69800,
       "status": "reviewed",
       "saleStatus": "FOR_SALE",
       "aliUrl": "https://s.click.aliexpress.com/e/_c2vNiPcp",
@@ -8940,42 +8990,6 @@
       "testedAt": null
     },
     {
-      "id": "23cdd5f6-306f-40db-9352-aecf12c9236e",
-      "name": "LA2",
-      "manufacturer": {
-        "ko": "펄사",
-        "en": "Pulsar"
-      },
-      "priceKrw": null,
-      "status": "unreleased",
-      "saleStatus": "unreleased",
-      "aliUrl": null,
-      "image": "/images/01a3826d-6985-4a4d-adbb-d44b096352e4.avif",
-      "values": {
-        "acceleration": 70,
-        "battery": "200",
-        "dpiMax": 42000,
-        "dpiStep": 1,
-        "encoder": "TTC Optical",
-        "height": 37.5,
-        "housingMouse": [
-          "대칭"
-        ],
-        "ips": 800,
-        "length": 121,
-        "maxPollingRate": "8000",
-        "maxWidth": 63,
-        "mouseConnection": "유무선",
-        "sensor": "XS-2",
-        "sensorLodMode": "range",
-        "sensorLodOptions": "0.7~1.7 mm (0.1 mm step)",
-        "switch": "pulsarOptical",
-        "weight": 44
-      },
-      "firstSeenAt": null,
-      "testedAt": null
-    },
-    {
       "id": "2428079b-01b3-4689-992f-7d0fa614c1cf",
       "name": "G3",
       "manufacturer": {
@@ -9089,13 +9103,42 @@
       "testedAt": null
     },
     {
+      "id": "24959516-b9a2-4ab9-b844-ff04a3346bf5",
+      "name": "ES21 V2",
+      "manufacturer": {
+        "ko": "RAWM",
+        "en": "RAWM"
+      },
+      "priceKrw": null,
+      "status": "unreleased",
+      "saleStatus": "unreleased",
+      "aliUrl": null,
+      "image": null,
+      "values": {
+        "acceleration": 60,
+        "dpiMax": 40000,
+        "housingMouse": [
+          "대칭"
+        ],
+        "ips": 750,
+        "length": 122.2,
+        "maxPollingRate": "8000",
+        "mouseConnection": "유무선",
+        "port": "usbTypeC",
+        "sensor": "paw3955",
+        "weight": 47
+      },
+      "firstSeenAt": "2026-12-15T06:03:02.953Z",
+      "testedAt": null
+    },
+    {
       "id": "2536080a-6593-4384-a0f3-0a0b450b72b3",
       "name": "HUAN M",
       "manufacturer": {
         "ko": "WL마우스",
         "en": "WLMouse"
       },
-      "priceKrw": 204500,
+      "priceKrw": 205400,
       "status": "proposed",
       "saleStatus": "FOR_SALE",
       "aliUrl": "https://s.click.aliexpress.com/e/_c36MxzKH",
@@ -9232,7 +9275,7 @@
         "ko": "ATK",
         "en": "ATK"
       },
-      "priceKrw": 118200,
+      "priceKrw": 118700,
       "status": "reviewed",
       "saleStatus": "FOR_SALE",
       "aliUrl": null,
@@ -9313,7 +9356,7 @@
         "ko": "VGN",
         "en": "VGN"
       },
-      "priceKrw": 72400,
+      "priceKrw": 72800,
       "status": "reviewed",
       "saleStatus": "FOR_SALE",
       "aliUrl": "https://s.click.aliexpress.com/e/_c42PjeQP",
@@ -9496,7 +9539,7 @@
         "ko": "자운코닉",
         "en": "Zaunkoenig"
       },
-      "priceKrw": 522400,
+      "priceKrw": 524800,
       "status": "proposed",
       "saleStatus": "FOR_SALE",
       "aliUrl": null,
@@ -9538,7 +9581,7 @@
         "ko": "VGN",
         "en": "VGN"
       },
-      "priceKrw": 105400,
+      "priceKrw": 105900,
       "status": "reviewed",
       "saleStatus": "FOR_SALE",
       "aliUrl": null,
@@ -9644,16 +9687,16 @@
         "encoder": "fSwitchDustproof",
         "eyejokerRating": "NO_RECOMMENDATION",
         "firmwareVersion": "1.4.0.3",
-        "height": 37.6,
+        "height": 39.9,
         "holeBody": "no",
         "housingMouse": [
           "대칭"
         ],
         "ips": 650,
-        "length": 119,
+        "length": 126.9,
         "lodMin": 1.1,
         "maxPollingRate": "1000",
-        "maxWidth": 62,
+        "maxWidth": 66.6,
         "mouseConnection": "유무선",
         "mouseMcu": "realtekrtl8762g",
         "optimalResponseSpeed": 0.4952826732673268,
@@ -9846,7 +9889,7 @@
         "ko": "Fiberaim",
         "en": "Fiberaim"
       },
-      "priceKrw": 269800,
+      "priceKrw": 268700,
       "status": "proposed",
       "saleStatus": "FOR_SALE",
       "aliUrl": null,
@@ -10346,7 +10389,7 @@
         "ko": "펄사",
         "en": "Pulsar"
       },
-      "priceKrw": 171400,
+      "priceKrw": 172200,
       "status": "proposed",
       "saleStatus": "FOR_SALE",
       "aliUrl": null,
@@ -10370,7 +10413,7 @@
     },
     {
       "id": "2ce10663-8d1e-4a7d-bae5-31956e5bfb06",
-      "name": "VXE MAD R, MAD R+",
+      "name": "VXE MAD R",
       "manufacturer": {
         "ko": "ATK",
         "en": "ATK"
@@ -10681,7 +10724,7 @@
         "ko": "ATK",
         "en": "ATK"
       },
-      "priceKrw": 131900,
+      "priceKrw": 132500,
       "status": "proposed",
       "saleStatus": "FOR_SALE",
       "aliUrl": null,
@@ -10719,7 +10762,7 @@
         "ko": "ATK",
         "en": "ATK"
       },
-      "priceKrw": 85700,
+      "priceKrw": 86100,
       "status": "proposed",
       "saleStatus": "FOR_SALE",
       "aliUrl": null,
@@ -10759,7 +10802,7 @@
         "ko": "IPI",
         "en": "IPI"
       },
-      "priceKrw": 78700,
+      "priceKrw": 79100,
       "status": "reviewed",
       "saleStatus": "FOR_SALE",
       "aliUrl": null,
@@ -10976,7 +11019,7 @@
         "ko": "아코",
         "en": "Akko"
       },
-      "priceKrw": 66000,
+      "priceKrw": 66300,
       "status": "proposed",
       "saleStatus": "FOR_SALE",
       "aliUrl": null,
@@ -11056,7 +11099,7 @@
         "ko": "벤큐 조위",
         "en": "BenQ Zowie"
       },
-      "priceKrw": 197900,
+      "priceKrw": 198800,
       "status": "proposed",
       "saleStatus": "FOR_SALE",
       "aliUrl": null,
@@ -11283,7 +11326,7 @@
         "ko": "GamaKay",
         "en": "GamaKay"
       },
-      "priceKrw": 79100,
+      "priceKrw": 79500,
       "status": "proposed",
       "saleStatus": "FOR_SALE",
       "aliUrl": null,
@@ -11569,8 +11612,8 @@
         "en": "ASUS"
       },
       "priceKrw": null,
-      "status": "unreleased",
-      "saleStatus": "unreleased",
+      "status": "proposed",
+      "saleStatus": "FOR_SALE",
       "aliUrl": null,
       "image": "/images/19699c6a-3fbf-45f6-aa4d-f132e57d171d.avif",
       "values": {
@@ -11681,6 +11724,38 @@
       "testedAt": null
     },
     {
+      "id": "34327982-e239-4fe1-9034-779d795ab5cd",
+      "name": "ZA13-EW",
+      "manufacturer": {
+        "ko": "벤큐 조위",
+        "en": "BenQ Zowie"
+      },
+      "priceKrw": 243100,
+      "status": "proposed",
+      "saleStatus": "FOR_SALE",
+      "aliUrl": null,
+      "image": null,
+      "values": {
+        "dpiMax": 42000,
+        "dpiStep": 100,
+        "height": 40.2,
+        "housingMouse": [
+          "대칭"
+        ],
+        "length": 121.7,
+        "maxPollingRate": "8000",
+        "maxWidth": 62.8,
+        "mouseConnection": "유무선",
+        "mouseMaterial": [
+          "POLYMER"
+        ],
+        "port": "usbTypeC",
+        "weight": 50
+      },
+      "firstSeenAt": "2026-12-15T06:03:02.953Z",
+      "testedAt": null
+    },
+    {
       "id": "343d08fc-3a1c-48fd-b2fb-9c5c0d065174",
       "name": "Fenrir Pro 8K",
       "manufacturer": {
@@ -11709,13 +11784,49 @@
       "testedAt": null
     },
     {
+      "id": "347bdf5f-493a-4c3c-b365-4412b35f6d36",
+      "name": "EL1",
+      "manufacturer": {
+        "ko": "엔드게임기어",
+        "en": "EndGame Gear"
+      },
+      "priceKrw": 119300,
+      "status": "proposed",
+      "saleStatus": "FOR_SALE",
+      "aliUrl": null,
+      "image": null,
+      "values": {
+        "acceleration": 60,
+        "dpiMax": 40000,
+        "dpiStep": 1,
+        "height": 38.5,
+        "housingMouse": [
+          "비대칭"
+        ],
+        "ips": 750,
+        "length": 132.5,
+        "maxPollingRate": "8000",
+        "maxWidth": 68,
+        "mouseConnection": "유선",
+        "mouseMaterial": [
+          "POLYMER"
+        ],
+        "mouseMcu": "nuvotonm483sidae",
+        "port": "일체형",
+        "sensor": "paw3955",
+        "weight": 48
+      },
+      "firstSeenAt": "2026-12-15T06:03:02.953Z",
+      "testedAt": null
+    },
+    {
       "id": "347de25d-a0c1-41eb-8fbc-699b8f817db5",
       "name": "V9(Dash) master",
       "manufacturer": {
         "ko": "아코",
         "en": "Akko"
       },
-      "priceKrw": 59000,
+      "priceKrw": 59300,
       "status": "reviewed",
       "saleStatus": "FOR_SALE",
       "aliUrl": null,
@@ -11800,7 +11911,7 @@
         "ko": "펄사",
         "en": "Pulsar"
       },
-      "priceKrw": 197800,
+      "priceKrw": 198700,
       "status": "testing",
       "saleStatus": "FOR_SALE",
       "aliUrl": null,
@@ -11906,8 +12017,8 @@
         "en": "RAPOO"
       },
       "priceKrw": null,
-      "status": "unreleased",
-      "saleStatus": "unreleased",
+      "status": "proposed",
+      "saleStatus": "FOR_SALE",
       "aliUrl": null,
       "image": "/images/4b1457d8-1b4f-4e08-bb3d-c7afce7abb4d.avif",
       "values": {
@@ -12005,8 +12116,8 @@
         "ko": "펄사",
         "en": "Pulsar"
       },
-      "priceKrw": 179200,
-      "status": "arrived",
+      "priceKrw": 179700,
+      "status": "testing",
       "saleStatus": "FOR_SALE",
       "aliUrl": null,
       "image": "/images/fec7c3d3-901a-4934-9bae-1e6abd87f865.avif",
@@ -12041,7 +12152,7 @@
         "ko": "VICTKONG",
         "en": "VICTKONG"
       },
-      "priceKrw": 15600,
+      "priceKrw": 15700,
       "status": "proposed",
       "saleStatus": "FOR_SALE",
       "aliUrl": null,
@@ -12065,8 +12176,8 @@
         "ko": "다모샥",
         "en": "Darmoshark"
       },
-      "priceKrw": 98500,
-      "status": "proposed",
+      "priceKrw": 98900,
+      "status": "purchased",
       "saleStatus": "FOR_SALE",
       "aliUrl": null,
       "image": null,
@@ -12148,8 +12259,8 @@
         "en": "CROCIRIS"
       },
       "priceKrw": null,
-      "status": "unreleased",
-      "saleStatus": "unreleased",
+      "status": "proposed",
+      "saleStatus": "FOR_SALE",
       "aliUrl": null,
       "image": "/images/0dec4964-671e-44d3-8d0f-500df2e0d708.avif",
       "values": {
@@ -12209,6 +12320,67 @@
       },
       "firstSeenAt": null,
       "testedAt": null
+    },
+    {
+      "id": "37e3691a-ec8f-47af-93dd-3df8eea3b72e",
+      "name": "VXE MAD R+",
+      "manufacturer": {
+        "ko": "ATK",
+        "en": "ATK"
+      },
+      "priceKrw": 79000,
+      "status": "reviewed",
+      "saleStatus": "FOR_SALE",
+      "aliUrl": "https://s.click.aliexpress.com/e/_c3uWmny5",
+      "image": "/images/c60aa7f4-1d33-48bb-9c6d-97994e976e12.avif",
+      "values": {
+        "acceleration": 50,
+        "battery": "500",
+        "clickGhosting": false,
+        "debounce": 16,
+        "detachAvgWireless": 0.52,
+        "detachStddevWireless": 0.08,
+        "dpiMax": 26000,
+        "dpiStep": 50,
+        "encoder": "fSwitch9mm",
+        "eyejokerRating": "RECOMMENDED",
+        "height": 38.1,
+        "holeBody": "no",
+        "housingMouse": [
+          "대칭"
+        ],
+        "ips": 650,
+        "length": 120.1,
+        "lodMin": 0.7,
+        "maxPollingRate": "8000",
+        "maxWidth": 63.2,
+        "mouseConnection": "유무선",
+        "mouseMcu": "nordicnrf52840",
+        "optimalResponseSpeed": 0.49,
+        "optimalStddev": 0.08,
+        "overallRatingMouse": "TIER_0",
+        "pcbAvgOptimal": 0.49,
+        "pcbAvgWireless": 0.45,
+        "pcbStddevOptimal": 0.08,
+        "pcbStddevWireless": 0.08,
+        "port": "usbTypeC",
+        "publicReleaseAt": "2025-01-01T00:00:00",
+        "sensor": "paw3395",
+        "sensorAvg": 0.65,
+        "sensorAvgWireless": 0.65,
+        "sensorDeviationOpt": 0.15,
+        "sensorDeviationWireless": 0.15,
+        "sensorLodMode": "options",
+        "sensorLodOptions": "1.0, 2.0 mm",
+        "sideSwitch": "ttcMicroSwitch",
+        "slamClick": false,
+        "slamClickPrevention": true,
+        "switch": "omronOptical",
+        "weight": 42,
+        "wheelSwitch": "2핀 택트"
+      },
+      "firstSeenAt": "2026-12-15T06:03:02.953Z",
+      "testedAt": "2026-12-15T06:03:02.953Z"
     },
     {
       "id": "38d0f781-27d5-45bb-84f2-264af32cea22",
@@ -12406,6 +12578,38 @@
         "weight": 39
       },
       "firstSeenAt": null,
+      "testedAt": null
+    },
+    {
+      "id": "39d89809-a252-4f6b-a467-f5cc819db211",
+      "name": "U2-EW",
+      "manufacturer": {
+        "ko": "벤큐 조위",
+        "en": "BenQ Zowie"
+      },
+      "priceKrw": 243100,
+      "status": "proposed",
+      "saleStatus": "FOR_SALE",
+      "aliUrl": null,
+      "image": null,
+      "values": {
+        "dpiMax": 42000,
+        "dpiStep": 100,
+        "height": 38.1,
+        "housingMouse": [
+          "대칭"
+        ],
+        "length": 123.3,
+        "maxPollingRate": "8000",
+        "maxWidth": 64.3,
+        "mouseConnection": "유무선",
+        "mouseMaterial": [
+          "POLYMER"
+        ],
+        "port": "usbTypeC",
+        "weight": 52
+      },
+      "firstSeenAt": "2026-12-15T06:03:02.953Z",
       "testedAt": null
     },
     {
@@ -12677,7 +12881,7 @@
         "ko": "VGN",
         "en": "VGN"
       },
-      "priceKrw": 79000,
+      "priceKrw": 79400,
       "status": "reviewed",
       "saleStatus": "FOR_SALE",
       "aliUrl": "https://s.click.aliexpress.com/e/_c383f45H",
@@ -13036,8 +13240,8 @@
         "en": "Pulsar"
       },
       "priceKrw": null,
-      "status": "unreleased",
-      "saleStatus": "unreleased",
+      "status": "proposed",
+      "saleStatus": "FOR_SALE",
       "aliUrl": null,
       "image": "/images/2057e2df-142b-4f31-b467-477fc5d7dce4.avif",
       "values": {
@@ -13092,6 +13296,7 @@
         "mouseMaterial": [
           "POLYMER"
         ],
+        "mouseSolution": "compx",
         "port": "usbTypeC",
         "sensor": "paw3395Extreme36k",
         "sensorLodMode": "options",
@@ -13254,7 +13459,7 @@
         "ko": "Kzzi",
         "en": "Kzzi"
       },
-      "priceKrw": 15600,
+      "priceKrw": 15700,
       "status": "proposed",
       "saleStatus": "FOR_SALE",
       "aliUrl": null,
@@ -13296,7 +13501,7 @@
         "ko": "VGN",
         "en": "VGN"
       },
-      "priceKrw": 39400,
+      "priceKrw": 39600,
       "status": "testing",
       "saleStatus": "FOR_SALE",
       "aliUrl": null,
@@ -13443,7 +13648,7 @@
         "ko": "람주",
         "en": "LAMZU"
       },
-      "priceKrw": 167500,
+      "priceKrw": 168200,
       "status": "testing",
       "saleStatus": "FOR_SALE",
       "aliUrl": null,
@@ -13606,7 +13811,7 @@
         "ko": "VGN",
         "en": "VGN"
       },
-      "priceKrw": 33300,
+      "priceKrw": 33500,
       "status": "reviewed",
       "saleStatus": "FOR_SALE",
       "aliUrl": "https://s.click.aliexpress.com/e/_c4UrtAu7",
@@ -13727,7 +13932,7 @@
         "ko": "앵그리마오",
         "en": "Angry Miao"
       },
-      "priceKrw": 211100,
+      "priceKrw": 212000,
       "status": "reviewed",
       "saleStatus": "FOR_SALE",
       "aliUrl": "https://s.click.aliexpress.com/e/_c3FFonAT",
@@ -13845,7 +14050,7 @@
     },
     {
       "id": "44ef9512-3fca-4c90-be48-a55769cd2ef9",
-      "name": "ATK F1 Pro, Pro Max",
+      "name": "ATK F1 Pro",
       "manufacturer": {
         "ko": "ATK",
         "en": "ATK"
@@ -13908,7 +14113,7 @@
         "ko": "RAWM",
         "en": "RAWM"
       },
-      "priceKrw": 118700,
+      "priceKrw": 119300,
       "status": "reviewed",
       "saleStatus": "FOR_SALE",
       "aliUrl": "https://s.click.aliexpress.com/e/_c4nEVHNH",
@@ -14298,7 +14503,7 @@
         "ko": "레노버",
         "en": "Lenovo"
       },
-      "priceKrw": 43200,
+      "priceKrw": 43400,
       "status": "proposed",
       "saleStatus": "FOR_SALE",
       "aliUrl": null,
@@ -14334,7 +14539,7 @@
         "ko": "VGN",
         "en": "VGN"
       },
-      "priceKrw": 79100,
+      "priceKrw": 79500,
       "status": "reviewed",
       "saleStatus": "FOR_SALE",
       "aliUrl": null,
@@ -14532,7 +14737,7 @@
         "ko": "다모샥",
         "en": "Darmoshark"
       },
-      "priceKrw": 128100,
+      "priceKrw": 128600,
       "status": "reviewed",
       "saleStatus": "FOR_SALE",
       "aliUrl": null,
@@ -14747,7 +14952,7 @@
         "ko": "매드캣츠",
         "en": "Mad Catz"
       },
-      "priceKrw": 197900,
+      "priceKrw": 198800,
       "status": "proposed",
       "saleStatus": "FOR_SALE",
       "aliUrl": null,
@@ -14786,7 +14991,7 @@
         "en": "CORSAIR"
       },
       "priceKrw": 199000,
-      "status": "proposed",
+      "status": "purchased",
       "saleStatus": "FOR_SALE",
       "aliUrl": null,
       "image": "/images/d8eeb7be-c7bb-4f29-9d8b-cd90b980056d.avif",
@@ -14817,7 +15022,7 @@
         "ko": "커세어",
         "en": "CORSAIR"
       },
-      "priceKrw": 171500,
+      "priceKrw": 172300,
       "status": "proposed",
       "saleStatus": "FOR_SALE",
       "aliUrl": null,
@@ -14931,7 +15136,7 @@
         "ko": "펄사",
         "en": "Pulsar"
       },
-      "priceKrw": 237400,
+      "priceKrw": 238500,
       "status": "reviewed",
       "saleStatus": "FOR_SALE",
       "aliUrl": null,
@@ -15055,7 +15260,7 @@
         "ko": "라푸",
         "en": "RAPOO"
       },
-      "priceKrw": 73300,
+      "priceKrw": 73700,
       "status": "reviewed",
       "saleStatus": "FOR_SALE",
       "aliUrl": null,
@@ -15132,7 +15337,7 @@
         "ko": "VGN",
         "en": "VGN"
       },
-      "priceKrw": 19500,
+      "priceKrw": 19600,
       "status": "reviewed",
       "saleStatus": "FOR_SALE",
       "aliUrl": "https://s.click.aliexpress.com/e/_c4UrtAu7",
@@ -15190,8 +15395,40 @@
       "testedAt": null
     },
     {
+      "id": "495832ee-42ba-4266-96d4-fef4d7a3eaf2",
+      "name": "EC1-EW",
+      "manufacturer": {
+        "ko": "벤큐 조위",
+        "en": "BenQ Zowie"
+      },
+      "priceKrw": 243100,
+      "status": "proposed",
+      "saleStatus": "FOR_SALE",
+      "aliUrl": null,
+      "image": null,
+      "values": {
+        "dpiMax": 42000,
+        "dpiStep": 100,
+        "height": 42.3,
+        "housingMouse": [
+          "비대칭"
+        ],
+        "length": 129.4,
+        "maxPollingRate": "8000",
+        "maxWidth": 69.3,
+        "mouseConnection": "유무선",
+        "mouseMaterial": [
+          "POLYMER"
+        ],
+        "port": "usbTypeC",
+        "weight": 55
+      },
+      "firstSeenAt": "2026-12-15T06:03:02.953Z",
+      "testedAt": null
+    },
+    {
       "id": "49660266-4bb4-4f7f-8264-c764f958d8e2",
-      "name": "VXE MAD R MAJOR, MAJOR+",
+      "name": "VXE MAD R MAJOR",
       "manufacturer": {
         "ko": "ATK",
         "en": "ATK"
@@ -15328,7 +15565,7 @@
         "ko": "머신아이크",
         "en": "Machenike"
       },
-      "priceKrw": 19500,
+      "priceKrw": 19600,
       "status": "proposed",
       "saleStatus": "FOR_SALE",
       "aliUrl": "https://s.click.aliexpress.com/e/_c3531Itf",
@@ -15774,7 +16011,7 @@
         "ko": "글로리어스",
         "en": "Glorious"
       },
-      "priceKrw": 211100,
+      "priceKrw": 212000,
       "status": "proposed",
       "saleStatus": "FOR_SALE",
       "aliUrl": null,
@@ -15929,7 +16166,7 @@
         "ko": "zynoo",
         "en": "zynoo"
       },
-      "priceKrw": 104400,
+      "priceKrw": 104800,
       "status": "proposed",
       "saleStatus": "FOR_SALE",
       "aliUrl": "https://s.click.aliexpress.com/e/_c3ZhJcQp",
@@ -16378,8 +16615,8 @@
         "en": "G-Wolves"
       },
       "priceKrw": null,
-      "status": "unreleased",
-      "saleStatus": "unreleased",
+      "status": "proposed",
+      "saleStatus": "FOR_SALE",
       "aliUrl": null,
       "image": "/images/3f2e4c7c-de5c-4688-bc13-6035c63c81ee.avif",
       "values": {
@@ -16413,7 +16650,7 @@
         "ko": "이와든",
         "en": "EWEADN"
       },
-      "priceKrw": 92200,
+      "priceKrw": 92600,
       "status": "proposed",
       "saleStatus": "FOR_SALE",
       "aliUrl": null,
@@ -16646,7 +16883,7 @@
         "height": 40,
         "holeBody": "no",
         "housingMouse": [
-          "비대칭"
+          "대칭"
         ],
         "ips": 750,
         "length": 127,
@@ -16729,7 +16966,7 @@
         "ko": "엠초스",
         "en": "MCHOSE"
       },
-      "priceKrw": 47200,
+      "priceKrw": 47400,
       "status": "testing",
       "saleStatus": "FOR_SALE",
       "aliUrl": null,
@@ -17639,7 +17876,7 @@
         "ko": "아자즈",
         "en": "AJAZZ"
       },
-      "priceKrw": 29400,
+      "priceKrw": 29500,
       "status": "testing",
       "saleStatus": "FOR_SALE",
       "aliUrl": null,
@@ -17719,7 +17956,7 @@
         "ko": "레이저",
         "en": "RAZER"
       },
-      "priceKrw": 237500,
+      "priceKrw": 238500,
       "status": "proposed",
       "saleStatus": "FOR_SALE",
       "aliUrl": null,
@@ -17755,8 +17992,8 @@
         "en": "RAPOO"
       },
       "priceKrw": null,
-      "status": "unreleased",
-      "saleStatus": "unreleased",
+      "status": "proposed",
+      "saleStatus": "FOR_SALE",
       "aliUrl": null,
       "image": "/images/fc79f6b7-e3d5-409b-8f1f-264646464388.avif",
       "values": {
@@ -18065,7 +18302,7 @@
         "ko": "펄사",
         "en": "Pulsar"
       },
-      "priceKrw": 179200,
+      "priceKrw": 179700,
       "status": "testing",
       "saleStatus": "FOR_SALE",
       "aliUrl": null,
@@ -18254,7 +18491,7 @@
         "ko": "아자즈",
         "en": "AJAZZ"
       },
-      "priceKrw": 39300,
+      "priceKrw": 39400,
       "status": "reviewed",
       "saleStatus": "FOR_SALE",
       "aliUrl": "https://s.click.aliexpress.com/e/_c4ETab4j",
@@ -18311,6 +18548,26 @@
       "testedAt": "2026-12-11T16:26:09.676Z"
     },
     {
+      "id": "5e6e0cc9-7e4c-4e16-bb85-64ff544fab3e",
+      "name": "VUK Medium 8K",
+      "manufacturer": {
+        "ko": "지울브스",
+        "en": "G-Wolves"
+      },
+      "priceKrw": null,
+      "status": "proposed",
+      "saleStatus": "FOR_SALE",
+      "aliUrl": null,
+      "image": null,
+      "values": {
+        "maxPollingRate": "8000",
+        "mouseConnection": "유무선",
+        "port": "usbTypeC"
+      },
+      "firstSeenAt": "2026-12-15T06:03:02.953Z",
+      "testedAt": null
+    },
+    {
       "id": "5e7f278a-9d18-4529-b24c-160542140f6d",
       "name": "ROG Spatha X 65K",
       "manufacturer": {
@@ -18318,8 +18575,8 @@
         "en": "ASUS"
       },
       "priceKrw": null,
-      "status": "unreleased",
-      "saleStatus": "unreleased",
+      "status": "proposed",
+      "saleStatus": "FOR_SALE",
       "aliUrl": null,
       "image": "/images/7811ea3d-3c50-479d-baed-7759b5eccb82.avif",
       "values": {
@@ -18541,9 +18798,9 @@
         "ko": "지울브스",
         "en": "G-Wolves"
       },
-      "priceKrw": 209800,
-      "status": "unreleased",
-      "saleStatus": "unreleased",
+      "priceKrw": 210700,
+      "status": "proposed",
+      "saleStatus": "FOR_SALE",
       "aliUrl": null,
       "image": "/images/3f38f79e-19f1-49f6-b1a7-2293de798503.avif",
       "values": {
@@ -18674,7 +18931,7 @@
         "ko": "라푸",
         "en": "RAPOO"
       },
-      "priceKrw": 68900,
+      "priceKrw": 69200,
       "status": "proposed",
       "saleStatus": "FOR_SALE",
       "aliUrl": null,
@@ -18752,45 +19009,13 @@
       "testedAt": null
     },
     {
-      "id": "62f16217-8819-4bb3-a2e0-696f3744c6a5",
-      "name": "Pulsefire Haste 3 Pro Wireless",
-      "manufacturer": {
-        "ko": "하이퍼엑스",
-        "en": "HyperX"
-      },
-      "priceKrw": null,
-      "status": "unreleased",
-      "saleStatus": "unreleased",
-      "aliUrl": null,
-      "image": "/images/cc200694-299f-4b6b-a574-00b0b8be5575.avif",
-      "values": {
-        "acceleration": 70,
-        "dpiMax": 42000,
-        "height": 38.3,
-        "housingMouse": [
-          "대칭"
-        ],
-        "ips": 800,
-        "length": 127.1,
-        "maxPollingRate": "8000",
-        "maxWidth": 66.9,
-        "mouseConnection": "유무선",
-        "port": "usbTypeC",
-        "sensor": "hyperxPerformance42k",
-        "switch": "hyperxOptical",
-        "weight": 47
-      },
-      "firstSeenAt": null,
-      "testedAt": null
-    },
-    {
       "id": "63338a7d-a948-40d1-be42-48d186cf382c",
       "name": "M3 Micro V2",
       "manufacturer": {
         "ko": "다모샥",
         "en": "Darmoshark"
       },
-      "priceKrw": 98900,
+      "priceKrw": 99400,
       "status": "proposed",
       "saleStatus": "FOR_SALE",
       "aliUrl": null,
@@ -19298,7 +19523,7 @@
         "ko": "OYREIN",
         "en": "OYREIN"
       },
-      "priceKrw": 116200,
+      "priceKrw": 116700,
       "status": "reviewed",
       "saleStatus": "FOR_SALE",
       "aliUrl": null,
@@ -19379,7 +19604,7 @@
         "ko": "라푸",
         "en": "RAPOO"
       },
-      "priceKrw": 105500,
+      "priceKrw": 106000,
       "status": "proposed",
       "saleStatus": "FOR_SALE",
       "aliUrl": null,
@@ -19435,16 +19660,16 @@
         "dpiMax": 30000,
         "encoder": "fSwitch14mm",
         "eyejokerRating": "MILD_RECOMMENDATION",
-        "height": 37.7,
+        "height": 41.3,
         "holeBody": "no",
         "housingMouse": [
           "비대칭"
         ],
         "ips": 750,
-        "length": 118.1,
+        "length": 117.8,
         "lodMin": 0.3,
         "maxPollingRate": "8000",
-        "maxWidth": 63.1,
+        "maxWidth": 65.6,
         "mouseConnection": "유무선",
         "mouseMcu": "panchippan1080ua3c",
         "optimalResponseSpeed": 3.46,
@@ -19484,7 +19709,7 @@
         "ko": "에이수스",
         "en": "ASUS"
       },
-      "priceKrw": 211100,
+      "priceKrw": 212000,
       "status": "proposed",
       "saleStatus": "FOR_SALE",
       "aliUrl": null,
@@ -19572,7 +19797,7 @@
         "ko": "엠초스",
         "en": "MCHOSE"
       },
-      "priceKrw": 63100,
+      "priceKrw": 63300,
       "status": "reviewed",
       "saleStatus": "FOR_SALE",
       "aliUrl": "https://s.click.aliexpress.com/e/_c36IX4Or",
@@ -20132,7 +20357,7 @@
         "ko": "ATK",
         "en": "ATK"
       },
-      "priceKrw": 85700,
+      "priceKrw": 86100,
       "status": "reviewed",
       "saleStatus": "FOR_SALE",
       "aliUrl": null,
@@ -20220,9 +20445,9 @@
         "ko": "미오닉스",
         "en": "Mionix"
       },
-      "priceKrw": 316600,
-      "status": "unreleased",
-      "saleStatus": "unreleased",
+      "priceKrw": 318100,
+      "status": "proposed",
+      "saleStatus": "FOR_SALE",
       "aliUrl": null,
       "image": "/images/fab503e8-3816-4305-88ab-ebd3f719faa3.avif",
       "values": {
@@ -20600,7 +20825,7 @@
         "ko": "싸이록스",
         "en": "ScyRox"
       },
-      "priceKrw": 51100,
+      "priceKrw": 51300,
       "status": "proposed",
       "saleStatus": "FOR_SALE",
       "aliUrl": null,
@@ -20986,7 +21211,7 @@
         "ko": "Nyfter",
         "en": "Nyfter"
       },
-      "priceKrw": 114800,
+      "priceKrw": 114400,
       "status": "proposed",
       "saleStatus": "FOR_SALE",
       "aliUrl": null,
@@ -21025,8 +21250,8 @@
         "en": "HyperX"
       },
       "priceKrw": null,
-      "status": "unreleased",
-      "saleStatus": "unreleased",
+      "status": "proposed",
+      "saleStatus": "FOR_SALE",
       "aliUrl": null,
       "image": "/images/00a575bf-d141-4a90-8cf4-16b3b0373a77.avif",
       "values": {
@@ -21120,7 +21345,7 @@
         "ko": "닌젓소",
         "en": "Ninjutso"
       },
-      "priceKrw": 128100,
+      "priceKrw": 128600,
       "status": "reviewed",
       "saleStatus": "FOR_SALE",
       "aliUrl": null,
@@ -21192,13 +21417,71 @@
       "testedAt": null
     },
     {
+      "id": "73290a2e-9fcf-454a-9fcd-1b6a4e5a3e15",
+      "name": "VXE MAD R MAJOR+",
+      "manufacturer": {
+        "ko": "ATK",
+        "en": "ATK"
+      },
+      "priceKrw": 70800,
+      "status": "reviewed",
+      "saleStatus": "FOR_SALE",
+      "aliUrl": "https://s.click.aliexpress.com/e/_c2x7E2mz",
+      "image": "/images/13996e0b-1ca0-46a3-80f4-ea8e9a9301a7.avif",
+      "values": {
+        "acceleration": 50,
+        "battery": "500",
+        "clickGhosting": false,
+        "detachAvgWireless": 0.53,
+        "detachStddevWireless": 0.08,
+        "dpiMax": 30000,
+        "encoder": "fSwitchE10A2",
+        "eyejokerRating": "RECOMMENDED",
+        "height": 38.1,
+        "holeBody": "no",
+        "housingMouse": [
+          "대칭"
+        ],
+        "ips": 750,
+        "length": 120.1,
+        "maxPollingRate": "8000",
+        "maxWidth": 63.2,
+        "mouseConnection": "유무선",
+        "mouseMcu": "nordicnrf52840",
+        "optimalResponseSpeed": 0.49,
+        "optimalStddev": 0.08,
+        "overallRatingMouse": "FLAWLESS",
+        "pcbAvgOptimal": 0.49,
+        "pcbAvgWireless": 0.45,
+        "pcbStddevOptimal": 0.08,
+        "pcbStddevWireless": 0.08,
+        "port": "usbTypeC",
+        "publicReleaseAt": "2025-01-01T00:00:00",
+        "sensor": "paw3950",
+        "sensorAvg": 0.58,
+        "sensorAvgWireless": 0.58,
+        "sensorDeviationOpt": 0.1,
+        "sensorDeviationWireless": 0.1,
+        "sensorLodMode": "options",
+        "sensorLodOptions": "0.7, 1.0, 2.0 mm",
+        "sideSwitch": "ttcMicroSwitch",
+        "slamClick": false,
+        "slamClickPrevention": true,
+        "switch": "omronOptical",
+        "weight": 42,
+        "wheelSwitch": "2핀 택트"
+      },
+      "firstSeenAt": "2026-12-15T06:03:02.953Z",
+      "testedAt": "2026-12-15T06:03:02.953Z"
+    },
+    {
       "id": "733bf8c6-2b8e-41da-9f94-0e560edabc39",
       "name": "OP1w 4k v2",
       "manufacturer": {
         "ko": "엔드게임기어",
         "en": "EndGame Gear"
       },
-      "priceKrw": 171500,
+      "priceKrw": 172300,
       "status": "proposed",
       "saleStatus": "FOR_SALE",
       "aliUrl": "https://s.click.aliexpress.com/e/_c4Ks7FTn",
@@ -21242,7 +21525,7 @@
         "ko": "싸이록스",
         "en": "ScyRox"
       },
-      "priceKrw": 68900,
+      "priceKrw": 69200,
       "status": "testing",
       "saleStatus": "FOR_SALE",
       "aliUrl": "https://s.click.aliexpress.com/e/_c4Kkgb3j",
@@ -21323,7 +21606,7 @@
         "ko": "라푸",
         "en": "RAPOO"
       },
-      "priceKrw": 71200,
+      "priceKrw": 71600,
       "status": "proposed",
       "saleStatus": "FOR_SALE",
       "aliUrl": null,
@@ -21473,6 +21756,38 @@
         "weight": 65
       },
       "firstSeenAt": null,
+      "testedAt": null
+    },
+    {
+      "id": "74dcaf61-cb81-4593-bf26-9a6aacdaeffe",
+      "name": "FK2-EW",
+      "manufacturer": {
+        "ko": "벤큐 조위",
+        "en": "BenQ Zowie"
+      },
+      "priceKrw": 243100,
+      "status": "proposed",
+      "saleStatus": "FOR_SALE",
+      "aliUrl": null,
+      "image": null,
+      "values": {
+        "dpiMax": 42000,
+        "dpiStep": 100,
+        "height": 36.4,
+        "housingMouse": [
+          "대칭"
+        ],
+        "length": 125.1,
+        "maxPollingRate": "8000",
+        "maxWidth": 64.9,
+        "mouseConnection": "유무선",
+        "mouseMaterial": [
+          "POLYMER"
+        ],
+        "port": "usbTypeC",
+        "weight": 50
+      },
+      "firstSeenAt": "2026-12-15T06:03:02.953Z",
       "testedAt": null
     },
     {
@@ -21688,7 +22003,7 @@
         "ko": "KYSONA",
         "en": "KYSONA"
       },
-      "priceKrw": 93700,
+      "priceKrw": 94100,
       "status": "proposed",
       "saleStatus": "FOR_SALE",
       "aliUrl": null,
@@ -21947,7 +22262,7 @@
         "ko": "VGN",
         "en": "VGN"
       },
-      "priceKrw": 98900,
+      "priceKrw": 99400,
       "status": "reviewed",
       "saleStatus": "FOR_SALE",
       "aliUrl": null,
@@ -22018,6 +22333,26 @@
       },
       "firstSeenAt": null,
       "testedAt": "2026-12-11T16:26:09.676Z"
+    },
+    {
+      "id": "7809cd2c-e622-4e25-b77e-67ecc6fdf8bd",
+      "name": "飘88 Pro",
+      "manufacturer": {
+        "ko": "IPI",
+        "en": "IPI"
+      },
+      "priceKrw": 50500,
+      "status": "proposed",
+      "saleStatus": "FOR_SALE",
+      "aliUrl": null,
+      "image": null,
+      "values": {
+        "maxPollingRate": "8000",
+        "mouseConnection": "유무선",
+        "port": "usbTypeC"
+      },
+      "firstSeenAt": "2026-12-15T06:03:02.953Z",
+      "testedAt": null
     },
     {
       "id": "781bebad-7b1a-4834-80c0-8fa65b28d128",
@@ -22095,7 +22430,7 @@
         "ko": "라푸",
         "en": "RAPOO"
       },
-      "priceKrw": 39300,
+      "priceKrw": 39400,
       "status": "reviewed",
       "saleStatus": "FOR_SALE",
       "aliUrl": null,
@@ -22112,16 +22447,16 @@
         "dpiStep": 10,
         "encoder": "ttcDustproofGold11mm",
         "eyejokerRating": "RECOMMENDED",
-        "height": 38.7,
+        "height": 37,
         "holeBody": "no",
         "housingMouse": [
           "대칭"
         ],
         "ips": 750,
-        "length": 124.8,
+        "length": 120,
         "lodMin": 0.4,
         "maxPollingRate": "8000",
-        "maxWidth": 67.1,
+        "maxWidth": 64,
         "mouseConnection": "유무선",
         "mouseMcu": "nordicnrf54l15",
         "optimalResponseSpeed": 2.1159173267326734,
@@ -22166,6 +22501,26 @@
         "wheelSwitch": "2핀 택트"
       },
       "firstSeenAt": null,
+      "testedAt": null
+    },
+    {
+      "id": "794bf165-4b5f-4b38-8841-863fb8526cef",
+      "name": "L9 Ultra",
+      "manufacturer": {
+        "ko": "아우라",
+        "en": "AULA"
+      },
+      "priceKrw": 71100,
+      "status": "proposed",
+      "saleStatus": "FOR_SALE",
+      "aliUrl": null,
+      "image": null,
+      "values": {
+        "maxPollingRate": "8000",
+        "mouseConnection": "유무선",
+        "port": "usbTypeC"
+      },
+      "firstSeenAt": "2026-12-15T06:03:02.953Z",
       "testedAt": null
     },
     {
@@ -22309,7 +22664,7 @@
         "ko": "엠초스",
         "en": "MCHOSE"
       },
-      "priceKrw": 117400,
+      "priceKrw": 118000,
       "status": "proposed",
       "saleStatus": "FOR_SALE",
       "aliUrl": null,
@@ -22345,7 +22700,7 @@
         "ko": "VGN",
         "en": "VGN"
       },
-      "priceKrw": 98800,
+      "priceKrw": 99300,
       "status": "reviewed",
       "saleStatus": "FOR_SALE",
       "aliUrl": "https://s.click.aliexpress.com/e/_c3iA3xn3",
@@ -22505,7 +22860,7 @@
         "ko": "다얼유",
         "en": "DAREU"
       },
-      "priceKrw": 118700,
+      "priceKrw": 119300,
       "status": "testing",
       "saleStatus": "FOR_SALE",
       "aliUrl": null,
@@ -22547,7 +22902,7 @@
         "ko": "레이저",
         "en": "RAZER"
       },
-      "priceKrw": 1763900,
+      "priceKrw": 1771900,
       "status": "reviewed",
       "saleStatus": "DISCONTINUED",
       "aliUrl": null,
@@ -22617,7 +22972,7 @@
         "ko": "라푸",
         "en": "RAPOO"
       },
-      "priceKrw": 59000,
+      "priceKrw": 59300,
       "status": "reviewed",
       "saleStatus": "FOR_SALE",
       "aliUrl": "https://s.click.aliexpress.com/e/_c3dmOG9P",
@@ -22890,7 +23245,7 @@
         "ko": "ATK",
         "en": "ATK"
       },
-      "priceKrw": 59300,
+      "priceKrw": 59600,
       "status": "proposed",
       "saleStatus": "FOR_SALE",
       "aliUrl": null,
@@ -22929,7 +23284,7 @@
         "ko": "Ausdom",
         "en": "Ausdom"
       },
-      "priceKrw": 47200,
+      "priceKrw": 47400,
       "status": "reviewed",
       "saleStatus": "FOR_SALE",
       "aliUrl": null,
@@ -23005,7 +23360,7 @@
         "ko": "Huawei",
         "en": "Huawei"
       },
-      "priceKrw": 25500,
+      "priceKrw": 25600,
       "status": "proposed",
       "saleStatus": "FOR_SALE",
       "aliUrl": null,
@@ -23093,7 +23448,7 @@
         "ko": "멜긱",
         "en": "MelGeek"
       },
-      "priceKrw": 117200,
+      "priceKrw": 117700,
       "status": "reviewed",
       "saleStatus": "FOR_SALE",
       "aliUrl": null,
@@ -23377,7 +23732,7 @@
         "ko": "라푸",
         "en": "RAPOO"
       },
-      "priceKrw": 59000,
+      "priceKrw": 59300,
       "status": "reviewed",
       "saleStatus": "FOR_SALE",
       "aliUrl": "https://s.click.aliexpress.com/e/_c3tnIkyl",
@@ -23531,7 +23886,7 @@
         "ko": "펄사",
         "en": "Pulsar"
       },
-      "priceKrw": 184600,
+      "priceKrw": 185500,
       "status": "proposed",
       "saleStatus": "FOR_SALE",
       "aliUrl": null,
@@ -23690,13 +24045,41 @@
       "testedAt": null
     },
     {
+      "id": "8241e905-6b9b-457f-ba99-3eb94d7d1f9e",
+      "name": "SABRE v3 PRO PureVector MG",
+      "manufacturer": {
+        "ko": "커세어",
+        "en": "CORSAIR"
+      },
+      "priceKrw": null,
+      "status": "proposed",
+      "saleStatus": "FOR_SALE",
+      "aliUrl": null,
+      "image": null,
+      "values": {
+        "dpiMax": 42000,
+        "housingMouse": [
+          "대칭"
+        ],
+        "maxPollingRate": "8000",
+        "mouseConnection": "유무선",
+        "mouseMaterial": [
+          "MAGNESIUM_ALLOY"
+        ],
+        "port": "usbTypeC",
+        "weight": 49
+      },
+      "firstSeenAt": "2026-12-15T06:03:02.953Z",
+      "testedAt": null
+    },
+    {
       "id": "8246653a-1fef-4f12-9241-85236281e243",
       "name": "V12M",
       "manufacturer": {
         "ko": "싸이록스",
         "en": "ScyRox"
       },
-      "priceKrw": 68900,
+      "priceKrw": 69200,
       "status": "testing",
       "saleStatus": "FOR_SALE",
       "aliUrl": "https://s.click.aliexpress.com/e/_c4EhCkEl",
@@ -24109,7 +24492,7 @@
         "ko": "ATK",
         "en": "ATK"
       },
-      "priceKrw": 131900,
+      "priceKrw": 132500,
       "status": "testing",
       "saleStatus": "FOR_SALE",
       "aliUrl": null,
@@ -24261,7 +24644,7 @@
         "ko": "ATK",
         "en": "ATK"
       },
-      "priceKrw": 25500,
+      "priceKrw": 25600,
       "status": "reviewed",
       "saleStatus": "FOR_SALE",
       "aliUrl": null,
@@ -24333,7 +24716,7 @@
         "ko": "ATK",
         "en": "ATK"
       },
-      "priceKrw": 69500,
+      "priceKrw": 69800,
       "status": "reviewed",
       "saleStatus": "FOR_SALE",
       "aliUrl": "https://s.click.aliexpress.com/e/_c4ewURI5",
@@ -24414,8 +24797,8 @@
         "en": "RAPOO"
       },
       "priceKrw": null,
-      "status": "unreleased",
-      "saleStatus": "unreleased",
+      "status": "proposed",
+      "saleStatus": "FOR_SALE",
       "aliUrl": null,
       "image": "/images/ba6846f9-5cc5-4153-b952-b5abd1798b93.avif",
       "values": {
@@ -24510,7 +24893,7 @@
         "ko": "ProtoArc",
         "en": "ProtoArc"
       },
-      "priceKrw": 118700,
+      "priceKrw": 119300,
       "status": "unreleased",
       "saleStatus": "unreleased",
       "aliUrl": null,
@@ -24539,7 +24922,7 @@
         "ko": "VGN",
         "en": "VGN"
       },
-      "priceKrw": 32900,
+      "priceKrw": 33000,
       "status": "testing",
       "saleStatus": "FOR_SALE",
       "aliUrl": "https://s.click.aliexpress.com/e/_c309FpP5",
@@ -24641,7 +25024,7 @@
         "ko": "ATK",
         "en": "ATK"
       },
-      "priceKrw": 85700,
+      "priceKrw": 86100,
       "status": "reviewed",
       "saleStatus": "FOR_SALE",
       "aliUrl": null,
@@ -24940,7 +25323,7 @@
         "ko": "파이널마우스",
         "en": "Finalmouse"
       },
-      "priceKrw": 236100,
+      "priceKrw": 237200,
       "status": "proposed",
       "saleStatus": "FOR_SALE",
       "aliUrl": null,
@@ -25150,7 +25533,7 @@
         "ko": "피엠엠",
         "en": "PMM"
       },
-      "priceKrw": 343100,
+      "priceKrw": 341700,
       "status": "proposed",
       "saleStatus": "FOR_SALE",
       "aliUrl": null,
@@ -25454,7 +25837,7 @@
         "ko": "VGN",
         "en": "VGN"
       },
-      "priceKrw": 45200,
+      "priceKrw": 45400,
       "status": "reviewed",
       "saleStatus": "FOR_SALE",
       "aliUrl": "https://s.click.aliexpress.com/e/_c4UrtAu7",
@@ -25582,7 +25965,7 @@
         "ko": "와이즈아울",
         "en": "WAIZOWL"
       },
-      "priceKrw": 106400,
+      "priceKrw": 106800,
       "status": "reviewed",
       "saleStatus": "FOR_SALE",
       "aliUrl": null,
@@ -25728,7 +26111,7 @@
         "ko": "VGN",
         "en": "VGN"
       },
-      "priceKrw": 92300,
+      "priceKrw": 92800,
       "status": "reviewed",
       "saleStatus": "FOR_SALE",
       "aliUrl": null,
@@ -25905,7 +26288,7 @@
         "ko": "ATK",
         "en": "ATK"
       },
-      "priceKrw": 98500,
+      "priceKrw": 98900,
       "status": "reviewed",
       "saleStatus": "FOR_SALE",
       "aliUrl": null,
@@ -26483,7 +26866,7 @@
         "ko": "엠초스",
         "en": "MCHOSE"
       },
-      "priceKrw": 68600,
+      "priceKrw": 68900,
       "status": "reviewed",
       "saleStatus": "FOR_SALE",
       "aliUrl": null,
@@ -26623,6 +27006,41 @@
         "switch": "kailhGx"
       },
       "firstSeenAt": null,
+      "testedAt": null
+    },
+    {
+      "id": "9588b1a9-fed2-44df-96a0-f4b44ed769df",
+      "name": "XTRFY M42 V2 Pro",
+      "manufacturer": {
+        "ko": "체리",
+        "en": "Cherry"
+      },
+      "priceKrw": 158300,
+      "status": "purchased",
+      "saleStatus": "FOR_SALE",
+      "aliUrl": null,
+      "image": null,
+      "values": {
+        "acceleration": 60,
+        "dpiMax": 40000,
+        "height": 38,
+        "housingMouse": [
+          "대칭"
+        ],
+        "ips": 750,
+        "length": 117,
+        "maxPollingRate": "8000",
+        "maxWidth": 55,
+        "mouseConnection": "유무선",
+        "mouseMaterial": [
+          "POLYMER"
+        ],
+        "port": "usbTypeC",
+        "sensor": "paw3955",
+        "switch": "huanoTransparentBlueShellPinkDot",
+        "weight": 53
+      },
+      "firstSeenAt": "2026-12-15T06:03:02.953Z",
       "testedAt": null
     },
     {
@@ -26831,13 +27249,28 @@
         "ko": "히트스캔",
         "en": "HITSCAN"
       },
-      "priceKrw": null,
-      "status": "unreleased",
-      "saleStatus": "unreleased",
+      "priceKrw": 145800,
+      "status": "proposed",
+      "saleStatus": "FOR_SALE",
       "aliUrl": null,
       "image": null,
       "values": {
+        "acceleration": 50,
+        "dpiMax": 30000,
+        "height": 38,
+        "housingMouse": [
+          "대칭"
+        ],
+        "ips": 750,
+        "length": 121,
         "maxPollingRate": "8000",
+        "maxWidth": 63,
+        "mouseConnection": "유무선",
+        "mouseMcu": "nordicnrf54l15",
+        "port": "usbTypeC",
+        "sensor": "paw3950",
+        "sensorLodMode": "options",
+        "sensorLodOptions": "0.7, 1.0, 2.0 mm",
         "weight": 37
       },
       "firstSeenAt": "2026-12-11T16:26:09.676Z",
@@ -26991,7 +27424,7 @@
         "ko": "엠초스",
         "en": "MCHOSE"
       },
-      "priceKrw": 73900,
+      "priceKrw": 74200,
       "status": "proposed",
       "saleStatus": "FOR_SALE",
       "aliUrl": null,
@@ -27070,8 +27503,8 @@
         "en": "RAPOO"
       },
       "priceKrw": null,
-      "status": "unreleased",
-      "saleStatus": "unreleased",
+      "status": "proposed",
+      "saleStatus": "FOR_SALE",
       "aliUrl": null,
       "image": "/images/2faabd08-01f8-4eb9-aa4d-01f79fe8049b.avif",
       "values": {
@@ -27166,7 +27599,7 @@
         "ko": "인픽",
         "en": "inphic"
       },
-      "priceKrw": 20700,
+      "priceKrw": 20800,
       "status": "proposed",
       "saleStatus": "FOR_SALE",
       "aliUrl": null,
@@ -27307,7 +27740,7 @@
         "ko": "에디파이어",
         "en": "Edifier"
       },
-      "priceKrw": 59000,
+      "priceKrw": 59300,
       "status": "proposed",
       "saleStatus": "FOR_SALE",
       "aliUrl": null,
@@ -27409,16 +27842,21 @@
         "en": "Pulsar"
       },
       "priceKrw": null,
-      "status": "unreleased",
-      "saleStatus": "unreleased",
+      "status": "testing",
+      "saleStatus": "FOR_SALE",
       "aliUrl": null,
       "image": null,
       "values": {
+        "encoder": "ttcBlack",
         "holeBody": "yesBottom",
         "housingMouse": [
           "비대칭"
         ],
-        "weight": 62
+        "mouseSolution": "compx",
+        "sideSwitch": "ttcMicroSwitch",
+        "switch": "pulsarOptical",
+        "weight": 62,
+        "wheelSwitch": "2핀택트"
       },
       "firstSeenAt": null,
       "testedAt": null
@@ -27743,8 +28181,8 @@
         "en": "RAPOO"
       },
       "priceKrw": null,
-      "status": "unreleased",
-      "saleStatus": "unreleased",
+      "status": "proposed",
+      "saleStatus": "FOR_SALE",
       "aliUrl": null,
       "image": "/images/e700bdb7-bb22-4eb6-bbb5-d678ce7df1ba.avif",
       "values": {
@@ -28098,8 +28536,8 @@
         "en": "RAPOO"
       },
       "priceKrw": null,
-      "status": "unreleased",
-      "saleStatus": "unreleased",
+      "status": "proposed",
+      "saleStatus": "FOR_SALE",
       "aliUrl": null,
       "image": "/images/ec5b8a20-255c-427f-9061-310c48cf2c0e.avif",
       "values": {
@@ -28303,9 +28741,9 @@
         "ko": "XBAB Tech",
         "en": "XBAB Tech"
       },
-      "priceKrw": 223000,
-      "status": "unreleased",
-      "saleStatus": "unreleased",
+      "priceKrw": 224000,
+      "status": "proposed",
+      "saleStatus": "FOR_SALE",
       "aliUrl": null,
       "image": "/images/4394bc10-14d5-461b-8e2f-ac75bdadf355.avif",
       "values": {
@@ -28849,7 +29287,7 @@
         "ko": "벤큐 조위",
         "en": "BenQ Zowie"
       },
-      "priceKrw": 197900,
+      "priceKrw": 198800,
       "status": "proposed",
       "saleStatus": "FOR_SALE",
       "aliUrl": null,
@@ -28889,7 +29327,7 @@
         "ko": "인픽",
         "en": "inphic"
       },
-      "priceKrw": 20700,
+      "priceKrw": 20800,
       "status": "proposed",
       "saleStatus": "FOR_SALE",
       "aliUrl": null,
@@ -28922,9 +29360,9 @@
         "ko": "지울브스",
         "en": "G-Wolves"
       },
-      "priceKrw": 176800,
-      "status": "unreleased",
-      "saleStatus": "unreleased",
+      "priceKrw": 177600,
+      "status": "proposed",
+      "saleStatus": "FOR_SALE",
       "aliUrl": null,
       "image": "/images/20ab7644-526e-4ab4-9034-9e571f911bae.avif",
       "values": {
@@ -29192,6 +29630,38 @@
       "testedAt": null
     },
     {
+      "id": "a8281adf-b761-4863-a7b7-8e2a53257187",
+      "name": "EC3-EW",
+      "manufacturer": {
+        "ko": "벤큐 조위",
+        "en": "BenQ Zowie"
+      },
+      "priceKrw": 243100,
+      "status": "proposed",
+      "saleStatus": "FOR_SALE",
+      "aliUrl": null,
+      "image": null,
+      "values": {
+        "dpiMax": 42000,
+        "dpiStep": 100,
+        "height": 41.1,
+        "housingMouse": [
+          "비대칭"
+        ],
+        "length": 118.4,
+        "maxPollingRate": "8000",
+        "maxWidth": 65.6,
+        "mouseConnection": "유무선",
+        "mouseMaterial": [
+          "POLYMER"
+        ],
+        "port": "usbTypeC",
+        "weight": 52
+      },
+      "firstSeenAt": "2026-12-15T06:03:02.953Z",
+      "testedAt": null
+    },
+    {
       "id": "a83d7de1-3795-48dc-994a-7f958a7e20d3",
       "name": "Mega B2",
       "manufacturer": {
@@ -29199,8 +29669,8 @@
         "en": "AttackShark"
       },
       "priceKrw": null,
-      "status": "unreleased",
-      "saleStatus": "unreleased",
+      "status": "proposed",
+      "saleStatus": "FOR_SALE",
       "aliUrl": null,
       "image": "/images/dd4447f2-9dfe-49d1-8d66-0f2688b1a52f.avif",
       "values": {
@@ -29505,8 +29975,8 @@
         "en": "EXX"
       },
       "priceKrw": null,
-      "status": "unreleased",
-      "saleStatus": "unreleased",
+      "status": "proposed",
+      "saleStatus": "FOR_SALE",
       "aliUrl": null,
       "image": null,
       "values": {
@@ -29722,7 +30192,7 @@
         "ko": "다모샥",
         "en": "Darmoshark"
       },
-      "priceKrw": 79200,
+      "priceKrw": 79500,
       "status": "proposed",
       "saleStatus": "FOR_SALE",
       "aliUrl": "https://s.click.aliexpress.com/e/_c4cWutxf",
@@ -30035,7 +30505,7 @@
         "ko": "엠초스",
         "en": "MCHOSE"
       },
-      "priceKrw": 59000,
+      "priceKrw": 59300,
       "status": "reviewed",
       "saleStatus": "FOR_SALE",
       "aliUrl": null,
@@ -30100,8 +30570,8 @@
         "en": "RAPOO"
       },
       "priceKrw": null,
-      "status": "unreleased",
-      "saleStatus": "unreleased",
+      "status": "proposed",
+      "saleStatus": "FOR_SALE",
       "aliUrl": null,
       "image": "/images/5c451984-42fe-47e8-a69a-da892a4306a0.avif",
       "values": {
@@ -30881,8 +31351,8 @@
         "ko": "아우라",
         "en": "AULA"
       },
-      "priceKrw": 112100,
-      "status": "proposed",
+      "priceKrw": 112600,
+      "status": "purchased",
       "saleStatus": "FOR_SALE",
       "aliUrl": null,
       "image": null,
@@ -30949,7 +31419,7 @@
         "ko": "VGN",
         "en": "VGN"
       },
-      "priceKrw": 98800,
+      "priceKrw": 99300,
       "status": "reviewed",
       "saleStatus": "FOR_SALE",
       "aliUrl": null,
@@ -31037,8 +31507,8 @@
         "en": "RAPOO"
       },
       "priceKrw": null,
-      "status": "unreleased",
-      "saleStatus": "unreleased",
+      "status": "proposed",
+      "saleStatus": "FOR_SALE",
       "aliUrl": null,
       "image": "/images/ba1ba633-e45e-4399-8f3c-6248a4525bb2.avif",
       "values": {
@@ -31115,8 +31585,8 @@
         "en": "RAPOO"
       },
       "priceKrw": null,
-      "status": "unreleased",
-      "saleStatus": "unreleased",
+      "status": "proposed",
+      "saleStatus": "FOR_SALE",
       "aliUrl": null,
       "image": "/images/d3e1e5bc-076a-4067-a931-ec9ba1330c6a.avif",
       "values": {
@@ -31150,7 +31620,7 @@
         "ko": "VGN",
         "en": "VGN"
       },
-      "priceKrw": 27400,
+      "priceKrw": 27500,
       "status": "proposed",
       "saleStatus": "FOR_SALE",
       "aliUrl": null,
@@ -31388,7 +31858,7 @@
         "ko": "CRDRAKO",
         "en": "CRDRAKO"
       },
-      "priceKrw": 116200,
+      "priceKrw": 116700,
       "status": "reviewed",
       "saleStatus": "FOR_SALE",
       "aliUrl": null,
@@ -31868,7 +32338,7 @@
         "ko": "아우라",
         "en": "AULA"
       },
-      "priceKrw": 70900,
+      "priceKrw": 71200,
       "status": "purchased",
       "saleStatus": "FOR_SALE",
       "aliUrl": null,
@@ -31905,8 +32375,8 @@
         "en": "MCHOSE"
       },
       "priceKrw": null,
-      "status": "unreleased",
-      "saleStatus": "unreleased",
+      "status": "proposed",
+      "saleStatus": "FOR_SALE",
       "aliUrl": null,
       "image": "/images/76fbc84a-3c9a-4bd7-986a-bdb23c8a812e.avif",
       "values": {
@@ -31936,8 +32406,8 @@
         "en": "RAPOO"
       },
       "priceKrw": null,
-      "status": "unreleased",
-      "saleStatus": "unreleased",
+      "status": "proposed",
+      "saleStatus": "FOR_SALE",
       "aliUrl": null,
       "image": "/images/65528fb5-8521-4016-8616-d7845d88efb5.avif",
       "values": {
@@ -32035,7 +32505,7 @@
         "ko": "람주",
         "en": "LAMZU"
       },
-      "priceKrw": 158300,
+      "priceKrw": 159000,
       "status": "testing",
       "saleStatus": "FOR_SALE",
       "aliUrl": null,
@@ -32296,7 +32766,7 @@
         "ko": "커세어",
         "en": "CORSAIR"
       },
-      "priceKrw": 91000,
+      "priceKrw": 91400,
       "status": "proposed",
       "saleStatus": "FOR_SALE",
       "aliUrl": null,
@@ -32329,7 +32799,7 @@
         "ko": "ATK",
         "en": "ATK"
       },
-      "priceKrw": 39600,
+      "priceKrw": 39700,
       "status": "proposed",
       "saleStatus": "FOR_SALE",
       "aliUrl": null,
@@ -32499,9 +32969,9 @@
         "ko": "포니지",
         "en": "PWNAGE"
       },
-      "priceKrw": 209800,
-      "status": "unreleased",
-      "saleStatus": "unreleased",
+      "priceKrw": 210700,
+      "status": "proposed",
+      "saleStatus": "FOR_SALE",
       "aliUrl": null,
       "image": "/images/ef806c9d-0fe9-44c6-ba5d-1cacf06b5c13.avif",
       "values": {
@@ -32536,8 +33006,8 @@
         "en": "RAPOO"
       },
       "priceKrw": null,
-      "status": "unreleased",
-      "saleStatus": "unreleased",
+      "status": "proposed",
+      "saleStatus": "FOR_SALE",
       "aliUrl": null,
       "image": "/images/1db8f9e7-da3f-4633-b079-c8c5240001d2.avif",
       "values": {
@@ -32755,8 +33225,8 @@
         "en": "REDRAGON"
       },
       "priceKrw": null,
-      "status": "unreleased",
-      "saleStatus": "unreleased",
+      "status": "proposed",
+      "saleStatus": "FOR_SALE",
       "aliUrl": null,
       "image": "/images/9b8a8203-4308-4a20-a89d-cf06efe0e6b4.avif",
       "values": {
@@ -33206,7 +33676,7 @@
         "ko": "GXTrust",
         "en": "GXTrust"
       },
-      "priceKrw": 43000,
+      "priceKrw": 42900,
       "status": "proposed",
       "saleStatus": "FOR_SALE",
       "aliUrl": null,
@@ -33298,7 +33768,7 @@
         "ko": "다모샥",
         "en": "Darmoshark"
       },
-      "priceKrw": 157800,
+      "priceKrw": 157100,
       "status": "proposed",
       "saleStatus": "FOR_SALE",
       "aliUrl": null,
@@ -33379,7 +33849,7 @@
         "ko": "제임스동키",
         "en": "jamesdonkey"
       },
-      "priceKrw": 78700,
+      "priceKrw": 79100,
       "status": "reviewed",
       "saleStatus": "FOR_SALE",
       "aliUrl": null,
@@ -33453,7 +33923,7 @@
         "ko": "람주",
         "en": "LAMZU"
       },
-      "priceKrw": 157700,
+      "priceKrw": 158300,
       "status": "reviewed",
       "saleStatus": "FOR_SALE",
       "aliUrl": null,
@@ -34150,6 +34620,26 @@
       "testedAt": null
     },
     {
+      "id": "cfeea6e5-1dc2-43c4-89bf-3747fb66bc72",
+      "name": "ARC 01",
+      "manufacturer": {
+        "ko": "ATK",
+        "en": "ATK"
+      },
+      "priceKrw": null,
+      "status": "unreleased",
+      "saleStatus": "unreleased",
+      "aliUrl": null,
+      "image": null,
+      "values": {
+        "maxPollingRate": "8000",
+        "mouseConnection": "유무선",
+        "port": "usbTypeC"
+      },
+      "firstSeenAt": "2026-12-15T06:03:02.953Z",
+      "testedAt": null
+    },
+    {
       "id": "d08ad587-f09c-47ce-bd81-ef7443c76657",
       "name": "SABRE v2 PRO Wireless CF",
       "manufacturer": {
@@ -34232,7 +34722,7 @@
         "ko": "VGN",
         "en": "VGN"
       },
-      "priceKrw": 59000,
+      "priceKrw": 59300,
       "status": "proposed",
       "saleStatus": "FOR_SALE",
       "aliUrl": null,
@@ -34324,8 +34814,8 @@
         "en": "AJAZZ"
       },
       "priceKrw": null,
-      "status": "unreleased",
-      "saleStatus": "unreleased",
+      "status": "proposed",
+      "saleStatus": "FOR_SALE",
       "aliUrl": null,
       "image": "/images/2337818e-585c-4bfb-9b8e-d315fbb1b738.avif",
       "values": {
@@ -34355,7 +34845,7 @@
         "ko": "엠초스",
         "en": "MCHOSE"
       },
-      "priceKrw": 68600,
+      "priceKrw": 68900,
       "status": "reviewed",
       "saleStatus": "FOR_SALE",
       "aliUrl": null,
@@ -34819,7 +35309,7 @@
         "ko": "이와든",
         "en": "EWEADN"
       },
-      "priceKrw": 63100,
+      "priceKrw": 63300,
       "status": "proposed",
       "saleStatus": "FOR_SALE",
       "aliUrl": null,
@@ -34853,7 +35343,7 @@
         "ko": "ATK",
         "en": "ATK"
       },
-      "priceKrw": 85700,
+      "priceKrw": 86100,
       "status": "reviewed",
       "saleStatus": "FOR_SALE",
       "aliUrl": "https://s.click.aliexpress.com/e/_c3J876Cj",
@@ -34963,45 +35453,6 @@
       "testedAt": null
     },
     {
-      "id": "d4cd1273-dea7-483b-aa0f-7de795eb37a9",
-      "name": "Phantom",
-      "manufacturer": {
-        "ko": "ATK",
-        "en": "ATK"
-      },
-      "priceKrw": 131900,
-      "status": "testing",
-      "saleStatus": "FOR_SALE",
-      "aliUrl": null,
-      "image": "/images/491831fd-e7c0-4fff-a5e7-8834b7256a4e.avif",
-      "values": {
-        "acceleration": 75,
-        "battery": "300",
-        "dpiMax": 50000,
-        "encoder": "raeshaOptical",
-        "height": 37.3,
-        "housingMouse": [
-          "대칭"
-        ],
-        "ips": 850,
-        "length": 119.7,
-        "maxPollingRate": "8000",
-        "maxWidth": 62.5,
-        "mouseConnection": "유무선",
-        "mouseMaterial": [
-          "CARBON_FIBER"
-        ],
-        "mouseMcu": "nordicnrf54lm20",
-        "sensor": "paw3955master",
-        "sensorLodMode": "range",
-        "sensorLodOptions": "0.7~1.7 mm (0.1 mm step, 11 levels)",
-        "switch": "omronOptical",
-        "weight": 44
-      },
-      "firstSeenAt": null,
-      "testedAt": null
-    },
-    {
       "id": "d6137f84-e36b-4346-a614-ea6c814a1c0a",
       "name": "mx master 4",
       "manufacturer": {
@@ -35042,7 +35493,7 @@
         "ko": "KYSONA",
         "en": "KYSONA"
       },
-      "priceKrw": 60700,
+      "priceKrw": 61000,
       "status": "proposed",
       "saleStatus": "FOR_SALE",
       "aliUrl": null,
@@ -35146,7 +35597,7 @@
         "ko": "ATK",
         "en": "ATK"
       },
-      "priceKrw": 118200,
+      "priceKrw": 118700,
       "status": "reviewed",
       "saleStatus": "FOR_SALE",
       "aliUrl": null,
@@ -35343,7 +35794,7 @@
         "ko": "엠초스",
         "en": "MCHOSE"
       },
-      "priceKrw": 104200,
+      "priceKrw": 104700,
       "status": "proposed",
       "saleStatus": "FOR_SALE",
       "aliUrl": null,
@@ -35572,7 +36023,7 @@
     },
     {
       "id": "db4cf4f3-534e-4eef-a9e3-6a4209abb04b",
-      "name": "X1 PRO MAX",
+      "name": "ATK X1 Pro Max",
       "manufacturer": {
         "ko": "ATK",
         "en": "ATK"
@@ -35590,7 +36041,7 @@
         "detachAvgWireless": 0.51,
         "detachStddevWireless": 0.1,
         "dpiMax": 30000,
-        "encoder": "fSwitch12mm",
+        "encoder": "fSwitchE10",
         "eyejokerRating": "RECOMMENDED",
         "height": 40,
         "holeBody": "no",
@@ -35637,7 +36088,7 @@
         "ko": "히트스캔",
         "en": "HITSCAN"
       },
-      "priceKrw": 145100,
+      "priceKrw": 145800,
       "status": "proposed",
       "saleStatus": "FOR_SALE",
       "aliUrl": null,
@@ -35773,7 +36224,7 @@
         "ko": "VGN",
         "en": "VGN"
       },
-      "priceKrw": 82700,
+      "priceKrw": 83000,
       "status": "proposed",
       "saleStatus": "FOR_SALE",
       "aliUrl": null,
@@ -35811,7 +36262,7 @@
         "ko": "다모샥",
         "en": "Darmoshark"
       },
-      "priceKrw": 137900,
+      "priceKrw": 138500,
       "status": "proposed",
       "saleStatus": "FOR_SALE",
       "aliUrl": "https://s.click.aliexpress.com/e/_c4bbn393",
@@ -36010,7 +36461,7 @@
         "ko": "싸이록스",
         "en": "ScyRox"
       },
-      "priceKrw": 51100,
+      "priceKrw": 51300,
       "status": "proposed",
       "saleStatus": "FOR_SALE",
       "aliUrl": null,
@@ -36243,7 +36694,7 @@
         "ko": "KYSONA",
         "en": "KYSONA"
       },
-      "priceKrw": 60700,
+      "priceKrw": 61000,
       "status": "testing",
       "saleStatus": "FOR_SALE",
       "aliUrl": null,
@@ -36284,7 +36735,7 @@
         "ko": "아자즈",
         "en": "AJAZZ"
       },
-      "priceKrw": 73900,
+      "priceKrw": 74200,
       "status": "proposed",
       "saleStatus": "FOR_SALE",
       "aliUrl": null,
@@ -36370,7 +36821,7 @@
         "ko": "아자즈",
         "en": "AJAZZ"
       },
-      "priceKrw": 60700,
+      "priceKrw": 61000,
       "status": "proposed",
       "saleStatus": "FOR_SALE",
       "aliUrl": null,
@@ -36406,7 +36857,7 @@
         "ko": "VGN",
         "en": "VGN"
       },
-      "priceKrw": 79000,
+      "priceKrw": 79400,
       "status": "reviewed",
       "saleStatus": "FOR_SALE",
       "aliUrl": null,
@@ -36544,7 +36995,7 @@
         "ko": "ATK",
         "en": "ATK"
       },
-      "priceKrw": 59300,
+      "priceKrw": 59600,
       "status": "proposed",
       "saleStatus": "FOR_SALE",
       "aliUrl": null,
@@ -36586,7 +37037,7 @@
         "ko": "엠초스",
         "en": "MCHOSE"
       },
-      "priceKrw": 63100,
+      "priceKrw": 63300,
       "status": "proposed",
       "saleStatus": "FOR_SALE",
       "aliUrl": null,
@@ -36807,12 +37258,12 @@
     },
     {
       "id": "e53123c5-de4b-4e12-9cf7-28885a313b00",
-      "name": "X2 Crazy Litght 2",
+      "name": "X2 CrazyLight 2",
       "manufacturer": {
         "ko": "펄사",
         "en": "Pulsar"
       },
-      "priceKrw": null,
+      "priceKrw": 172200,
       "status": "testing",
       "saleStatus": "FOR_SALE",
       "aliUrl": null,
@@ -36827,10 +37278,17 @@
         "ips": 800,
         "maxPollingRate": "8000",
         "mouseConnection": "유무선",
+        "mouseMaterial": [
+          "POLYMER"
+        ],
+        "mouseMcu": "nordicnrf54l15",
+        "mouseSolution": "compx",
+        "port": "usbTypeC",
         "sensor": "XS-2",
         "sensorLodMode": "range",
         "sensorLodOptions": "0.7~1.7 mm (0.1 mm step)",
-        "switch": "pulsarOptical"
+        "switch": "pulsarOptical",
+        "weight": 41
       },
       "firstSeenAt": "2026-11-23T20:50:02.736Z",
       "testedAt": null
@@ -36891,7 +37349,7 @@
         "ko": "VGN",
         "en": "VGN"
       },
-      "priceKrw": 59000,
+      "priceKrw": 59300,
       "status": "reviewed",
       "saleStatus": "FOR_SALE",
       "aliUrl": "https://s.click.aliexpress.com/e/_c4UrtAu7",
@@ -36964,7 +37422,7 @@
         "ko": "엔드게임기어",
         "en": "EndGame Gear"
       },
-      "priceKrw": 171500,
+      "priceKrw": 172300,
       "status": "proposed",
       "saleStatus": "FOR_SALE",
       "aliUrl": null,
@@ -37052,7 +37510,7 @@
         "ko": "GamaKay",
         "en": "GamaKay"
       },
-      "priceKrw": 31600,
+      "priceKrw": 31800,
       "status": "proposed",
       "saleStatus": "FOR_SALE",
       "aliUrl": null,
@@ -37200,8 +37658,8 @@
         "en": "AttackShark"
       },
       "priceKrw": null,
-      "status": "unreleased",
-      "saleStatus": "unreleased",
+      "status": "proposed",
+      "saleStatus": "FOR_SALE",
       "aliUrl": null,
       "image": "/images/d2764929-d7d7-46c1-a7ae-f0748417af76.avif",
       "values": {
@@ -37322,6 +37780,66 @@
         "weight": 52
       },
       "firstSeenAt": null,
+      "testedAt": null
+    },
+    {
+      "id": "eae8fd35-2dc8-4ed8-956c-99606d7a6e3f",
+      "name": "SABRE v3 PRO PureVector CF",
+      "manufacturer": {
+        "ko": "커세어",
+        "en": "CORSAIR"
+      },
+      "priceKrw": null,
+      "status": "proposed",
+      "saleStatus": "FOR_SALE",
+      "aliUrl": null,
+      "image": null,
+      "values": {
+        "dpiMax": 42000,
+        "housingMouse": [
+          "대칭"
+        ],
+        "maxPollingRate": "8000",
+        "mouseConnection": "유무선",
+        "mouseMaterial": [
+          "CARBON_FIBER"
+        ],
+        "port": "usbTypeC",
+        "weight": 48
+      },
+      "firstSeenAt": "2026-12-15T06:03:02.953Z",
+      "testedAt": null
+    },
+    {
+      "id": "eb18a05e-8ae2-427d-9ad1-f1a1b36112cd",
+      "name": "EC2-EW",
+      "manufacturer": {
+        "ko": "벤큐 조위",
+        "en": "BenQ Zowie"
+      },
+      "priceKrw": 243100,
+      "status": "proposed",
+      "saleStatus": "FOR_SALE",
+      "aliUrl": null,
+      "image": null,
+      "values": {
+        "dpiMax": 42000,
+        "dpiStep": 100,
+        "height": 42.1,
+        "housingMouse": [
+          "비대칭"
+        ],
+        "length": 123,
+        "maxPollingRate": "8000",
+        "maxWidth": 65,
+        "mouseConnection": "유무선",
+        "mouseMaterial": [
+          "POLYMER"
+        ],
+        "port": "usbTypeC",
+        "weight": 52
+      },
+      "firstSeenAt": "2026-12-15T06:03:02.953Z",
       "testedAt": null
     },
     {
@@ -37508,7 +38026,7 @@
         "ko": "라푸",
         "en": "RAPOO"
       },
-      "priceKrw": 75200,
+      "priceKrw": 75500,
       "status": "proposed",
       "saleStatus": "FOR_SALE",
       "aliUrl": "https://s.click.aliexpress.com/e/_c4SH3gJ3",
@@ -37578,7 +38096,7 @@
     },
     {
       "id": "ec9539bf-1671-4a2e-a1ec-d2193812811c",
-      "name": "ATK X1 Pro, Pro Max",
+      "name": "ATK X1 Pro",
       "manufacturer": {
         "ko": "ATK",
         "en": "ATK"
@@ -37590,8 +38108,9 @@
       "image": "/images/4472fb9d-cd04-4f44-924b-83b4f3d8310b.avif",
       "values": {
         "acceleration": 50,
-        "battery": "500",
+        "battery": "250",
         "clickGhosting": false,
+        "debounce": 16,
         "detachAvgWireless": 0.46,
         "detachStddevWireless": 0.09,
         "dpiMax": 30000,
@@ -37604,6 +38123,7 @@
         ],
         "ips": 750,
         "length": 127,
+        "lodMin": 0.5,
         "maxPollingRate": "8000",
         "maxWidth": 64,
         "mouseConnection": "유무선",
@@ -38244,48 +38764,13 @@
       "testedAt": null
     },
     {
-      "id": "f0485bca-9ba4-4110-bb79-3f1880b3df51",
-      "name": "Dragonfly X3",
-      "manufacturer": {
-        "ko": "ATK",
-        "en": "ATK"
-      },
-      "priceKrw": 39600,
-      "status": "proposed",
-      "saleStatus": "FOR_SALE",
-      "aliUrl": null,
-      "image": "/images/e4145884-6b6c-4eb8-bb63-d93e926f796d.avif",
-      "values": {
-        "acceleration": 35,
-        "battery": "300",
-        "dpiMax": 12000,
-        "encoder": "ttcSilver",
-        "height": 40,
-        "holeBody": "no",
-        "housingMouse": [
-          "대칭"
-        ],
-        "ips": 300,
-        "length": 127,
-        "maxPollingRate": "1000",
-        "maxWidth": 64,
-        "mouseConnection": "유무선",
-        "mouseMcu": "compxtechcx52850se",
-        "sensor": "paw3315",
-        "switch": "omronMechanical",
-        "weight": 51
-      },
-      "firstSeenAt": null,
-      "testedAt": null
-    },
-    {
       "id": "f054a948-98b9-4616-857c-a9a94090897f",
       "name": "HTS Plus 8K",
       "manufacturer": {
         "ko": "지울브스",
         "en": "G-Wolves"
       },
-      "priceKrw": 209800,
+      "priceKrw": 210700,
       "status": "proposed",
       "saleStatus": "FOR_SALE",
       "aliUrl": null,
@@ -38370,7 +38855,7 @@
         "ko": "인픽",
         "en": "inphic"
       },
-      "priceKrw": 92500,
+      "priceKrw": 92900,
       "status": "proposed",
       "saleStatus": "FOR_SALE",
       "aliUrl": null,
@@ -38440,8 +38925,8 @@
         "en": "RAPOO"
       },
       "priceKrw": null,
-      "status": "unreleased",
-      "saleStatus": "unreleased",
+      "status": "proposed",
+      "saleStatus": "FOR_SALE",
       "aliUrl": null,
       "image": "/images/e00f22ca-0081-4461-9bf6-e501c1f3a2a4.avif",
       "values": {
@@ -38526,6 +39011,64 @@
       },
       "firstSeenAt": null,
       "testedAt": null
+    },
+    {
+      "id": "f1666ac2-80b8-4837-aa7e-bb03e5b259e9",
+      "name": "ATK F1 Pro Max",
+      "manufacturer": {
+        "ko": "ATK",
+        "en": "ATK"
+      },
+      "priceKrw": 68000,
+      "status": "reviewed",
+      "saleStatus": "FOR_SALE",
+      "aliUrl": null,
+      "image": "/images/2bc5940b-821b-4a78-a5bf-0831867d8513.avif",
+      "values": {
+        "acceleration": 50,
+        "battery": "500",
+        "clickGhosting": false,
+        "detachAvgWireless": 0.53,
+        "detachStddevWireless": 0.08,
+        "dpiMax": 30000,
+        "encoder": "fSwitchE10",
+        "eyejokerRating": "RECOMMENDED",
+        "height": 38.8,
+        "holeBody": "no",
+        "housingMouse": [
+          "대칭"
+        ],
+        "ips": 750,
+        "length": 118.2,
+        "maxPollingRate": "8000",
+        "maxWidth": 62.4,
+        "mouseConnection": "유무선",
+        "mouseMcu": "nordicnrf52840",
+        "optimalResponseSpeed": 0.5,
+        "optimalStddev": 0.08,
+        "overallRatingMouse": "FLAWLESS",
+        "pcbAvgOptimal": 0.5,
+        "pcbAvgWireless": 0.46,
+        "pcbStddevOptimal": 0.08,
+        "pcbStddevWireless": 0.08,
+        "port": "usbTypeC",
+        "publicReleaseAt": "2025-01-01T00:00:00",
+        "sensor": "paw3950",
+        "sensorAvg": 0.58,
+        "sensorAvgWireless": 0.58,
+        "sensorDeviationOpt": 0.1,
+        "sensorDeviationWireless": 0.1,
+        "sensorLodMode": "options",
+        "sensorLodOptions": "0.7, 1.0, 2.0 mm",
+        "sideSwitch": "huanoMicroSwitch",
+        "slamClick": false,
+        "slamClickPrevention": true,
+        "switch": "omronOptical",
+        "weight": 50,
+        "wheelSwitch": "2핀 택트"
+      },
+      "firstSeenAt": "2026-12-15T06:03:02.953Z",
+      "testedAt": "2026-12-15T06:03:02.953Z"
     },
     {
       "id": "f23ff211-6935-46fe-842b-1977fe937443",
@@ -38630,7 +39173,7 @@
         "ko": "지울브스",
         "en": "G-Wolves"
       },
-      "priceKrw": 174100,
+      "priceKrw": 174900,
       "status": "reviewed",
       "saleStatus": "FOR_SALE",
       "aliUrl": null,
@@ -39203,7 +39746,7 @@
         "ko": "펄사",
         "en": "Pulsar"
       },
-      "priceKrw": 171400,
+      "priceKrw": 172200,
       "status": "proposed",
       "saleStatus": "FOR_SALE",
       "aliUrl": null,
@@ -39238,7 +39781,7 @@
         "ko": "VGN",
         "en": "VGN"
       },
-      "priceKrw": 57000,
+      "priceKrw": 57300,
       "status": "proposed",
       "saleStatus": "FOR_SALE",
       "aliUrl": null,
@@ -39271,8 +39814,8 @@
         "en": "Xiberia"
       },
       "priceKrw": null,
-      "status": "unreleased",
-      "saleStatus": "unreleased",
+      "status": "proposed",
+      "saleStatus": "FOR_SALE",
       "aliUrl": null,
       "image": "/images/d4df76b9-3bf4-4635-9bc7-c23ba976971b.avif",
       "values": {
@@ -39924,8 +40467,8 @@
         "en": "RAPOO"
       },
       "priceKrw": null,
-      "status": "unreleased",
-      "saleStatus": "unreleased",
+      "status": "proposed",
+      "saleStatus": "FOR_SALE",
       "aliUrl": null,
       "image": "/images/ce4a00c0-bc97-4fb8-8824-41de0edbe923.avif",
       "values": {
@@ -40085,7 +40628,7 @@
         "ko": "어택샤크",
         "en": "AttackShark"
       },
-      "priceKrw": 123300,
+      "priceKrw": 123900,
       "status": "proposed",
       "saleStatus": "FOR_SALE",
       "aliUrl": null,
@@ -40161,7 +40704,7 @@
         "ko": "레오보그",
         "en": "LEOBOG"
       },
-      "priceKrw": 15600,
+      "priceKrw": 15700,
       "status": "proposed",
       "saleStatus": "FOR_SALE",
       "aliUrl": null,
@@ -40290,8 +40833,8 @@
         "en": "WLMouse"
       },
       "priceKrw": null,
-      "status": "unreleased",
-      "saleStatus": "unreleased",
+      "status": "proposed",
+      "saleStatus": "FOR_SALE",
       "aliUrl": null,
       "image": "/images/3ea33f41-03fc-421c-be61-43c8f7595ae3.avif",
       "values": {

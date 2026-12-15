@@ -102,6 +102,13 @@
       "multiple": false,
       "options": [
         {
+          "value": "BUNDLE",
+          "label": {
+            "ko": "번들 동봉",
+            "en": "Included Bundle"
+          }
+        },
+        {
           "value": "DISCONTINUED",
           "label": {
             "ko": "단종",
@@ -2815,7 +2822,7 @@
         "ko": "벨로타",
         "en": "VELOTA"
       },
-      "priceKrw": 256300,
+      "priceKrw": 257400,
       "status": "proposed",
       "saleStatus": "FOR_SALE",
       "aliUrl": null,
@@ -2903,7 +2910,7 @@
         "ko": "멜긱",
         "en": "MelGeek"
       },
-      "priceKrw": 223000,
+      "priceKrw": 224000,
       "status": "proposed",
       "saleStatus": "FOR_SALE",
       "aliUrl": null,
@@ -3171,7 +3178,7 @@
         "ko": "아우라",
         "en": "AULA"
       },
-      "priceKrw": 177400,
+      "priceKrw": 178200,
       "status": "testing",
       "saleStatus": "FOR_SALE",
       "aliUrl": "https://s.click.aliexpress.com/e/_c4DOJBKZ",
@@ -3323,7 +3330,7 @@
         "ko": "젠에임",
         "en": "ZENAIM"
       },
-      "priceKrw": 268400,
+      "priceKrw": 269200,
       "status": "testing",
       "saleStatus": "FOR_SALE",
       "aliUrl": null,
@@ -3389,7 +3396,7 @@
         "ko": "아비터 스튜디오",
         "en": "ARBITER STUDIO"
       },
-      "priceKrw": 194100,
+      "priceKrw": 194500,
       "status": "reviewed",
       "saleStatus": "FOR_SALE",
       "aliUrl": null,
@@ -3514,8 +3521,8 @@
         "ko": "IPI",
         "en": "IPI"
       },
-      "priceKrw": 167500,
-      "status": "proposed",
+      "priceKrw": 168200,
+      "status": "purchased",
       "saleStatus": "FOR_SALE",
       "aliUrl": null,
       "image": null,
@@ -3649,7 +3656,7 @@
         "ko": "에이수스",
         "en": "ASUS"
       },
-      "priceKrw": 158300,
+      "priceKrw": 159000,
       "status": "reviewed",
       "saleStatus": "DISCONTINUED",
       "aliUrl": null,
@@ -3882,7 +3889,7 @@
         "ko": "이와든",
         "en": "EWEADN"
       },
-      "priceKrw": 137900,
+      "priceKrw": 138500,
       "status": "proposed",
       "saleStatus": "FOR_SALE",
       "aliUrl": null,
@@ -4235,6 +4242,27 @@
       "testedAt": null
     },
     {
+      "id": "0b7eabcb-c02a-4792-9940-28f27e023e5a",
+      "name": "GT60 Pro+",
+      "manufacturer": {
+        "ko": "게이트론",
+        "en": "GATERON"
+      },
+      "priceKrw": 116700,
+      "status": "purchased",
+      "saleStatus": "FOR_SALE",
+      "aliUrl": null,
+      "image": null,
+      "values": {
+        "keyboardMechanism": [
+          "자석축"
+        ],
+        "pollingRate": "8000"
+      },
+      "firstSeenAt": "2026-12-15T06:03:02.953Z",
+      "testedAt": null
+    },
+    {
       "id": "0c83889b-6fea-4e4e-a0fc-2b40f276f0ba",
       "name": "TFG Magnetox XF",
       "manufacturer": {
@@ -4308,7 +4336,7 @@
         "ko": "엠초스",
         "en": "MCHOSE"
       },
-      "priceKrw": 143800,
+      "priceKrw": 144500,
       "status": "proposed",
       "saleStatus": "FOR_SALE",
       "aliUrl": null,
@@ -4345,7 +4373,7 @@
         "ko": "라이트솔트",
         "en": "LightSalt"
       },
-      "priceKrw": 233200,
+      "priceKrw": 233700,
       "status": "proposed",
       "saleStatus": "FOR_SALE",
       "aliUrl": null,
@@ -4489,8 +4517,8 @@
         "ko": "아우라",
         "en": "AULA"
       },
-      "priceKrw": 19500,
-      "status": "proposed",
+      "priceKrw": 19600,
+      "status": "purchased",
       "saleStatus": "FOR_SALE",
       "aliUrl": null,
       "image": null,
@@ -4750,13 +4778,15 @@
         "en": "Gravastar"
       },
       "priceKrw": 304200,
-      "status": "testing",
+      "status": "earlyAccess",
       "saleStatus": "FOR_SALE",
       "aliUrl": null,
       "image": "/images/595efe01-655a-41f4-a33b-c9603fdf06f8.avif",
       "values": {
         "connectionOption": "usbTypeC",
         "connectionType": "유선",
+        "earlyAccessAt": "2026-12-11T15:00:00.000Z",
+        "eyejokerRating": "ANTICIPATING",
         "hotswap": true,
         "housingKeyboard": [
           "aluminum"
@@ -4770,6 +4800,7 @@
         "mcu": "single240mhz",
         "palmRest": false,
         "pollingRate": "8000",
+        "publicReleaseAt": "2026-12-25T15:00:00.000Z",
         "rapidTrigger": true,
         "remapping": true,
         "socd": true,
@@ -4788,7 +4819,7 @@
         "ko": "IPI",
         "en": "IPI"
       },
-      "priceKrw": 131900,
+      "priceKrw": 132500,
       "status": "proposed",
       "saleStatus": "FOR_SALE",
       "aliUrl": null,
@@ -4945,7 +4976,7 @@
         "ko": "ATK",
         "en": "ATK"
       },
-      "priceKrw": 68900,
+      "priceKrw": 69200,
       "status": "proposed",
       "saleStatus": "FOR_SALE",
       "aliUrl": null,
@@ -5451,7 +5482,7 @@
         "ko": "ATK",
         "en": "ATK"
       },
-      "priceKrw": 329800,
+      "priceKrw": 331300,
       "status": "proposed",
       "saleStatus": "FOR_SALE",
       "aliUrl": null,
@@ -5618,7 +5649,7 @@
         "ko": "Topping",
         "en": "Topping"
       },
-      "priceKrw": 354900,
+      "priceKrw": 356500,
       "status": "arrived",
       "saleStatus": "FOR_SALE",
       "aliUrl": null,
@@ -5739,7 +5770,7 @@
         "ko": "아이락",
         "en": "IROK"
       },
-      "priceKrw": 87000,
+      "priceKrw": 87400,
       "status": "proposed",
       "saleStatus": "FOR_SALE",
       "aliUrl": null,
@@ -5899,7 +5930,7 @@
         "ko": "로지텍",
         "en": "Logitech"
       },
-      "priceKrw": 171500,
+      "priceKrw": 172300,
       "status": "reviewed",
       "saleStatus": "DISCONTINUED",
       "aliUrl": null,
@@ -5983,7 +6014,7 @@
         "ko": "ticktype",
         "en": "ticktype"
       },
-      "priceKrw": 262500,
+      "priceKrw": 263700,
       "status": "proposed",
       "saleStatus": "FOR_SALE",
       "aliUrl": null,
@@ -6180,7 +6211,7 @@
         "ko": "IPI",
         "en": "IPI"
       },
-      "priceKrw": 70800,
+      "priceKrw": 71100,
       "status": "proposed",
       "saleStatus": "FOR_SALE",
       "aliUrl": null,
@@ -6214,7 +6245,7 @@
         "ko": "어택샤크",
         "en": "AttackShark"
       },
-      "priceKrw": 35100,
+      "priceKrw": 35300,
       "status": "proposed",
       "saleStatus": "FOR_SALE",
       "aliUrl": null,
@@ -6609,7 +6640,7 @@
         "ko": "에버글라이드",
         "en": "EVERGLIDE"
       },
-      "priceKrw": 98900,
+      "priceKrw": 99400,
       "status": "proposed",
       "saleStatus": "FOR_SALE",
       "aliUrl": null,
@@ -6645,7 +6676,7 @@
         "ko": "엠초스",
         "en": "MCHOSE"
       },
-      "priceKrw": 197100,
+      "priceKrw": 198000,
       "status": "proposed",
       "saleStatus": "FOR_SALE",
       "aliUrl": "https://s.click.aliexpress.com/e/_c4kLbIE1",
@@ -6682,7 +6713,7 @@
         "ko": "에이수스",
         "en": "ASUS"
       },
-      "priceKrw": 290200,
+      "priceKrw": 291600,
       "status": "reviewed",
       "saleStatus": "DISCONTINUED",
       "aliUrl": null,
@@ -7363,7 +7394,7 @@
         "ko": "레이저",
         "en": "RAZER"
       },
-      "priceKrw": 303400,
+      "priceKrw": 304800,
       "status": "proposed",
       "saleStatus": "FOR_SALE",
       "aliUrl": null,
@@ -7393,7 +7424,7 @@
         "ko": "Weikav",
         "en": "Weikav"
       },
-      "priceKrw": 78700,
+      "priceKrw": 79100,
       "status": "testing",
       "saleStatus": "FOR_SALE",
       "aliUrl": null,
@@ -7637,7 +7668,7 @@
         "ko": "게이트론",
         "en": "GATERON"
       },
-      "priceKrw": 355200,
+      "priceKrw": 356700,
       "status": "reviewed",
       "saleStatus": "FOR_SALE",
       "aliUrl": null,
@@ -7790,7 +7821,7 @@
         "ko": "ATK",
         "en": "ATK"
       },
-      "priceKrw": 171500,
+      "priceKrw": 172300,
       "status": "proposed",
       "saleStatus": "FOR_SALE",
       "aliUrl": null,
@@ -7855,7 +7886,7 @@
         "ko": "SKN",
         "en": "SKN"
       },
-      "priceKrw": 78700,
+      "priceKrw": 79100,
       "status": "proposed",
       "saleStatus": "FOR_SALE",
       "aliUrl": null,
@@ -8039,7 +8070,7 @@
         "ko": "커세어",
         "en": "CORSAIR"
       },
-      "priceKrw": 237500,
+      "priceKrw": 238500,
       "status": "proposed",
       "saleStatus": "FOR_SALE",
       "aliUrl": null,
@@ -8391,7 +8422,7 @@
         "ko": "지온웍스",
         "en": "GEONWORKS"
       },
-      "priceKrw": 260500,
+      "priceKrw": 261000,
       "status": "reviewed",
       "saleStatus": "FOR_SALE",
       "aliUrl": null,
@@ -8605,7 +8636,7 @@
         "ko": "커세어",
         "en": "CORSAIR"
       },
-      "priceKrw": 237500,
+      "priceKrw": 238500,
       "status": "proposed",
       "saleStatus": "FOR_SALE",
       "aliUrl": null,
@@ -9221,8 +9252,8 @@
         "ko": "모크블레이드",
         "en": "MorkBlade"
       },
-      "priceKrw": 213500,
-      "status": "proposed",
+      "priceKrw": 213900,
+      "status": "purchased",
       "saleStatus": "FOR_SALE",
       "aliUrl": null,
       "image": "/images/e84b754f-c1ee-46a5-8b01-c6fb18832e18.avif",
@@ -9399,7 +9430,7 @@
         "ko": "VGN(Madlions)",
         "en": "VGN(Madlions)"
       },
-      "priceKrw": 23300,
+      "priceKrw": 23400,
       "status": "proposed",
       "saleStatus": "FOR_SALE",
       "aliUrl": null,
@@ -9435,7 +9466,7 @@
         "ko": "그라바스타",
         "en": "Gravastar"
       },
-      "priceKrw": 316600,
+      "priceKrw": 318000,
       "status": "proposed",
       "saleStatus": "FOR_SALE",
       "aliUrl": null,
@@ -9473,7 +9504,7 @@
         "ko": "아우라",
         "en": "AULA"
       },
-      "priceKrw": 236600,
+      "priceKrw": 237600,
       "status": "purchased",
       "saleStatus": "FOR_SALE",
       "aliUrl": null,
@@ -9744,7 +9775,7 @@
         "ko": "플라이디지",
         "en": "Flydigi"
       },
-      "priceKrw": 118200,
+      "priceKrw": 118700,
       "status": "proposed",
       "saleStatus": "FOR_SALE",
       "aliUrl": null,
@@ -9996,7 +10027,7 @@
         "ko": "SKYLOONG",
         "en": "SKYLOONG"
       },
-      "priceKrw": 98900,
+      "priceKrw": 99400,
       "status": "proposed",
       "saleStatus": "FOR_SALE",
       "aliUrl": null,
@@ -10168,7 +10199,7 @@
           "gasket"
         ],
         "multiKeyDelay": false,
-        "overallRatingKeyboard": "FLAWLESS",
+        "overallRatingKeyboard": "TIER_2",
         "overallResponseSpeed": 0.16,
         "overallStddev": 0.04,
         "palmRest": false,
@@ -10300,7 +10331,7 @@
         "ko": "체리",
         "en": "Cherry"
       },
-      "priceKrw": 183400,
+      "priceKrw": 184200,
       "status": "proposed",
       "saleStatus": "FOR_SALE",
       "aliUrl": null,
@@ -10841,9 +10872,9 @@
         "ko": "라카",
         "en": "RAKKA"
       },
-      "priceKrw": 292400,
-      "status": "unreleased",
-      "saleStatus": "unreleased",
+      "priceKrw": 293200,
+      "status": "purchased",
+      "saleStatus": "FOR_SALE",
       "aliUrl": null,
       "image": null,
       "values": {
@@ -10982,7 +11013,7 @@
         "ko": "KBD팬스",
         "en": "KBDFANS"
       },
-      "priceKrw": 70300,
+      "priceKrw": 70600,
       "status": "proposed",
       "saleStatus": "FOR_SALE",
       "aliUrl": null,
@@ -11070,7 +11101,7 @@
         "ko": "아우라",
         "en": "AULA"
       },
-      "priceKrw": 74800,
+      "priceKrw": 75100,
       "status": "proposed",
       "saleStatus": "FOR_SALE",
       "aliUrl": null,
@@ -11106,7 +11137,7 @@
         "ko": "VGN",
         "en": "VGN"
       },
-      "priceKrw": 78700,
+      "priceKrw": 79100,
       "status": "reviewed",
       "saleStatus": "DISCONTINUED",
       "aliUrl": null,
@@ -11436,7 +11467,7 @@
         "ko": "아이큐닉스",
         "en": "IQUNIX"
       },
-      "priceKrw": 211100,
+      "priceKrw": 212000,
       "status": "proposed",
       "saleStatus": "FOR_SALE",
       "aliUrl": null,
@@ -11526,7 +11557,7 @@
         "ko": "키크론",
         "en": "Keychron"
       },
-      "priceKrw": 336400,
+      "priceKrw": 337900,
       "status": "proposed",
       "saleStatus": "FOR_SALE",
       "aliUrl": null,
@@ -11691,7 +11722,7 @@
         "ko": "에포메이커",
         "en": "EPOMAKER"
       },
-      "priceKrw": 126600,
+      "priceKrw": 127200,
       "status": "proposed",
       "saleStatus": "FOR_SALE",
       "aliUrl": null,
@@ -12054,7 +12085,7 @@
           "tray"
         ],
         "multiKeyDelay": false,
-        "overallRatingKeyboard": "FLAWLESS",
+        "overallRatingKeyboard": "TIER_0",
         "overallResponseSpeed": 0.12,
         "overallStddev": 0.04,
         "palmRest": false,
@@ -12088,7 +12119,7 @@
         "ko": "드라이 스튜디오",
         "en": "DRY STUDIO"
       },
-      "priceKrw": 292000,
+      "priceKrw": 293300,
       "status": "proposed",
       "saleStatus": "FOR_SALE",
       "aliUrl": null,
@@ -12805,7 +12836,7 @@
           "gasket"
         ],
         "multiKeyDelay": false,
-        "overallRatingKeyboard": "FLAWLESS",
+        "overallRatingKeyboard": "TIER_0",
         "overallResponseSpeed": 0.13,
         "overallStddev": 0.04,
         "palmRest": false,
@@ -12838,7 +12869,7 @@
         "ko": "엠초스",
         "en": "MCHOSE"
       },
-      "priceKrw": 51300,
+      "priceKrw": 51500,
       "status": "reviewed",
       "saleStatus": "FOR_SALE",
       "aliUrl": null,
@@ -12969,7 +13000,7 @@
         "ko": "zynoo",
         "en": "zynoo"
       },
-      "priceKrw": 227700,
+      "priceKrw": 228700,
       "status": "reviewed",
       "saleStatus": "FOR_SALE",
       "aliUrl": null,
@@ -13393,6 +13424,28 @@
       "testedAt": null
     },
     {
+      "id": "4e365f7f-9a49-4f35-915e-c0a5cf660db8",
+      "name": "MAD68 V2",
+      "manufacturer": {
+        "ko": "VGN(Madlions)",
+        "en": "VGN(Madlions)"
+      },
+      "priceKrw": 31500,
+      "status": "purchased",
+      "saleStatus": "FOR_SALE",
+      "aliUrl": null,
+      "image": null,
+      "values": {
+        "keyboardMechanism": [
+          "자석축"
+        ],
+        "pollingRate": "8000",
+        "switchType": "白马磁轴 (Kailh White Horse)"
+      },
+      "firstSeenAt": "2026-12-15T06:03:02.953Z",
+      "testedAt": null
+    },
+    {
       "id": "4e838de6-99b0-4e8e-bfe4-ff9abb19c902",
       "name": "CLIPPER PRO MINI 60",
       "manufacturer": {
@@ -13723,7 +13776,7 @@
           "gasket"
         ],
         "multiKeyDelay": false,
-        "overallRatingKeyboard": "FLAWLESS",
+        "overallRatingKeyboard": "TIER_0",
         "overallResponseSpeed": 0.19,
         "overallStddev": 0.04,
         "palmRest": false,
@@ -14070,7 +14123,7 @@
         "ko": "커세어",
         "en": "CORSAIR"
       },
-      "priceKrw": 303400,
+      "priceKrw": 304800,
       "status": "testing",
       "saleStatus": "FOR_SALE",
       "aliUrl": null,
@@ -14119,7 +14172,7 @@
         "en": "Cherry"
       },
       "priceKrw": 199000,
-      "status": "proposed",
+      "status": "purchased",
       "saleStatus": "FOR_SALE",
       "aliUrl": null,
       "image": "/images/680e02ca-3021-4b82-b29d-c65d0a964219.avif",
@@ -14683,7 +14736,7 @@
         "ko": "ATK",
         "en": "ATK"
       },
-      "priceKrw": 125300,
+      "priceKrw": 125900,
       "status": "proposed",
       "saleStatus": "FOR_SALE",
       "aliUrl": null,
@@ -14984,7 +15037,7 @@
         "ko": "아우라",
         "en": "AULA"
       },
-      "priceKrw": 27400,
+      "priceKrw": 27500,
       "status": "reviewed",
       "saleStatus": "DISCONTINUED",
       "aliUrl": null,
@@ -15562,7 +15615,7 @@
         "ko": "게이트론",
         "en": "GATERON"
       },
-      "priceKrw": 193200,
+      "priceKrw": 193700,
       "status": "reviewed",
       "saleStatus": "FOR_SALE",
       "aliUrl": "https://s.click.aliexpress.com/e/_olCyeKC",
@@ -16311,7 +16364,7 @@
         "ko": "IPI",
         "en": "IPI"
       },
-      "priceKrw": 78700,
+      "priceKrw": 79100,
       "status": "reviewed",
       "saleStatus": "DISCONTINUED",
       "aliUrl": null,
@@ -16433,8 +16486,8 @@
         "ko": "에버글라이드",
         "en": "EVERGLIDE"
       },
-      "priceKrw": 130600,
-      "status": "proposed",
+      "priceKrw": 131200,
+      "status": "purchased",
       "saleStatus": "FOR_SALE",
       "aliUrl": null,
       "image": null,
@@ -17187,7 +17240,7 @@
         "ko": "키컬트",
         "en": "Keycult"
       },
-      "priceKrw": 1121400,
+      "priceKrw": 1126500,
       "status": "reviewed",
       "saleStatus": "DISCONTINUED",
       "aliUrl": null,
@@ -17940,7 +17993,7 @@
         "ko": "아우라",
         "en": "AULA"
       },
-      "priceKrw": 39300,
+      "priceKrw": 39400,
       "status": "reviewed",
       "saleStatus": "DISCONTINUED",
       "aliUrl": null,
@@ -17999,8 +18052,8 @@
         "ko": "아이큐닉스",
         "en": "IQUNIX"
       },
-      "priceKrw": 223000,
-      "status": "proposed",
+      "priceKrw": 224000,
+      "status": "purchased",
       "saleStatus": "FOR_SALE",
       "aliUrl": null,
       "image": "/images/99427f7a-949e-48dd-af68-1fa0bd1ab58d.avif",
@@ -18462,7 +18515,7 @@
         "ko": "아우라",
         "en": "AULA"
       },
-      "priceKrw": 197100,
+      "priceKrw": 198000,
       "status": "proposed",
       "saleStatus": "FOR_SALE",
       "aliUrl": null,
@@ -18657,7 +18710,7 @@
         "ko": "엠초스",
         "en": "MCHOSE"
       },
-      "priceKrw": 68900,
+      "priceKrw": 69200,
       "status": "reviewed",
       "saleStatus": "DISCONTINUED",
       "aliUrl": null,
@@ -18799,7 +18852,7 @@
           "gasket"
         ],
         "multiKeyDelay": false,
-        "overallRatingKeyboard": "FLAWLESS",
+        "overallRatingKeyboard": "TIER_0",
         "overallResponseSpeed": 0.18,
         "overallStddev": 0.04,
         "palmRest": false,
@@ -18895,22 +18948,6 @@
         "webDriver": false
       },
       "firstSeenAt": null,
-      "testedAt": null
-    },
-    {
-      "id": "75e41a92-03c0-4ae0-aff7-e03521789fc4",
-      "name": "ATLAS MOD",
-      "manufacturer": {
-        "ko": "라카",
-        "en": "RAKKA"
-      },
-      "priceKrw": null,
-      "status": "proposed",
-      "saleStatus": "FOR_SALE",
-      "aliUrl": null,
-      "image": null,
-      "values": {},
-      "firstSeenAt": "2026-12-11T16:26:09.676Z",
       "testedAt": null
     },
     {
@@ -19553,7 +19590,7 @@
         "ko": "zynoo",
         "en": "zynoo"
       },
-      "priceKrw": 277000,
+      "priceKrw": 278300,
       "status": "proposed",
       "saleStatus": "FOR_SALE",
       "aliUrl": null,
@@ -19631,7 +19668,7 @@
         "ko": "아자즈",
         "en": "AJAZZ"
       },
-      "priceKrw": 55100,
+      "priceKrw": 55300,
       "status": "purchased",
       "saleStatus": "FOR_SALE",
       "aliUrl": null,
@@ -19732,7 +19769,7 @@
         "ko": "이와든",
         "en": "EWEADN"
       },
-      "priceKrw": 92700,
+      "priceKrw": 93100,
       "status": "proposed",
       "saleStatus": "FOR_SALE",
       "aliUrl": null,
@@ -19865,7 +19902,7 @@
         "ko": "몬스긱",
         "en": "Monsgeek"
       },
-      "priceKrw": 79100,
+      "priceKrw": 79500,
       "status": "proposed",
       "saleStatus": "FOR_SALE",
       "aliUrl": null,
@@ -19903,7 +19940,7 @@
         "ko": "에버글라이드",
         "en": "EVERGLIDE"
       },
-      "priceKrw": 78700,
+      "priceKrw": 79100,
       "status": "testing",
       "saleStatus": "FOR_SALE",
       "aliUrl": null,
@@ -19977,7 +20014,7 @@
         "ko": "발키리",
         "en": "VALKYRIE"
       },
-      "priceKrw": 50800,
+      "priceKrw": 51000,
       "status": "proposed",
       "saleStatus": "FOR_SALE",
       "aliUrl": null,
@@ -20253,7 +20290,7 @@
         "ko": "우미어",
         "en": "Womier"
       },
-      "priceKrw": 145100,
+      "priceKrw": 145800,
       "status": "proposed",
       "saleStatus": "FOR_SALE",
       "aliUrl": null,
@@ -20459,7 +20496,7 @@
           "tray"
         ],
         "multiKeyDelay": false,
-        "overallRatingKeyboard": "FLAWLESS",
+        "overallRatingKeyboard": "TIER_0",
         "overallResponseSpeed": 0.22,
         "overallStddev": 0.05,
         "palmRest": false,
@@ -20493,7 +20530,7 @@
         "ko": "이와든",
         "en": "EWEADN"
       },
-      "priceKrw": 49100,
+      "priceKrw": 49300,
       "status": "proposed",
       "saleStatus": "FOR_SALE",
       "aliUrl": null,
@@ -20629,7 +20666,7 @@
         "ko": "야만부락",
         "en": "Savage Tribe"
       },
-      "priceKrw": 118200,
+      "priceKrw": 118700,
       "status": "proposed",
       "saleStatus": "FOR_SALE",
       "aliUrl": null,
@@ -20736,7 +20773,7 @@
         "ko": "키크론",
         "en": "Keychron"
       },
-      "priceKrw": 92300,
+      "priceKrw": 92800,
       "status": "reviewed",
       "saleStatus": "DISCONTINUED",
       "aliUrl": null,
@@ -21475,7 +21512,7 @@
         "ko": "아우라",
         "en": "AULA"
       },
-      "priceKrw": 23500,
+      "priceKrw": 23600,
       "status": "purchased",
       "saleStatus": "FOR_SALE",
       "aliUrl": null,
@@ -22296,7 +22333,7 @@
         "ko": "우팅",
         "en": "Wooting"
       },
-      "priceKrw": 230900,
+      "priceKrw": 231900,
       "status": "reviewed",
       "saleStatus": "DISCONTINUED",
       "aliUrl": null,
@@ -22419,7 +22456,7 @@
         "ko": "keyverse",
         "en": "keyverse"
       },
-      "priceKrw": 78700,
+      "priceKrw": 79100,
       "status": "reviewed",
       "saleStatus": "FOR_SALE",
       "aliUrl": "https://s.click.aliexpress.com/e/_c3C7JfTZ",
@@ -22738,8 +22775,8 @@
         "ko": "아우라",
         "en": "AULA"
       },
-      "priceKrw": 45200,
-      "status": "proposed",
+      "priceKrw": 45400,
+      "status": "purchased",
       "saleStatus": "FOR_SALE",
       "aliUrl": null,
       "image": "/images/cf8197d9-12b6-4e53-be00-8c2e42389558.avif",
@@ -22825,7 +22862,7 @@
         "ko": "멜긱",
         "en": "MelGeek"
       },
-      "priceKrw": 176000,
+      "priceKrw": 176700,
       "status": "proposed",
       "saleStatus": "FOR_SALE",
       "aliUrl": null,
@@ -22895,7 +22932,7 @@
         "ko": "아우라",
         "en": "AULA"
       },
-      "priceKrw": 197100,
+      "priceKrw": 198000,
       "status": "testing",
       "saleStatus": "FOR_SALE",
       "aliUrl": null,
@@ -22942,7 +22979,7 @@
         "ko": "다얼유",
         "en": "DAREU"
       },
-      "priceKrw": 68900,
+      "priceKrw": 69200,
       "status": "proposed",
       "saleStatus": "FOR_SALE",
       "aliUrl": null,
@@ -23254,7 +23291,7 @@
         "ko": "아우라",
         "en": "AULA"
       },
-      "priceKrw": 19500,
+      "priceKrw": 19600,
       "status": "purchased",
       "saleStatus": "FOR_SALE",
       "aliUrl": null,
@@ -23336,7 +23373,7 @@
         "ko": "Kzzi",
         "en": "Kzzi"
       },
-      "priceKrw": 88600,
+      "priceKrw": 89000,
       "status": "purchased",
       "saleStatus": "FOR_SALE",
       "aliUrl": null,
@@ -23473,7 +23510,7 @@
         "ko": "벨로타",
         "en": "VELOTA"
       },
-      "priceKrw": 185300,
+      "priceKrw": 186100,
       "status": "testing",
       "saleStatus": "FOR_SALE",
       "aliUrl": "https://s.click.aliexpress.com/e/_c3slf3fj",
@@ -23653,7 +23690,7 @@
         "ko": "우팅",
         "en": "Wooting"
       },
-      "priceKrw": 344500,
+      "priceKrw": 343100,
       "status": "proposed",
       "saleStatus": "FOR_SALE",
       "aliUrl": null,
@@ -23843,7 +23880,7 @@
         "ko": "엠초스",
         "en": "MCHOSE"
       },
-      "priceKrw": 124100,
+      "priceKrw": 124600,
       "status": "proposed",
       "saleStatus": "FOR_SALE",
       "aliUrl": null,
@@ -23880,7 +23917,7 @@
         "ko": "우팅",
         "en": "Wooting"
       },
-      "priceKrw": 184700,
+      "priceKrw": 185500,
       "status": "reviewed",
       "saleStatus": "DISCONTINUED",
       "aliUrl": null,
@@ -24178,7 +24215,7 @@
         "ko": "에이수스",
         "en": "ASUS"
       },
-      "priceKrw": 177400,
+      "priceKrw": 178200,
       "status": "proposed",
       "saleStatus": "FOR_SALE",
       "aliUrl": null,
@@ -24328,7 +24365,7 @@
         "ko": "우팅",
         "en": "Wooting"
       },
-      "priceKrw": 230900,
+      "priceKrw": 231900,
       "status": "reviewed",
       "saleStatus": "DISCONTINUED",
       "aliUrl": null,
@@ -24392,7 +24429,7 @@
         "ko": "루민키",
         "en": "LUMINKEY"
       },
-      "priceKrw": 229600,
+      "priceKrw": 230600,
       "status": "proposed",
       "saleStatus": "FOR_SALE",
       "aliUrl": null,
@@ -24430,8 +24467,8 @@
         "ko": "VGN",
         "en": "VGN"
       },
-      "priceKrw": 39300,
-      "status": "proposed",
+      "priceKrw": 39400,
+      "status": "purchased",
       "saleStatus": "FOR_SALE",
       "aliUrl": null,
       "image": "/images/334c8d87-2687-443d-bf5a-a33d282598ae.avif",
@@ -24466,8 +24503,8 @@
         "ko": "TTC",
         "en": "TTC"
       },
-      "priceKrw": 273200,
-      "status": "proposed",
+      "priceKrw": 273700,
+      "status": "purchased",
       "saleStatus": "FOR_SALE",
       "aliUrl": null,
       "image": null,
@@ -24503,7 +24540,7 @@
         "ko": "VGN",
         "en": "VGN"
       },
-      "priceKrw": 59000,
+      "priceKrw": 59300,
       "status": "proposed",
       "saleStatus": "FOR_SALE",
       "aliUrl": null,
@@ -24540,8 +24577,8 @@
         "ko": "우큐 스튜디오",
         "en": "Wuque Studio"
       },
-      "priceKrw": 298400,
-      "status": "proposed",
+      "priceKrw": 299200,
+      "status": "purchased",
       "saleStatus": "FOR_SALE",
       "aliUrl": null,
       "image": "/images/69f293e8-242e-451e-95cb-37d796309a69.avif",
@@ -24760,7 +24797,7 @@
         "ko": "이와든",
         "en": "EWEADN"
       },
-      "priceKrw": 72400,
+      "priceKrw": 72800,
       "status": "proposed",
       "saleStatus": "FOR_SALE",
       "aliUrl": null,
@@ -24791,8 +24828,8 @@
         "ko": "PMO",
         "en": "PMO"
       },
-      "priceKrw": 49100,
-      "status": "proposed",
+      "priceKrw": 49300,
+      "status": "purchased",
       "saleStatus": "FOR_SALE",
       "aliUrl": null,
       "image": "/images/b5b745d0-e341-4218-9b6f-f40ce0790bf0.avif",
@@ -24815,47 +24852,6 @@
         "webDriver": true
       },
       "firstSeenAt": null,
-      "testedAt": null
-    },
-    {
-      "id": "b0d5ee19-bd6b-460d-8f18-72c9446e0fb4",
-      "name": "SU75 Ultra",
-      "manufacturer": {
-        "ko": "에버글라이드",
-        "en": "EVERGLIDE"
-      },
-      "priceKrw": null,
-      "status": "proposed",
-      "saleStatus": "FOR_SALE",
-      "aliUrl": null,
-      "image": null,
-      "values": {
-        "connectionOption": "usbTypeC",
-        "connectionType": "유선",
-        "hotswap": true,
-        "housingKeyboard": [
-          "aluminum"
-        ],
-        "keyboardLayout": "75%",
-        "keyboardMechanism": [
-          "자석축"
-        ],
-        "keycap": "pbtDoubleShot",
-        "kitType": "complete",
-        "led": "rgb",
-        "mcu": "triple240mhz",
-        "mounting": [
-          "gasket"
-        ],
-        "pollingRate": "8000",
-        "rapidTrigger": true,
-        "remapping": true,
-        "socd": true,
-        "solution": "sparklink",
-        "switchType": "WuKong",
-        "webDriver": true
-      },
-      "firstSeenAt": "2026-12-11T16:26:09.676Z",
       "testedAt": null
     },
     {
@@ -24948,7 +24944,7 @@
         "ko": "아코",
         "en": "Akko"
       },
-      "priceKrw": 78700,
+      "priceKrw": 79100,
       "status": "proposed",
       "saleStatus": "FOR_SALE",
       "aliUrl": null,
@@ -25042,7 +25038,7 @@
         "ko": "칠키",
         "en": "CHILKEY"
       },
-      "priceKrw": 262500,
+      "priceKrw": 263700,
       "status": "proposed",
       "saleStatus": "FOR_SALE",
       "aliUrl": null,
@@ -25205,7 +25201,7 @@
         "ko": "키크론",
         "en": "Keychron"
       },
-      "priceKrw": 156100,
+      "priceKrw": 156700,
       "status": "proposed",
       "saleStatus": "FOR_SALE",
       "aliUrl": null,
@@ -25288,7 +25284,7 @@
         "ko": "우미어",
         "en": "Womier"
       },
-      "priceKrw": 159400,
+      "priceKrw": 160100,
       "status": "proposed",
       "saleStatus": "FOR_SALE",
       "aliUrl": null,
@@ -25382,7 +25378,7 @@
         "ko": "ATK",
         "en": "ATK"
       },
-      "priceKrw": 184300,
+      "priceKrw": 185100,
       "status": "proposed",
       "saleStatus": "FOR_SALE",
       "aliUrl": null,
@@ -25532,8 +25528,8 @@
         "ko": "아우라",
         "en": "AULA"
       },
-      "priceKrw": 189800,
-      "status": "proposed",
+      "priceKrw": 190100,
+      "status": "purchased",
       "saleStatus": "FOR_SALE",
       "aliUrl": null,
       "image": null,
@@ -25710,7 +25706,7 @@
         "ko": "VGN(Madlions)",
         "en": "VGN(Madlions)"
       },
-      "priceKrw": 41200,
+      "priceKrw": 41400,
       "status": "proposed",
       "saleStatus": "FOR_SALE",
       "aliUrl": null,
@@ -25743,7 +25739,7 @@
         "ko": "프나틱기어",
         "en": "Fnatic Gear"
       },
-      "priceKrw": 131900,
+      "priceKrw": 132500,
       "status": "reviewed",
       "saleStatus": "DISCONTINUED",
       "aliUrl": null,
@@ -26191,7 +26187,7 @@
         "ko": "그라바스타",
         "en": "Gravastar"
       },
-      "priceKrw": 303400,
+      "priceKrw": 304800,
       "status": "proposed",
       "saleStatus": "FOR_SALE",
       "aliUrl": "https://s.click.aliexpress.com/e/_c342VoVP",
@@ -26285,7 +26281,7 @@
         "ko": "디자이너 스튜디오",
         "en": "Designer Studio"
       },
-      "priceKrw": 256300,
+      "priceKrw": 257400,
       "status": "testing",
       "saleStatus": "FOR_SALE",
       "aliUrl": null,
@@ -26868,7 +26864,7 @@
         "ko": "MMD",
         "en": "MMD"
       },
-      "priceKrw": 148300,
+      "priceKrw": 148500,
       "status": "reviewed",
       "saleStatus": "FOR_SALE",
       "aliUrl": null,
@@ -26932,7 +26928,7 @@
         "ko": "엠초스",
         "en": "MCHOSE"
       },
-      "priceKrw": 49100,
+      "priceKrw": 49400,
       "status": "proposed",
       "saleStatus": "FOR_SALE",
       "aliUrl": null,
@@ -27222,7 +27218,7 @@
         "ko": "벨로타",
         "en": "VELOTA"
       },
-      "priceKrw": 256300,
+      "priceKrw": 257400,
       "status": "testing",
       "saleStatus": "FOR_SALE",
       "aliUrl": "https://s.click.aliexpress.com/e/_c31nrktT",
@@ -27350,7 +27346,7 @@
         "ko": "다얼유",
         "en": "DAREU"
       },
-      "priceKrw": 157700,
+      "priceKrw": 158300,
       "status": "proposed",
       "saleStatus": "FOR_SALE",
       "aliUrl": null,
@@ -27429,7 +27425,7 @@
         "ko": "yodall",
         "en": "yodall"
       },
-      "priceKrw": 39300,
+      "priceKrw": 39400,
       "status": "reviewed",
       "saleStatus": "FOR_SALE",
       "aliUrl": null,
@@ -27495,13 +27491,14 @@
         "ko": "멜긱",
         "en": "MelGeek"
       },
-      "priceKrw": 234600,
-      "status": "testing",
+      "priceKrw": 235600,
+      "status": "earlyAccess",
       "saleStatus": "FOR_SALE",
       "aliUrl": null,
       "image": "/images/47d384a0-5013-494e-b707-02a8760c0e30.avif",
       "values": {
         "connectionType": "유선",
+        "earlyAccessAt": "2026-12-11T15:00:00.000Z",
         "eyejokerRating": "ANTICIPATING",
         "hotswap": true,
         "housingKeyboard": [
@@ -27517,6 +27514,7 @@
           "gasket"
         ],
         "pollingRate": "8000",
+        "publicReleaseAt": "2026-12-25T15:00:00.000Z",
         "rapidTrigger": true,
         "socd": true,
         "solution": "자체 솔루션",
@@ -27626,7 +27624,7 @@
         "ko": "이와든",
         "en": "EWEADN"
       },
-      "priceKrw": 197000,
+      "priceKrw": 197800,
       "status": "proposed",
       "saleStatus": "FOR_SALE",
       "aliUrl": null,
@@ -28023,7 +28021,7 @@
         "ko": "이와든",
         "en": "EWEADN"
       },
-      "priceKrw": 94500,
+      "priceKrw": 94900,
       "status": "proposed",
       "saleStatus": "FOR_SALE",
       "aliUrl": null,
@@ -28214,7 +28212,7 @@
           "tray"
         ],
         "multiKeyDelay": false,
-        "overallRatingKeyboard": "TIER_1",
+        "overallRatingKeyboard": "TIER_4",
         "overallResponseSpeed": 2.2,
         "overallStddev": 0.06,
         "palmRest": false,
@@ -28511,7 +28509,7 @@
         "ko": "HM",
         "en": "HM"
       },
-      "priceKrw": 313300,
+      "priceKrw": 314000,
       "status": "proposed",
       "saleStatus": "FOR_SALE",
       "aliUrl": null,
@@ -28602,7 +28600,7 @@
         "ko": "스틸시리즈",
         "en": "Steelseries"
       },
-      "priceKrw": 171500,
+      "priceKrw": 172300,
       "status": "proposed",
       "saleStatus": "FOR_SALE",
       "aliUrl": null,
@@ -29269,7 +29267,7 @@
         "ko": "에버글라이드",
         "en": "EVERGLIDE"
       },
-      "priceKrw": 170200,
+      "priceKrw": 171000,
       "status": "proposed",
       "saleStatus": "FOR_SALE",
       "aliUrl": null,
@@ -29472,7 +29470,7 @@
         "ko": "ATK",
         "en": "ATK"
       },
-      "priceKrw": 79100,
+      "priceKrw": 79500,
       "status": "reviewed",
       "saleStatus": "FOR_SALE",
       "aliUrl": null,
@@ -29875,7 +29873,7 @@
           "gasket"
         ],
         "multiKeyDelay": false,
-        "overallRatingKeyboard": "FLAWLESS",
+        "overallRatingKeyboard": "TIER_0",
         "overallResponseSpeed": 0.17,
         "overallStddev": 0.04,
         "palmRest": false,
@@ -30188,7 +30186,7 @@
         "ko": "에브가",
         "en": "EVGA"
       },
-      "priceKrw": 171500,
+      "priceKrw": 172300,
       "status": "reviewed",
       "saleStatus": "DISCONTINUED",
       "aliUrl": null,
@@ -30610,7 +30608,7 @@
         "ko": "CAROTMAS",
         "en": "CAROTMAS"
       },
-      "priceKrw": 33300,
+      "priceKrw": 33500,
       "status": "testing",
       "saleStatus": "FOR_SALE",
       "aliUrl": null,
@@ -30789,7 +30787,7 @@
         "ko": "VGN",
         "en": "VGN"
       },
-      "priceKrw": 86600,
+      "priceKrw": 87000,
       "status": "proposed",
       "saleStatus": "FOR_SALE",
       "aliUrl": null,
@@ -30870,7 +30868,7 @@
         "ko": "VICTKONG",
         "en": "VICTKONG"
       },
-      "priceKrw": 59000,
+      "priceKrw": 59300,
       "status": "proposed",
       "saleStatus": "FOR_SALE",
       "aliUrl": null,
@@ -31181,7 +31179,7 @@
         "ko": "제츠미아우",
         "en": "ZetsuMeow"
       },
-      "priceKrw": 295800,
+      "priceKrw": 297000,
       "status": "proposed",
       "saleStatus": "FOR_SALE",
       "aliUrl": null,
@@ -31670,7 +31668,7 @@
         "ko": "VGN(Madlions)",
         "en": "VGN(Madlions)"
       },
-      "priceKrw": 41200,
+      "priceKrw": 41400,
       "status": "proposed",
       "saleStatus": "FOR_SALE",
       "aliUrl": null,
@@ -32023,7 +32021,7 @@
         "ko": "VGN",
         "en": "VGN"
       },
-      "priceKrw": 92200,
+      "priceKrw": 92600,
       "status": "proposed",
       "saleStatus": "FOR_SALE",
       "aliUrl": null,
@@ -32306,7 +32304,7 @@
         "ko": "아우라",
         "en": "AULA"
       },
-      "priceKrw": 112300,
+      "priceKrw": 112800,
       "status": "proposed",
       "saleStatus": "FOR_SALE",
       "aliUrl": null,
@@ -32343,7 +32341,7 @@
         "ko": "PMO",
         "en": "PMO"
       },
-      "priceKrw": 64900,
+      "priceKrw": 65200,
       "status": "proposed",
       "saleStatus": "FOR_SALE",
       "aliUrl": null,
@@ -32376,7 +32374,7 @@
         "ko": "우큐 스튜디오",
         "en": "Wuque Studio"
       },
-      "priceKrw": 197100,
+      "priceKrw": 198000,
       "status": "proposed",
       "saleStatus": "FOR_SALE",
       "aliUrl": null,
@@ -32413,7 +32411,7 @@
         "ko": "왑키",
         "en": "WOBKEY"
       },
-      "priceKrw": 151700,
+      "priceKrw": 152400,
       "status": "unreleased",
       "saleStatus": "unreleased",
       "aliUrl": null,
@@ -32611,13 +32609,13 @@
     },
     {
       "id": "e1c8259b-6dfc-4982-ae3c-4c362eb2a406",
-      "name": "SU75 Pro V2",
+      "name": "SU75 Pro V2 (SU75 Ultra)",
       "manufacturer": {
         "ko": "에버글라이드",
         "en": "EVERGLIDE"
       },
-      "priceKrw": 196600,
-      "status": "proposed",
+      "priceKrw": 197500,
+      "status": "purchased",
       "saleStatus": "FOR_SALE",
       "aliUrl": null,
       "image": "/images/086306e1-27b5-47f8-8f17-29a729e91828.avif",
@@ -32780,7 +32778,7 @@
         "ko": "ATK",
         "en": "ATK"
       },
-      "priceKrw": 184700,
+      "priceKrw": 185500,
       "status": "proposed",
       "saleStatus": "FOR_SALE",
       "aliUrl": null,
@@ -33188,7 +33186,7 @@
         "ko": "루민키",
         "en": "LUMINKEY"
       },
-      "priceKrw": 223000,
+      "priceKrw": 224000,
       "status": "proposed",
       "saleStatus": "FOR_SALE",
       "aliUrl": null,
@@ -33226,7 +33224,7 @@
         "ko": "엠초스",
         "en": "MCHOSE"
       },
-      "priceKrw": 137300,
+      "priceKrw": 137900,
       "status": "proposed",
       "saleStatus": "FOR_SALE",
       "aliUrl": null,
@@ -33369,7 +33367,7 @@
         "ko": "스파크링크",
         "en": "Sparklink"
       },
-      "priceKrw": 286000,
+      "priceKrw": 286400,
       "status": "proposed",
       "saleStatus": "FOR_SALE",
       "aliUrl": null,
@@ -33400,7 +33398,7 @@
         "ko": "레이저",
         "en": "RAZER"
       },
-      "priceKrw": 263800,
+      "priceKrw": 265000,
       "status": "proposed",
       "saleStatus": "FOR_SALE",
       "aliUrl": null,
@@ -33646,7 +33644,7 @@
         "ko": "FL esports",
         "en": "FL esports"
       },
-      "priceKrw": 155500,
+      "priceKrw": 156200,
       "status": "reviewed",
       "saleStatus": "FOR_SALE",
       "aliUrl": "https://s.click.aliexpress.com/e/_c3CMAQFF",
@@ -34941,7 +34939,7 @@
         "ko": "루민키",
         "en": "LUMINKEY"
       },
-      "priceKrw": 288900,
+      "priceKrw": 290200,
       "status": "proposed",
       "saleStatus": "FOR_SALE",
       "aliUrl": null,
@@ -35102,8 +35100,8 @@
         "ko": "포커스 랩",
         "en": "Focus Lab"
       },
-      "priceKrw": 256300,
-      "status": "proposed",
+      "priceKrw": 257400,
+      "status": "purchased",
       "saleStatus": "FOR_SALE",
       "aliUrl": null,
       "image": null,
@@ -35523,7 +35521,7 @@
         "ko": "yodall",
         "en": "yodall"
       },
-      "priceKrw": 181900,
+      "priceKrw": 182200,
       "status": "proposed",
       "saleStatus": "FOR_SALE",
       "aliUrl": null,
@@ -35696,7 +35694,7 @@
         "ko": "로프리",
         "en": "Lofree"
       },
-      "priceKrw": 394500,
+      "priceKrw": 396300,
       "status": "proposed",
       "saleStatus": "FOR_SALE",
       "aliUrl": null,
@@ -35846,7 +35844,7 @@
         "ko": "elecfox",
         "en": "elecfox"
       },
-      "priceKrw": 91000,
+      "priceKrw": 91400,
       "status": "testing",
       "saleStatus": "FOR_SALE",
       "aliUrl": "https://s.click.aliexpress.com/e/_c3nFp9oN",
@@ -36537,7 +36535,7 @@
         "ko": "에버글라이드",
         "en": "EVERGLIDE"
       },
-      "priceKrw": 78700,
+      "priceKrw": 79100,
       "status": "reviewed",
       "saleStatus": "FOR_SALE",
       "aliUrl": "https://s.click.aliexpress.com/e/_c3g74MJV",
@@ -36612,7 +36610,7 @@
         "ko": "RAWM",
         "en": "RAWM"
       },
-      "priceKrw": 262500,
+      "priceKrw": 263700,
       "status": "unreleased",
       "saleStatus": "unreleased",
       "aliUrl": null,
@@ -36699,7 +36697,7 @@
         "ko": "에이수스",
         "en": "ASUS"
       },
-      "priceKrw": 197900,
+      "priceKrw": 198800,
       "status": "reviewed",
       "saleStatus": "DISCONTINUED",
       "aliUrl": null,
@@ -36909,7 +36907,7 @@
         "ko": "쿼티키스",
         "en": "Qwertykeys"
       },
-      "priceKrw": 209800,
+      "priceKrw": 210700,
       "status": "unreleased",
       "saleStatus": "unreleased",
       "aliUrl": null,
